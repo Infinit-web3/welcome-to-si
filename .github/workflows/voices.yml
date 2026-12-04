@@ -1,0 +1,38 @@
+# Collects "Voices" (Bluesky, newsletters, Hacker News, Hugging Face papers) on GitHub's runners, which have
+# open internet, and commits _tools/voices_raw.json so the scheduled Claude task can read it even when its
+# own environment cannot reach those hosts. Free: ~1 minute per run, stdlib only.
+name: Voices
+
+on:
+  schedule:
+    - cron: "30 3 * * *"    # 04:30 CET / 05:30 CEST – before the 06:06 morning edition
+    - cron: "30 15 * * *"   # 16:30 CET / 17:30 CEST – before the 18:06 evening update
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voices
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch voices
+        run: python3 _tools/fetch_voices.py --hours 36 _tools/voices_raw.json
+      - name: Commit and push
+        run: |
+          git config user.name "Welcome to SI bot"
+          git config user.email "hello@made-with.si"
+          git add _tools/voices_raw.json
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Voices raw $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin main
+          git push origin main
