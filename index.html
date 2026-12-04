@@ -88,6 +88,23 @@ section { padding-block: 48px; border-bottom: 1px solid var(--line); }
 .src { font-size: 0.9rem; color: var(--ink-2); display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .src a { color: var(--ink); text-underline-offset: 3px; }
 
+.evening { margin-top: 40px; padding-top: 28px; border-top: 2px dashed var(--line); display: grid; gap: 24px; max-width: 72ch; }
+.evening-head { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.evening-head .stamp { background: var(--ink); color: var(--paper); }
+.evening-head span.t { color: var(--ink-2); font-size: 0.95rem; }
+
+.voices { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 36px; }
+.voice { margin: 0; display: grid; gap: 10px; align-content: start; padding-left: 18px; border-left: 4px solid var(--si); }
+.voice blockquote { margin: 0; }
+.voice blockquote p { font-size: 1.12rem; font-weight: 600; line-height: 1.4; text-wrap: pretty; }
+.voice figcaption { display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; font-size: 0.92rem; color: var(--ink-2); }
+.voice figcaption strong { color: var(--ink); font-weight: 700; }
+.voice figcaption a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.voice figcaption a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.voice .note { font-size: 0.95rem; color: var(--ink-2); text-wrap: pretty; }
+.voice .kind { display: inline-block; padding: 0 7px; border-radius: 4px; background: var(--paper-2); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase; }
+#voices .src { margin-top: 28px; }
+
 .share { display: grid; grid-template-columns: 220px 1fr; gap: 24px; align-items: center; }
 .share img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); display: block; }
 .share .btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
@@ -147,7 +164,8 @@ footer p { max-width: 70ch; text-wrap: pretty; }
 footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 
 @media (max-width: 860px) { .labs { grid-template-columns: 1fr 1fr; } .hero, .subscribe { grid-template-columns: 1fr; } }
-@media (max-width: 560px) { .labs, .board, .share { grid-template-columns: 1fr; } section { padding-block: 36px; } .share { gap: 16px; } .share img { max-width: 260px; } }
+@media (max-width: 860px) { .voices { gap: 24px; } }
+@media (max-width: 560px) { .labs, .board, .share, .voices { grid-template-columns: 1fr; } section { padding-block: 36px; } .share { gap: 16px; } .share img { max-width: 260px; } }
 </style>
 </head>
 <body>
@@ -157,6 +175,7 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
     <h1>Welcome to SI</h1>
     <nav aria-label="Sections">
       <a href="/#today">Today</a>
+      <a href="/#voices">Voices</a>
       <a href="/#scoreboard">Who says SI</a>
       <a href="/#labs">From the labs</a>
       <a href="/editions/">Archive</a>
@@ -192,7 +211,7 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
       <div class="dateline">
         <span class="stamp">Friday, 4 December 2026</span>
         <span>Updated <strong>4 Dec 2026, 13:06 CET</strong></span>
-        <span>Sources: 9 labs, 42 posts</span>
+        <span>Sources: 9 labs, 42 posts, 8 voices</span>
         <a href="https://welcome-to.si/editions/2026-12-04/">Permanent link</a>
       </div>
       <h2>Today in SI</h2>
@@ -241,6 +260,56 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
         <p class="src"><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" rel="noopener">Anthropic: Joint statement on post-quantum cryptography</a> <a href="https://www.anthropic.com/news/ipo-close" rel="noopener">Anthropic: Closing of initial public offering</a></p>
       </article>
     </div>
+  </section>
+
+  <section id="voices">
+    <div class="sec-head">
+      <h2>Voices</h2>
+      <p class="muted">What the people who build, study and cover this said today, in their own words. Quotes are verbatim and linked; our context is in grey.</p>
+    </div>
+    <div class="voices">
+      <figure class="voice">
+        <blockquote cite="https://bsky.app/profile/emollick.bsky.social/post/3n3rquhaaqs25"><p>“We have only had real AI agents for a year or so. Moltbook and Gas Town both happened in 2026.”</p></blockquote>
+        <figcaption><strong>Ethan Mollick</strong><span>Professor, Wharton</span><span class="kind">post</span><a href="https://bsky.app/profile/emollick.bsky.social/post/3n3rquhaaqs25" rel="noopener">Bluesky · 3 Dec →</a></figcaption>
+        
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"><p>“That puts the Chinese and US open-weight leaders about 3 months apart by this measure.”</p></blockquote>
+        <figcaption><strong>Sebastian Raschka</strong><span>ML researcher</span><span class="kind">essay</span><a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html" rel="noopener">sebastianraschka.com · 3 Dec →</a></figcaption>
+        <p class="note">On the Artificial Analysis Progress Index, Kimi K3.1 Pro trails the proprietary frontier by 93 days and Amazon Ergo by 177. Top of Hacker News on 4 December.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://thezvi.substack.com/p/being-against-handoverism"><p>“The only plan I know about that is not handoverism, and that is not at least as doomed or cursed, is to not build superintelligent AIs in the first place.”</p></blockquote>
+        <figcaption><strong>Zvi Mowshowitz</strong><span>Don&#x27;t Worry About the Vase</span><span class="kind">essay</span><a href="https://thezvi.substack.com/p/being-against-handoverism" rel="noopener">Substack · 4 Dec →</a></figcaption>
+        <p class="note">&#x27;Handoverism&#x27;: the question of whether the labs&#x27; plans amount to letting AIs take charge. He reads Anthropic, OpenAI, Apollo Research and Boaz Barak on it.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress"><p>“This week, the bar for federal AI legislation ratcheted up a notch.”</p></blockquote>
+        <figcaption><strong>Shakeel Hashim</strong><span>Transformer</span><span class="kind">essay</span><a href="https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress" rel="noopener">newsletter · 4 Dec →</a></figcaption>
+        <p class="note">Three frontier bills are now before Congress: the SAFE AI Act (Beyer, Jacobs, Maloy), Schiff&#x27;s MONITOR Act and Trahan&#x27;s revised FRONTIER Act. SAFE is the first to address &#x27;pacing&#x27; and automated AI research.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://bsky.app/profile/alexhanna.bsky.social/post/3n3s2mtkuvc2l"><p>“The recent breakdown of legacy systems is not exactly because of “AI”. The more complex answer lies in years-long accrual of tech debt supercharged with the rise of orgs hell-bent on “productivity”.”</p></blockquote>
+        <figcaption><strong>Alex Hanna</strong><span>Director of Research, DAIR</span><span class="kind">post</span><a href="https://bsky.app/profile/alexhanna.bsky.social/post/3n3s2mtkuvc2l" rel="noopener">Bluesky · 3 Dec →</a> <a href="https://buttondown.com/maiht3k/archive/why-is-everything-breaking/" rel="noopener">the newsletter →</a></figcaption>
+        <p class="note">Pointing to the latest Mystery AI Hype Theater 3000 newsletter, written with Decca Muldowney.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://bsky.app/profile/edzitron.com/post/3n3tx5jayhk2k"><p>“OpenAI’s revenue growth is flat – and that’s using “annualized revenue” that includes “yearly projections of recent product usage” – and is “roughly where it stood two months ago.” We’re in the endgame now.”</p></blockquote>
+        <figcaption><strong>Ed Zitron</strong><span>Where&#x27;s Your Ed At</span><span class="kind">post</span><a href="https://bsky.app/profile/edzitron.com/post/3n3tx5jayhk2k" rel="noopener">Bluesky · 4 Dec →</a> <a href="https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off" rel="noopener">The Guardian on the sell-off →</a></figcaption>
+        <p class="note">His reading of this week&#x27;s reporting on OpenAI&#x27;s revenue; the Guardian reported a tech sell-off on the same fears the same day. The most-liked AI post on Bluesky in our window.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://an.dywa.ng/ecc.html"><p>“I suspect the Recent Discovery is not new, but a rediscovery.”</p></blockquote>
+        <figcaption><strong>an.dywa.ng</strong><span>pseudonymous cryptography blog</span><span class="kind">discussion</span><a href="https://an.dywa.ng/ecc.html" rel="noopener">an.dywa.ng · 4 Dec →</a> <a href="https://news.ycombinator.com/item?id=50762585" rel="noopener">Hacker News thread, 595 points →</a></figcaption>
+        <p class="note">Argues the NSA&#x27;s elliptic-curve warning matches a weakness suspected since 2015, and that LLMs reproducing it is what made it public. Context for today&#x27;s post-quantum item.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://bsky.app/profile/abeba.blacksky.app/post/3n3ug3hiehc2t"><p>“overhearing teens on the train. “I didn’t vote for her because her poster was ai generated” talking about some election for “student council” at their school”</p></blockquote>
+        <figcaption><strong>Abeba Birhane</strong><span>Assistant Professor, Trinity College Dublin</span><span class="kind">post</span><a href="https://bsky.app/profile/abeba.blacksky.app/post/3n3ug3hiehc2t" rel="noopener">Bluesky · 4 Dec →</a></figcaption>
+        
+      </figure>
+    </div>
+    <p class="src">Read every day: about 115 researchers, founders and reporters on Bluesky, 26 newsletters and blogs, the Hacker News front page and Hugging Face's daily papers. <a href="/about.html#voices">How the picks are made</a></p>
   </section>
 
   <section id="share">

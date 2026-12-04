@@ -88,6 +88,23 @@ section { padding-block: 48px; border-bottom: 1px solid var(--line); }
 .src { font-size: 0.9rem; color: var(--ink-2); display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .src a { color: var(--ink); text-underline-offset: 3px; }
 
+.evening { margin-top: 40px; padding-top: 28px; border-top: 2px dashed var(--line); display: grid; gap: 24px; max-width: 72ch; }
+.evening-head { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.evening-head .stamp { background: var(--ink); color: var(--paper); }
+.evening-head span.t { color: var(--ink-2); font-size: 0.95rem; }
+
+.voices { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 36px; }
+.voice { margin: 0; display: grid; gap: 10px; align-content: start; padding-left: 18px; border-left: 4px solid var(--si); }
+.voice blockquote { margin: 0; }
+.voice blockquote p { font-size: 1.12rem; font-weight: 600; line-height: 1.4; text-wrap: pretty; }
+.voice figcaption { display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; font-size: 0.92rem; color: var(--ink-2); }
+.voice figcaption strong { color: var(--ink); font-weight: 700; }
+.voice figcaption a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.voice figcaption a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.voice .note { font-size: 0.95rem; color: var(--ink-2); text-wrap: pretty; }
+.voice .kind { display: inline-block; padding: 0 7px; border-radius: 4px; background: var(--paper-2); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase; }
+#voices .src { margin-top: 28px; }
+
 .share { display: grid; grid-template-columns: 220px 1fr; gap: 24px; align-items: center; }
 .share img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); display: block; }
 .share .btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
@@ -147,7 +164,8 @@ footer p { max-width: 70ch; text-wrap: pretty; }
 footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 
 @media (max-width: 860px) { .labs { grid-template-columns: 1fr 1fr; } .hero, .subscribe { grid-template-columns: 1fr; } }
-@media (max-width: 560px) { .labs, .board, .share { grid-template-columns: 1fr; } section { padding-block: 36px; } .share { gap: 16px; } .share img { max-width: 260px; } }
+@media (max-width: 860px) { .voices { gap: 24px; } }
+@media (max-width: 560px) { .labs, .board, .share, .voices { grid-template-columns: 1fr; } section { padding-block: 36px; } .share { gap: 16px; } .share img { max-width: 260px; } }
 </style>
 </head>
 <body>
@@ -156,6 +174,7 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
     <h1><a href="/">Welcome to SI</a></h1>
     <nav aria-label="Sections">
       <a href="/#today">Today</a>
+      <a href="/#voices">Voices</a>
       <a href="/#scoreboard">Who says SI</a>
       <a href="/#labs">From the labs</a>
       <a href="/editions/">Archive</a>
