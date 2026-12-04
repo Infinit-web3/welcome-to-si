@@ -41,9 +41,15 @@ Hitrost pulls and deploys automatically through a GitHub webhook (live within ~1
      paper, thread, talk, report. `where` is the platform or outlet (Bluesky, Substack, Hacker News, arXiv…).
      `date` is the post's date. Never invent a quote; if you cannot open the source, drop it.
    - The first item should be a short, strong quote (≤ 220 chars): it becomes the day's quote card on IG/FB.
-   - If `voices_raw.json` holds fewer than 10 candidates in `bluesky` + `essays` + `hn` together (the network
-     policy blocked the hosts – check its `errors`), leave `voices` out of briefing.json entirely: the page and the
-     social run then simply skip the section and the quote card. Say so in the report, with the blocked hosts.
+   - A GitHub Action (`.github/workflows/voices.yml`) runs the same script at 04:30 and 16:30 and commits
+     `_tools/voices_raw.json`, so after `git pull` a fresh file is normally already there. If this environment
+     cannot reach the sources, `fetch_voices.py` prints "NETWORK BLOCKED here" and keeps that file – use it.
+     Essays, top Hacker News articles and linked articles carry an `excerpt` (the first ~1500 characters of the
+     page, verbatim): quote from the excerpt or the post text when you cannot open the page yourself. Never
+     paraphrase inside quotation marks.
+   - If `voices_raw.json` is older than 24 h (`generated`) or holds fewer than 10 candidates in `bluesky` +
+     `essays` + `hn` together, leave `voices` out of briefing.json entirely: the page and the social run then
+     simply skip the section and the quote card. Say so in the report.
 4. `python3 render.py` – writes `index.html`, `editions/YYYY-MM-DD/index.html` (permanent archive copy),
    `editions/index.html`, `about.html`, `news.json`, `sitemap.xml` to the repo root and updates
    `_tools/editions.json`. Never delete anything under `editions/`.

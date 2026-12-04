@@ -350,6 +350,41 @@ def reddit():
     return out[:15]
 
 
+# ------------------------------------------------------------------ excerpts (verbatim text for quoting)
+def page_excerpt(url, n=1500):
+    """First ~n characters of an article's body text, so the editor can quote verbatim without opening the page."""
+    try:
+        raw = fn.get(url, timeout=20)
+    except Exception:
+        return ""
+    h = raw.decode("utf-8", "ignore")
+    h = re.sub(r"<(script|style|nav|header|footer|aside|svg|form)[^>]*>.*?</\1>", " ", h, flags=re.S | re.I)
+    m = re.search(r"<article[^>]*>(.*?)</article>", h, flags=re.S | re.I)
+    body = m.group(1) if m and len(m.group(1)) > 800 else h
+    body = re.sub(r"<br\s*/?>|</p>|</h\d>|</li>|</blockquote>", "\n", body, flags=re.I)
+    t = html.unescape(re.sub(r"<[^>]+>", " ", body))
+    t = re.sub(r"[ \t ]+", " ", t)
+    t = re.sub(r"\n\s*\n+", "\n", t).strip()
+    # drop the typical Substack/menu preamble: start at the first paragraph longer than 120 chars
+    paras = [p.strip() for p in t.split("\n") if p.strip()]
+    start = next((i for i, p in enumerate(paras) if len(p) > 120), 0)
+    return "\n".join(paras[start:])[:n]
+
+
+def add_excerpts(es, hn, bs):
+    skip = re.compile(r"(news\.ycombinator\.com|huggingface\.co|github\.com|arxiv\.org|youtube\.com|x\.com|twitter\.com)", re.I)
+    targets = [(e, e["url"]) for e in es[:14]] + [(h, h["url"]) for h in hn[:8] if not skip.search(h["url"])]
+    # Bluesky posts that link to an article: fetch the article too (top AI posts with a link)
+    for p in [p for p in bs if p.get("ai") and p.get("links") and not skip.search(p["links"][0])][:10]:
+        targets.append((p, p["links"][0]))
+    def one(t):
+        obj, url = t
+        obj["excerpt"] = page_excerpt(url)
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        list(ex.map(one, targets))
+    return sum(1 for o, _ in targets if o.get("excerpt"))
+
+
 def main():
     print(f"window: last {HOURS} h (since {iso(CUTOFF)})", file=sys.stderr)
     bs = bluesky()
@@ -359,6 +394,20 @@ def main():
     hn = hackernews(); print(f"hacker news: {len(hn)}", file=sys.stderr)
     pa = papers(bs, hn); print(f"papers: {len(pa)}", file=sys.stderr)
     rd = reddit(); print(f"reddit: {len(rd)}", file=sys.stderr)
+
+    blocked = sum("403" in e or "Tunnel" in e or "Forbidden" in e for e in errors)
+    if len(bs) + len(es) + len(hn) == 0 and blocked >= 10 and os.path.exists(OUT):
+        # This environment cannot reach the sources. Keep the file a GitHub Action (or an earlier run) left in the
+        # repo instead of overwriting it with an empty one.
+        try:
+            prev = json.load(open(OUT, encoding="utf-8"))
+            print(f"NETWORK BLOCKED here ({blocked} hosts refused). Kept the existing {OUT} generated {prev.get('generated')} "
+                  f"with {len(prev.get('bluesky', []))} bluesky / {len(prev.get('essays', []))} essays / {len(prev.get('hn', []))} hn.", file=sys.stderr)
+            return
+        except Exception:
+            pass
+
+    n_ex = add_excerpts(es, hn, bs); print(f"excerpts: {n_ex}", file=sys.stderr)
     data = {"generated": iso(NOW), "window_hours": HOURS,
             "accounts": len(BLUESKY), "bluesky": bs[:80], "essays": es, "press": pr[:25], "hn": hn, "papers": pa, "reddit": rd,
             "errors": errors}

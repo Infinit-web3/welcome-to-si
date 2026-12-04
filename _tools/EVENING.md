@@ -9,7 +9,9 @@ If nothing new happened, do nothing and say so. Short run; do not rewrite the mo
 0. Checkout of `Infinit-web3/welcome-to-si`, branch `main`, `git pull origin main`. Work in `_tools/`.
    Read `briefing.json`. Its `date` must be today (Europe/Ljubljana). If it is not today (the morning run failed),
    STOP and report "morning edition missing" – do not build a whole edition in the evening.
-1. `python3 fetch_news.py news.json` and `python3 fetch_voices.py --hours 12`.
+1. `python3 fetch_news.py news.json` and `python3 fetch_voices.py --hours 12`. If the latter prints
+   "NETWORK BLOCKED here", it keeps the `voices_raw.json` that the 16:30 GitHub Action committed (36 h window):
+   only entries whose `when` is after this morning's edition count as new for the evening.
 2. From `news.json`, find primary-source posts published TODAY that are not already in `briefing.json["items"]`
    (compare URLs and subjects). Open each candidate and judge: is it news from a lab (a model, a paper, a policy,
    a number) or filler (an event recap, a hiring post, a customer story)? Keep 1–3 real ones. If there is nothing
