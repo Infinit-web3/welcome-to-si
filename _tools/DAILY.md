@@ -20,11 +20,21 @@ Hitrost pulls and deploys automatically through a GitHub webhook (live within ~1
    - `scoreboard`: keep it. Update `as_of` and entries only when there is a new primary-source fact about who
      uses "super intelligence (SI)" vs "AI" (a company blog, an earnings call transcript, a government page).
 4. `python3 render.py` – writes `index.html`, `news.json`, `sitemap.xml` to the repo root.
-5. Quick check: `index.html` contains today's date in the stamp, no empty lab blocks, no placeholder text.
-6. Commit and push to `main` from the repository root:
+5. `python3 social_render.py` – writes `social/YYYY-MM-DD/*.png` (feed card, 3 story cards, wide card),
+   `social/latest.json` (texts per platform) and `feed.xml`. Pillow only; no browser needed.
+6. Quick check: `index.html` contains today's date in the stamp, no empty lab blocks, no placeholder text;
+   `social/latest.json` has today's date.
+7. Commit and push to `main` from the repository root:
    `cd .. && git add -A && git -c user.name="Welcome to SI bot" -c user.email="hello@made-with.si" commit -m "Edition YYYY-MM-DD" && git push origin main`.
-7. Verify: `curl -s https://welcome-to.si/ | grep -o 'class="stamp">[^<]*'` shows today's date. If it does not
+8. Verify: `curl -s https://welcome-to.si/ | grep -o 'class="stamp">[^<]*'` shows today's date. If it does not
    within 60 s, report it; do not retry the push.
+9. Publish to social (Facebook Page + Instagram feed + 3 stories) – only after step 8 passed, because Meta
+   fetches the images from welcome-to.si: `cd _tools && python3 social_post.py`. It reads the credentials from
+   the environment variables `META_PAGE_TOKEN`, `META_PAGE_ID`, `IG_USER_ID` (never print or commit them) and
+   records what went out in `_tools/posted.json`, so a re-run never double-posts. If it reports a failure,
+   run it once more after 60 s; if it still fails, report the error text and move on.
+10. Commit `_tools/posted.json` (and `_tools/editions.json` if changed):
+    `cd .. && git add -A && git -c user.name="Welcome to SI bot" -c user.email="hello@made-with.si" commit -m "Posted YYYY-MM-DD" && git push origin main`.
 
 ## Rules
 
@@ -32,3 +42,5 @@ Hitrost pulls and deploys automatically through a GitHub webhook (live within ~1
 - Primary sources only. If a story has no primary source, leave it out.
 - Keep the page in English. Keep the layout; only the data files change.
 - Do not touch `og.png`, `robots.txt`, `.htaccess`.
+- Social texts and cards come from `briefing.json` automatically; do not hand-write posts. Never put the
+  token or any credential in a file, a commit message or the report.
