@@ -185,15 +185,18 @@ def bullets(n=6, sep="\n"):
 
 
 def texts():
-    url = f"{BASE_URL}/"
+    url = f"{BASE_URL}/editions/{DATE}/"
+    num = brief.get("number") or {}
+    num_line = f"Number of the day: {num['value']} – {num.get('label', '')}\n\n" if num.get("value") else ""
     fb = (f"Today in SI, {DATE_LONG}. What the labs said, read straight from the labs:\n\n"
-          f"{bullets(6)}\n\n"
+          f"{bullets(6)}\n\n{num_line}"
           f"Every line linked to its source, plus the running scoreboard of who says SI and who still says AI: {url}")
     li = (f"Today in SI, {DATE_LONG}.\n\n"
-          f"{bullets(6)}\n\n"
+          f"{bullets(6)}\n\n{num_line}"
           f"Six items a day, every line linked to the organisation that said it. Scoreboard of who actually says \"SI\": {url}")
     ig = (f"Today in SI, {DATE_LONG}.\n\n"
           f"{bullets(3)}\n\n"
+          f"{('Number of the day: ' + num['value'] + ' – ' + num.get('label', '') + chr(10) + chr(10)) if num.get('value') else ''}"
           f"Three more on the page, every line linked to its source. Link in bio.\n\n"
           f"#superintelligence #SI #AI #technews #openai #anthropic #googledeepmind #nvidia #meta #mistral #welcometosi")
     # X: no URL (X charges per URL post); link lives in bio
@@ -220,7 +223,7 @@ def rss(editions):
            f'<atom:link href="{BASE_URL}/feed.xml" rel="self" type="application/rss+xml"/>']
     for e in editions[:30]:
         pub = dt.datetime.fromisoformat(e["date"]).replace(hour=6, minute=30, tzinfo=dt.timezone.utc)
-        out += ['<item>', f'<title>{esc(e["title"])}</title>', f'<link>{BASE_URL}/?e={e["date"]}</link>',
+        out += ['<item>', f'<title>{esc(e["title"])}</title>', f'<link>{esc(e.get("url", BASE_URL + "/editions/" + e["date"] + "/"))}</link>',
                 f'<guid isPermaLink="false">welcome-to-si-{e["date"]}</guid>',
                 f'<pubDate>{pub.strftime("%a, %d %b %Y %H:%M:%S GMT")}</pubDate>',
                 f'<description>{esc(e["description"])}</description>',
@@ -243,12 +246,16 @@ def main():
                          "stories": [f"{base}/story-{i}.png" for i in range(1, min(3, len(items)) + 1)]}}
     with open(os.path.join(SITE, "social", "latest.json"), "w", encoding="utf-8") as fh:
         json.dump(latest, fh, ensure_ascii=False, indent=1)
-    # editions list for RSS
+    # editions list (shared with render.py) – update today's entry, keep the rest
     ed_path = os.path.join(HERE, "editions.json")
     editions = json.load(open(ed_path, encoding="utf-8")) if os.path.exists(ed_path) else []
-    editions = [e for e in editions if e["date"] != DATE]
-    editions.insert(0, {"date": DATE, "title": f"Today in SI, {DATE_LONG}",
-                        "description": t["linkedin"], "image": latest["images"]["wide"]})
+    entry = next((e for e in editions if e["date"] == DATE), None)
+    if entry is None:
+        entry = {"date": DATE}
+        editions.append(entry)
+    entry.update({"title": f"Today in SI, {DATE_LONG}", "description": t["linkedin"],
+                  "image": latest["images"]["wide"], "url": f"{BASE_URL}/editions/{DATE}/"})
+    entry.setdefault("summary", "; ".join(it["headline"] for it in items[:3]))
     editions.sort(key=lambda e: e["date"], reverse=True)
     with open(ed_path, "w", encoding="utf-8") as fh:
         json.dump(editions[:60], fh, ensure_ascii=False, indent=1)

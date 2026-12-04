@@ -17,9 +17,16 @@ Hitrost pulls and deploys automatically through a GitHub webhook (live within ~1
    - `items`: 5–6 entries. `lab` = who said it; `headline` = plain, specific, no hype; `body` = 3–5 sentences
      of facts with numbers and dates, written from the source, in British English; `sources` = the primary
      links only (lab blog, newsroom, paper). Never cite a rewrite of a rewrite. No "revolutionary", "game-changing".
+   - `number`: the number of the day – `value` (short, e.g. "$2.5B", "1M tokens", "70 partners"), `label`
+     (one sentence, what the number is), `source` {label, url} (primary). Pick the most concrete figure from
+     today's items. Required every day.
    - `scoreboard`: keep it. Update `as_of` and entries only when there is a new primary-source fact about who
      uses "super intelligence (SI)" vs "AI" (a company blog, an earnings call transcript, a government page).
-4. `python3 render.py` – writes `index.html`, `news.json`, `sitemap.xml` to the repo root.
+     When an organisation flips, also append to `scoreboard.changes` {date, who, to: "SI" or "AI", note}
+     (date = date of the primary source, not today). Never backdate or invent entries.
+4. `python3 render.py` – writes `index.html`, `editions/YYYY-MM-DD/index.html` (permanent archive copy),
+   `editions/index.html`, `about.html`, `news.json`, `sitemap.xml` to the repo root and updates
+   `_tools/editions.json`. Never delete anything under `editions/`.
 5. `python3 social_render.py` – writes `social/YYYY-MM-DD/*.png` (feed card, 3 story cards, wide card),
    `social/latest.json` (texts per platform) and `feed.xml`. Pillow only; no browser needed.
 6. Quick check: `index.html` contains today's date in the stamp, no empty lab blocks, no placeholder text;

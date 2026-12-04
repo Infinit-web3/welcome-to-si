@@ -56,9 +56,19 @@
    ]
   }
  ],
+ "number": {
+  "value": "$2.5B",
+  "label": "in compute and model access committed by the 70-partner Genesis Mission consortium, one year after the executive order",
+  "source": {"label": "NVIDIA blog, 3 December", "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"}
+ },
  "scoreboard": {
   "as_of": "2026-12-03",
   "intro": "On 29 September 2026 an executive order made 'Super Intelligence' and 'SI' the official terms for US federal agencies. Ten weeks on, who actually says it:",
+  "changes": [
+   {"date": "2026-12-03", "who": "NVIDIA", "to": "SI", "note": "GTC Washington blog posts write 'super intelligence (SI)' throughout"},
+   {"date": "2026-11-02", "who": "Meta", "to": "SI", "note": "MIT Technology Review reports Zuckerberg said SI throughout the Q3 earnings call"},
+   {"date": "2026-09-29", "who": "US federal agencies", "to": "SI", "note": "Executive order makes 'Super Intelligence (SI)' the official term"}
+  ],
   "adopted": [
    {"who": "US federal agencies", "note": "ICE solicitations ask for 'SI-powered' systems; NIH runs a transition banner; FTC releases use the word"},
    {"who": "NVIDIA", "note": "blog posts from GTC Washington, 3 December, write 'super intelligence (SI)' throughout; Jensen Huang still says AI in person"},
