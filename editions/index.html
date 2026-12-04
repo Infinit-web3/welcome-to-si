@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Welcome to SI – Archive</title>
+<meta name="description" content="All editions of the daily SI briefing, newest first.">
+<link rel="canonical" href="https://welcome-to.si/editions/">
+<link rel="alternate" type="application/rss+xml" title="Welcome to SI" href="https://welcome-to.si/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Welcome to SI">
+<meta property="og:title" content="Welcome to SI – Archive">
+<meta property="og:description" content="All editions of the daily SI briefing, newest first.">
+<meta property="og:url" content="https://welcome-to.si/editions/">
+<meta property="og:image" content="https://welcome-to.si/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1420'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='30' fill='%23ffd400'%3ESI%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0e1420">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<style>
+:root {
+  --paper: #ffffff; --paper-2: #f1f3f6; --ink: #0e1420; --ink-2: #596170; --line: #d9dde4;
+  --si: #ffd400; --si-ink: #0e1420; --ok: #1f8f4e;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif; --body: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #0f131a; --paper-2: #181d26; --ink: #f2f4f7; --ink-2: #a7afbc; --line: #2b323e; color-scheme: dark; } }
+:root[data-theme="dark"] { --paper: #0f131a; --paper-2: #181d26; --ink: #f2f4f7; --ink-2: #a7afbc; --line: #2b323e; color-scheme: dark; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--display); margin: 0; line-height: 1.1; text-wrap: balance; }
+h1 { font-stretch: 125%; font-weight: 800; font-size: clamp(2.4rem, 7vw, 4.6rem); line-height: 0.95; letter-spacing: -0.01em; }
+h1 a { text-decoration: none; }
+h2 { font-stretch: 125%; font-weight: 800; font-size: clamp(1.6rem, 3.6vw, 2.3rem); }
+h3 { font-stretch: 100%; font-weight: 700; font-size: 1.3rem; line-height: 1.25; }
+p { margin: 0; }
+.muted { color: var(--ink-2); }
+:focus-visible { outline: 3px solid var(--si); outline-offset: 2px; }
+
+.mast { display: grid; gap: 18px; padding-block: 26px 26px; border-bottom: 3px solid var(--ink); }
+.mast-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+.mast nav { display: flex; gap: 20px; flex-wrap: wrap; font-weight: 500; font-size: 0.95rem; }
+.mast nav a { text-decoration: none; }
+.mast nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.dateline { display: flex; gap: 10px 28px; flex-wrap: wrap; align-items: center; color: var(--ink-2); font-size: 0.95rem; }
+.dateline strong { color: var(--ink); font-weight: 600; }
+.stamp { display: inline-block; background: var(--si); color: var(--si-ink); font-weight: 700; padding: 3px 10px; border-radius: 6px; font-size: 0.9rem; }
+.standfirst { max-width: 58ch; font-size: 1.15rem; line-height: 1.45; text-wrap: pretty; }
+.follow { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.follow span { color: var(--ink-2); font-size: 0.9rem; margin-right: 4px; }
+.pill { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--line); font-weight: 600; font-size: 0.9rem; text-decoration: none; }
+.pill:hover { border-color: var(--ink); }
+.pill.primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.pill.primary:hover { background: var(--si); color: var(--si-ink); border-color: var(--si); }
+
+.edition-banner { background: var(--paper-2); border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.edition-banner .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-block: 10px; }
+.edition-banner a { font-weight: 600; }
+
+.hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px; padding-block: 34px; border-bottom: 1px solid var(--line); }
+.num { display: grid; gap: 8px; align-content: start; }
+.num .kicker { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
+.num .value { font-family: var(--display); font-stretch: 125%; font-weight: 800; font-size: clamp(3rem, 9vw, 5.6rem); line-height: 0.95; letter-spacing: -0.02em; }
+.num .label { max-width: 40ch; font-size: 1.05rem; text-wrap: pretty; }
+.num .src { font-size: 0.9rem; }
+.meter { display: grid; gap: 12px; align-content: start; padding: 22px; border-radius: 16px; background: var(--paper-2); }
+.meter .kicker { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
+.meter .big { font-family: var(--display); font-stretch: 125%; font-weight: 800; font-size: clamp(1.6rem, 4vw, 2.4rem); line-height: 1.05; }
+.meter .big b { color: var(--ok); }
+.bar { display: flex; height: 14px; border-radius: 7px; overflow: hidden; background: var(--line); }
+.bar i { display: block; height: 100%; background: var(--si); }
+.meter .legend { display: flex; justify-content: space-between; gap: 12px; font-size: 0.9rem; color: var(--ink-2); flex-wrap: wrap; }
+.meter .last { font-size: 0.95rem; }
+.meter .last strong { font-weight: 700; }
+.meter a.more { font-weight: 600; font-size: 0.9rem; }
+
+section { padding-block: 48px; border-bottom: 1px solid var(--line); }
+.sec-head { display: grid; gap: 10px; margin-bottom: 28px; }
+.sec-head p { max-width: 62ch; text-wrap: pretty; }
+
+.briefing { display: grid; gap: 34px; max-width: 72ch; }
+.item { display: grid; gap: 10px; }
+.item p { text-wrap: pretty; }
+.chip { justify-self: start; display: inline-flex; align-items: center; height: 24px; padding: 0 9px; border-radius: 6px; background: var(--paper-2); font-size: 0.82rem; font-weight: 600; color: var(--ink-2); }
+.src { font-size: 0.9rem; color: var(--ink-2); display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.src a { color: var(--ink); text-underline-offset: 3px; }
+
+.share { display: grid; grid-template-columns: 220px 1fr; gap: 24px; align-items: center; }
+.share img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); display: block; }
+.share .btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.share p { max-width: 56ch; }
+
+.board { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.col { border-top: 3px solid var(--ink); padding-top: 14px; }
+.col.yes { border-top-color: var(--si); }
+.col h3 { font-size: 1.05rem; margin-bottom: 10px; }
+.col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.col li { display: grid; gap: 2px; font-size: 0.95rem; }
+.col li span { color: var(--ink-2); }
+.timeline { margin-top: 28px; border-top: 1px solid var(--line); padding-top: 18px; }
+.timeline h3 { font-size: 1.05rem; margin-bottom: 10px; }
+.timeline ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.timeline li { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 10px; font-size: 0.95rem; }
+.timeline time { color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.timeline .to { display: inline-block; padding: 0 6px; border-radius: 4px; background: var(--si); color: var(--si-ink); font-weight: 700; font-size: 0.8rem; margin-right: 6px; }
+#scoreboard .src { margin-top: 18px; }
+
+.labs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 32px; }
+.lab { min-width: 0; display: grid; gap: 10px; align-content: start; }
+.lab h3 { font-size: 1.05rem; padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
+.lab h3 a { text-decoration: none; }
+.lab h3 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.lab ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.lab li { display: grid; grid-template-columns: 3.4em minmax(0, 1fr); gap: 8px; font-size: 0.95rem; line-height: 1.4; }
+.lab time { color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lab a { text-decoration: none; }
+.lab a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.subscribe { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; align-items: center; }
+.subscribe form { display: flex; gap: 8px; flex-wrap: wrap; }
+.subscribe input[type=email] { flex: 1 1 220px; min-height: 44px; padding: 0 14px; border-radius: 8px; border: 1.5px solid var(--line); background: var(--paper); color: var(--ink); font: inherit; }
+.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 8px; border: 2px solid var(--ink); font-weight: 600; text-decoration: none; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.btn:hover { background: var(--ink); color: var(--paper); }
+.btn.si { background: var(--si); border-color: var(--si); color: var(--si-ink); }
+.btn.si:hover { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+
+.promo { display: flex; gap: 20px 32px; align-items: center; flex-wrap: wrap; }
+.promo img { height: 32px; width: auto; }
+.promo p { max-width: 56ch; }
+
+.archive { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; max-width: 72ch; }
+.archive li { display: grid; gap: 4px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.archive a { font-weight: 700; text-decoration: none; font-size: 1.1rem; }
+.archive a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.archive p { color: var(--ink-2); font-size: 0.95rem; }
+
+.prose { max-width: 68ch; display: grid; gap: 16px; }
+.prose h2 { font-size: 1.5rem; margin-top: 18px; }
+.prose ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+
+footer { padding-block: 32px 48px; display: grid; gap: 12px; color: var(--ink-2); font-size: 0.95rem; }
+footer .addr { color: var(--ink); font-weight: 600; user-select: all; }
+footer p { max-width: 70ch; text-wrap: pretty; }
+footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
+
+@media (max-width: 860px) { .labs { grid-template-columns: 1fr 1fr; } .hero, .subscribe { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .labs, .board, .share { grid-template-columns: 1fr; } section { padding-block: 36px; } .share { gap: 16px; } .share img { max-width: 260px; } }
+</style>
+</head>
+<body>
+<header class="wrap mast">
+  <div class="mast-top">
+    <h1><a href="/">Welcome to SI</a></h1>
+    <nav aria-label="Sections">
+      <a href="/#today">Today</a>
+      <a href="/#scoreboard">Who says SI</a>
+      <a href="/#labs">From the labs</a>
+      <a href="/editions/">Archive</a>
+      <a href="/about.html">How it's made</a>
+      <a href="https://made-with.si/" rel="noopener">The badge</a>
+    </nav>
+  </div>
+  <p class="standfirst">What the labs said today, read straight from the labs. One page, updated daily, every line linked to the organisation that said it.</p>
+  <div class="follow"><span>Follow</span>
+      <a class="pill primary" href="#subscribe">Email</a>
+      <a class="pill" href="/feed.xml">RSS</a>
+      <a class="pill" href="https://www.instagram.com/welcome.to.si/" rel="noopener">Instagram</a>
+      <a class="pill" href="https://www.facebook.com/profile.php?id=61596821747337" rel="noopener">Facebook</a>
+    </div>
+</header>
+<main class="wrap">
+  <section>
+    <div class="sec-head"><h2>Archive</h2><p class="muted">Every edition, newest first. Each one keeps its own link and card.</p></div>
+    <ol class="archive"><li><a href="/editions/2026-12-04/">Today in SI, Friday, 4 December 2026</a><p>Alibaba ships Qwen 4, an open multimodal model built to run on-device; OpenAI explains how it measures alignment, and admits what each method misses; Mistral turns on watermarks and C2PA metadata for everything its models generate</p></li></ol>
+  </section>
+</main>
+<footer class="wrap">
+  <nav><a href="/">Latest</a><a href="/editions/">Archive</a><a href="/about.html">How it's made</a><a href="/feed.xml">RSS</a><a href="https://www.instagram.com/welcome.to.si/" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61596821747337" rel="noopener">Facebook</a><a href="https://x.com/welcometosi" rel="noopener">X</a></nav>
+  <p>Welcome to SI is assembled each morning from primary sources only. Questions, corrections, sponsorship: <span class="addr">hello@made-with.si</span>.</p>
+  <p>Part of the SI family: made-with.si, generated-by.si, designed-by.si, driven-by.si, expert-in.si. Infinit d.o.o., Ljubljana, Slovenia. © 2026.</p>
+</footer>
+</body>
+</html>
