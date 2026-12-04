@@ -33,8 +33,8 @@ def log(*a):
     print(*a, file=sys.stderr, flush=True)
 
 
-def graph(method, path, **params):
-    params["access_token"] = TOKEN
+def graph(method, path, _token=None, **params):
+    params["access_token"] = _token or TOKEN
     data = urllib.parse.urlencode(params).encode()
     url = f"{GRAPH}/{path}"
     if method == "GET":
@@ -131,11 +131,22 @@ def main():
         log("images not live yet, aborting:", pending)
         return 3
 
+    # Posting as the Page needs a *Page* access token, not the system-user token itself
+    # (otherwise Graph answers "(#200) publish_actions ... deprecated").
+    page_token = None
+    if any(k == "facebook" for k, _, _ in plan):
+        try:
+            page_token = graph("GET", PAGE_ID, fields="access_token")["access_token"]
+        except Exception as e:
+            log("could not get Page access token:", e)
+
     rc = 0
     for kind, img, txt in plan:
         try:
             if kind == "facebook":
-                r = graph("POST", f"{PAGE_ID}/photos", url=img, message=txt, published="true")
+                if not page_token:
+                    raise RuntimeError("no Page access token (system user needs pages_manage_posts on this Page)")
+                r = graph("POST", f"{PAGE_ID}/photos", _token=page_token, url=img, message=txt, published="true")
                 today["facebook"] = r.get("post_id") or r.get("id")
                 log("facebook ok", today["facebook"])
             elif kind == "instagram":
