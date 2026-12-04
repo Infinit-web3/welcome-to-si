@@ -255,7 +255,7 @@ def masthead(nav_archive=True, home_link=False):
     <h1>{h1}</h1>
     <nav aria-label="Sections">
       <a href="/#today">Today</a>
-      <a href="/#voices">Voices</a>
+      {'<a href="/#voices">Voices</a>' if voices_list() else ''}
       <a href="/#scoreboard">Who says SI</a>
       <a href="/#labs">From the labs</a>
       <a href="/editions/">Archive</a>

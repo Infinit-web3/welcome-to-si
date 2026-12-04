@@ -41,6 +41,9 @@ Hitrost pulls and deploys automatically through a GitHub webhook (live within ~1
      paper, thread, talk, report. `where` is the platform or outlet (Bluesky, Substack, Hacker News, arXiv…).
      `date` is the post's date. Never invent a quote; if you cannot open the source, drop it.
    - The first item should be a short, strong quote (≤ 220 chars): it becomes the day's quote card on IG/FB.
+   - If `voices_raw.json` holds fewer than 10 candidates in `bluesky` + `essays` + `hn` together (the network
+     policy blocked the hosts – check its `errors`), leave `voices` out of briefing.json entirely: the page and the
+     social run then simply skip the section and the quote card. Say so in the report, with the blocked hosts.
 4. `python3 render.py` – writes `index.html`, `editions/YYYY-MM-DD/index.html` (permanent archive copy),
    `editions/index.html`, `about.html`, `news.json`, `sitemap.xml` to the repo root and updates
    `_tools/editions.json`. Never delete anything under `editions/`.
