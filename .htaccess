@@ -1,0 +1,2 @@
+RedirectMatch 404 ^/_tools/
+RedirectMatch 404 ^/README\.md$
