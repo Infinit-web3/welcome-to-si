@@ -7,7 +7,10 @@
    "headline": "Alibaba ships Qwen 4, an open multimodal model built to run on-device",
    "body": "Qwen4-35B-A3B landed on Hugging Face on 4 December under Apache-2.0. It is a natively multimodal mixture-of-experts model: about 35B main parameters with 3.8B active per token, plus 20.5B per-layer n-gram embedding parameters, so roughly 56B in total. It takes text, images and video, has a 1M-token context window, ships in BF16, FP8, GGUF and MLX quantisations with a multi-token-prediction drafter, and had day-zero support in transformers, llama.cpp, vLLM, SGLang and MLX.",
    "sources": [
-    {"label": "Hugging Face: Welcome Qwen 4", "url": "https://huggingface.co/blog/qwen4"}
+    {
+     "label": "Hugging Face: Welcome Qwen 4",
+     "url": "https://huggingface.co/blog/qwen4"
+    }
    ]
   },
   {
@@ -15,8 +18,14 @@
    "headline": "OpenAI explains how it measures alignment, and admits what each method misses",
    "body": "A 3 December post lays out three approaches: static evals for known failure modes, monitoring behaviour in production, and AI agents that adversarially try to elicit misalignment. OpenAI is unusually plain about the limits: static evals are open to metagaming by models that reason about being tested, production monitoring can miss rare failures and safeguards can mask what a model would otherwise do, and finding a failure in an adversarial setup says nothing about how often it happens in deployment. A day earlier its economic research team published data on how business use of frontier reasoning models is growing by role.",
    "sources": [
-    {"label": "OpenAI: How we measure alignment", "url": "https://openai.com/index/how-we-measure-alignment"},
-    {"label": "OpenAI: The demand for frontier intelligence", "url": "https://openai.com/index/the-demand-for-frontier-intelligence"}
+    {
+     "label": "OpenAI: How we measure alignment",
+     "url": "https://openai.com/index/how-we-measure-alignment"
+    },
+    {
+     "label": "OpenAI: The demand for frontier intelligence",
+     "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    }
    ]
   },
   {
@@ -24,8 +33,14 @@
    "headline": "Mistral turns on watermarks and C2PA metadata for everything its models generate",
    "body": "Since 2 December every output from Mistral's Vibe product carries an imperceptible watermark plus signed C2PA metadata, except OCR and speech transcription; API and Studio users can switch marking on per request. Mistral also released a detection API and a public verification page, and frames the whole thing as EU AI Act compliance. The day after, it introduced Crash Dynamics, a physics foundation model that predicts how a car body deforms in a frontal impact in seconds, with open weights promised for January 2027.",
    "sources": [
-    {"label": "Mistral: Content authenticity and detection tools", "url": "https://mistral.ai/news/content-authenticity/"},
-    {"label": "Mistral: Introducing Mistral Crash Dynamics", "url": "https://mistral.ai/news/mistral-crash-dynamics/"}
+    {
+     "label": "Mistral: Content authenticity and detection tools",
+     "url": "https://mistral.ai/news/content-authenticity/"
+    },
+    {
+     "label": "Mistral: Introducing Mistral Crash Dynamics",
+     "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+    }
    ]
   },
   {
@@ -33,8 +48,14 @@
    "headline": "Gemini API lets agents change their rules mid-conversation without losing the cache",
    "body": "In preview from 3 December, the Interactions API accepts a system_input step on any turn, carrying new system instructions or tool definitions with the same authority as the top-level instruction, while earlier turns stay cached. Until now a change meant either smuggling instructions into a user message or re-processing the whole history. Google's example runs on gemini-4-neon. Separately, DeepMind released CellGemma on 1 December, an open model that predicts how human cells respond to candidate drugs; with academic partners it found compounds that make resistant tumour cells sensitive to CAR T therapy, verified in the lab.",
    "sources": [
-    {"label": "Google: Mid-conversation instructions in the Gemini API", "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"},
-    {"label": "DeepMind: CellGemma", "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"}
+    {
+     "label": "Google: Mid-conversation instructions in the Gemini API",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+     "label": "DeepMind: CellGemma",
+     "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    }
    ]
   },
   {
@@ -42,8 +63,14 @@
    "headline": "NVIDIA takes stock of the US Genesis Mission after one year, and calls it all SI",
    "body": "At GTC Washington, D.C. on 3 December, DOE under secretary Darío Gil and NVIDIA's Ian Buck said the Genesis Mission has gone from executive order to hundreds of projects chosen from more than 5,000 proposals, with a 70-partner consortium committing $2.5 billion in compute and model access. NVIDIA is in more than 170 phase-one projects and all 14 grand challenges, on top of the $1 billion it pledged in July. Gil expects about 75% of the national labs' tokens to come from open models. Note the wording: NVIDIA's own write-ups from the event now say 'super intelligence (SI)' throughout.",
    "sources": [
-    {"label": "NVIDIA: DOE's Darío Gil and NVIDIA's Ian Buck on Genesis", "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"},
-    {"label": "NVIDIA: Gilad Shainer on networking SI factories", "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"}
+    {
+     "label": "NVIDIA: DOE's Darío Gil and NVIDIA's Ian Buck on Genesis",
+     "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
+    },
+    {
+     "label": "NVIDIA: Gilad Shainer on networking SI factories",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
+    }
    ]
   },
   {
@@ -51,43 +78,204 @@
    "headline": "Nine companies back the US push to post-quantum cryptography",
    "body": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle published a one-paragraph joint statement on 2 December supporting US government guidance to move to the NIST post-quantum algorithms 'as soon as possible' and committing to help organisations and governments migrate. For context, Anthropic is now a public company: its IPO closed on 20 November at $83 per share.",
    "sources": [
-    {"label": "Anthropic: Joint statement on post-quantum cryptography", "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"},
-    {"label": "Anthropic: Closing of initial public offering", "url": "https://www.anthropic.com/news/ipo-close"}
+    {
+     "label": "Anthropic: Joint statement on post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+     "label": "Anthropic: Closing of initial public offering",
+     "url": "https://www.anthropic.com/news/ipo-close"
+    }
    ]
   }
  ],
  "number": {
   "value": "$2.5B",
   "label": "in compute and model access committed by the 70-partner Genesis Mission consortium, one year after the executive order",
-  "source": {"label": "NVIDIA blog, 3 December", "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"}
+  "source": {
+   "label": "NVIDIA blog, 3 December",
+   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
+  }
  },
  "scoreboard": {
   "as_of": "2026-12-03",
   "intro": "On 29 September 2026 an executive order made 'Super Intelligence' and 'SI' the official terms for US federal agencies. Ten weeks on, who actually says it:",
   "changes": [
-   {"date": "2026-12-03", "who": "NVIDIA", "to": "SI", "note": "GTC Washington blog posts write 'super intelligence (SI)' throughout"},
-   {"date": "2026-11-02", "who": "Meta", "to": "SI", "note": "MIT Technology Review reports Zuckerberg said SI throughout the Q3 earnings call"},
-   {"date": "2026-09-29", "who": "US federal agencies", "to": "SI", "note": "Executive order makes 'Super Intelligence (SI)' the official term"}
+   {
+    "date": "2026-12-03",
+    "who": "NVIDIA",
+    "to": "SI",
+    "note": "GTC Washington blog posts write 'super intelligence (SI)' throughout"
+   },
+   {
+    "date": "2026-11-02",
+    "who": "Meta",
+    "to": "SI",
+    "note": "MIT Technology Review reports Zuckerberg said SI throughout the Q3 earnings call"
+   },
+   {
+    "date": "2026-09-29",
+    "who": "US federal agencies",
+    "to": "SI",
+    "note": "Executive order makes 'Super Intelligence (SI)' the official term"
+   }
   ],
   "adopted": [
-   {"who": "US federal agencies", "note": "ICE solicitations ask for 'SI-powered' systems; NIH runs a transition banner; FTC releases use the word"},
-   {"who": "NVIDIA", "note": "blog posts from GTC Washington, 3 December, write 'super intelligence (SI)' throughout; Jensen Huang still says AI in person"},
-   {"who": "Meta", "note": "Zuckerberg used it consistently on the Q3 earnings call; Meta used 'superintelligence' before the order"},
-   {"who": "Elon Musk / xAI", "note": "pledged to rename SpaceXAI to SpaceXSI; mixes SI and AI in his own posts"},
-   {"who": "Microsoft", "note": "shareholder letter talks of a 'Super Intelligence era'; executives said AI on the earnings call"},
-   {"who": "Salesforce", "note": "Benioff proposed SIForce in place of AIForce"}
+   {
+    "who": "US federal agencies",
+    "note": "ICE solicitations ask for 'SI-powered' systems; NIH runs a transition banner; FTC releases use the word"
+   },
+   {
+    "who": "NVIDIA",
+    "note": "blog posts from GTC Washington, 3 December, write 'super intelligence (SI)' throughout; Jensen Huang still says AI in person"
+   },
+   {
+    "who": "Meta",
+    "note": "Zuckerberg used it consistently on the Q3 earnings call; Meta used 'superintelligence' before the order"
+   },
+   {
+    "who": "Elon Musk / xAI",
+    "note": "pledged to rename SpaceXAI to SpaceXSI; mixes SI and AI in his own posts"
+   },
+   {
+    "who": "Microsoft",
+    "note": "shareholder letter talks of a 'Super Intelligence era'; executives said AI on the earnings call"
+   },
+   {
+    "who": "Salesforce",
+    "note": "Benioff proposed SIForce in place of AIForce"
+   }
   ],
   "holding": [
-   {"who": "Amazon, Alphabet", "note": "executives said AI throughout Q3 earnings calls"},
-   {"who": "Anthropic, OpenAI, Google", "note": "signed the White House Accord on Super Intelligence, publish under 'AI'"},
-   {"who": "Pentagon, HHS", "note": "Project Meridian and the Chief Digital and Artificial Intelligence Office keep the old name"},
-   {"who": "Wall Street Journal, Newsmax", "note": "still write AI; the President complained about the Journal on 27 October"}
+   {
+    "who": "Amazon, Alphabet",
+    "note": "executives said AI throughout Q3 earnings calls"
+   },
+   {
+    "who": "Anthropic, OpenAI, Google",
+    "note": "signed the White House Accord on Super Intelligence, publish under 'AI'"
+   },
+   {
+    "who": "Pentagon, HHS",
+    "note": "Project Meridian and the Chief Digital and Artificial Intelligence Office keep the old name"
+   },
+   {
+    "who": "Wall Street Journal, Newsmax",
+    "note": "still write AI; the President complained about the Journal on 27 October"
+   }
   ],
   "sources": [
-   {"label": "MIT Technology Review, 2 November", "url": "https://www.technologyreview.com/2026/11/02/1147932/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test/"},
-   {"label": "Tom's Guide, 1 November", "url": "https://www.tomsguide.com/ai/a-few-tech-leaders-are-rebranding-ai-as-superintelligence-calling-it-that-doesnt-make-it-accurate"},
-   {"label": "NVIDIA blog, 3 December", "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"},
-   {"label": "White House: Inaugurating the era of Super Intelligence", "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/"}
+   {
+    "label": "MIT Technology Review, 2 November",
+    "url": "https://www.technologyreview.com/2026/11/02/1147932/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test/"
+   },
+   {
+    "label": "Tom's Guide, 1 November",
+    "url": "https://www.tomsguide.com/ai/a-few-tech-leaders-are-rebranding-ai-as-superintelligence-calling-it-that-doesnt-make-it-accurate"
+   },
+   {
+    "label": "NVIDIA blog, 3 December",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
+   },
+   {
+    "label": "White House: Inaugurating the era of Super Intelligence",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/"
+   }
+  ]
+ },
+ "voices": {
+  "intro": "What the people who build, study and cover this said today, in their own words. Quotes are verbatim and linked; our context is in grey.",
+  "items": [
+   {
+    "who": "Ethan Mollick",
+    "role": "Professor, Wharton",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-03",
+    "quote": "We have only had real AI agents for a year or so. Moltbook and Gas Town both happened in 2026.",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3rquhaaqs25"
+   },
+   {
+    "who": "Sebastian Raschka",
+    "role": "ML researcher",
+    "where": "sebastianraschka.com",
+    "kind": "essay",
+    "date": "2026-12-03",
+    "quote": "That puts the Chinese and US open-weight leaders about 3 months apart by this measure.",
+    "note": "On the Artificial Analysis Progress Index, Kimi K3.1 Pro trails the proprietary frontier by 93 days and Amazon Ergo by 177. Top of Hacker News on 4 December.",
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+   },
+   {
+    "who": "Zvi Mowshowitz",
+    "role": "Don't Worry About the Vase",
+    "where": "Substack",
+    "kind": "essay",
+    "date": "2026-12-04",
+    "quote": "The only plan I know about that is not handoverism, and that is not at least as doomed or cursed, is to not build superintelligent AIs in the first place.",
+    "note": "'Handoverism': the question of whether the labs' plans amount to letting AIs take charge. He reads Anthropic, OpenAI, Apollo Research and Boaz Barak on it.",
+    "url": "https://thezvi.substack.com/p/being-against-handoverism"
+   },
+   {
+    "who": "Shakeel Hashim",
+    "role": "Transformer",
+    "where": "newsletter",
+    "kind": "essay",
+    "date": "2026-12-04",
+    "quote": "This week, the bar for federal AI legislation ratcheted up a notch.",
+    "note": "Three frontier bills are now before Congress: the SAFE AI Act (Beyer, Jacobs, Maloy), Schiff's MONITOR Act and Trahan's revised FRONTIER Act. SAFE is the first to address 'pacing' and automated AI research.",
+    "url": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress"
+   },
+   {
+    "who": "Alex Hanna",
+    "role": "Director of Research, DAIR",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-03",
+    "quote": "The recent breakdown of legacy systems is not exactly because of “AI”. The more complex answer lies in years-long accrual of tech debt supercharged with the rise of orgs hell-bent on “productivity”.",
+    "note": "Pointing to the latest Mystery AI Hype Theater 3000 newsletter, written with Decca Muldowney.",
+    "url": "https://bsky.app/profile/alexhanna.bsky.social/post/3n3s2mtkuvc2l",
+    "more": {
+     "label": "the newsletter",
+     "url": "https://buttondown.com/maiht3k/archive/why-is-everything-breaking/"
+    }
+   },
+   {
+    "who": "Ed Zitron",
+    "role": "Where's Your Ed At",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-04",
+    "quote": "OpenAI’s revenue growth is flat – and that’s using “annualized revenue” that includes “yearly projections of recent product usage” – and is “roughly where it stood two months ago.” We’re in the endgame now.",
+    "note": "His reading of this week's reporting on OpenAI's revenue; the Guardian reported a tech sell-off on the same fears the same day. The most-liked AI post on Bluesky in our window.",
+    "url": "https://bsky.app/profile/edzitron.com/post/3n3tx5jayhk2k",
+    "more": {
+     "label": "The Guardian on the sell-off",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+    }
+   },
+   {
+    "who": "an.dywa.ng",
+    "role": "pseudonymous cryptography blog",
+    "where": "an.dywa.ng",
+    "kind": "thread",
+    "date": "2026-12-04",
+    "quote": "I suspect the Recent Discovery is not new, but a rediscovery.",
+    "note": "Argues the NSA's elliptic-curve warning matches a weakness suspected since 2015, and that LLMs reproducing it is what made it public. Context for today's post-quantum item.",
+    "url": "https://an.dywa.ng/ecc.html",
+    "more": {
+     "label": "Hacker News thread, 595 points",
+     "url": "https://news.ycombinator.com/item?id=50762585"
+    }
+   },
+   {
+    "who": "Abeba Birhane",
+    "role": "Assistant Professor, Trinity College Dublin",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-04",
+    "quote": "overhearing teens on the train. “I didn’t vote for her because her poster was ai generated” talking about some election for “student council” at their school",
+    "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n3ug3hiehc2t"
+   }
   ]
  }
 }

@@ -9,6 +9,9 @@ so re-running never double-posts. Credentials come from environment variables on
 
 Usage:
   python3 social_post.py            publish whatever is not yet posted for today's edition
+                                    (feed card to FB + IG, 3 IG stories, the Voices quote card to FB + IG,
+                                     and the evening story if the evening run added items)
+  python3 social_post.py --evening  only the evening story (used by the 18:00 run)
   python3 social_post.py --dry-run  print what would be posted, call nothing
   python3 social_post.py --check    verify token + IDs and exit
 
@@ -108,15 +111,25 @@ def main():
     today = posted.setdefault(date, {})
     texts, images = latest["texts"], latest["images"]
 
+    only_evening = "--evening" in sys.argv
     plan = []
-    if "facebook" not in today:
-        plan.append(("facebook", images["feed"], texts["facebook"]))
-    if "instagram" not in today:
-        plan.append(("instagram", images["feed"], texts["instagram"]))
-    done_stories = set(today.get("stories", {}).keys())
-    for i, u in enumerate(images.get("stories", []), 1):
-        if str(i) not in done_stories:
-            plan.append((f"story-{i}", u, ""))
+    if not only_evening:
+        if "facebook" not in today:
+            plan.append(("facebook", images["feed"], texts["facebook"]))
+        if "instagram" not in today:
+            plan.append(("instagram", images["feed"], texts["instagram"]))
+        done_stories = set(today.get("stories", {}).keys())
+        for i, u in enumerate(images.get("stories", []), 1):
+            if str(i) not in done_stories:
+                plan.append((f"story-{i}", u, ""))
+        # second feed post: the day's quote card ("Voices")
+        if images.get("voices") and texts.get("voices_facebook") and "voices_facebook" not in today:
+            plan.append(("voices_facebook", images["voices"], texts["voices_facebook"]))
+        if images.get("voices") and texts.get("voices_instagram") and "voices_instagram" not in today:
+            plan.append(("voices_instagram", images["voices"], texts["voices_instagram"]))
+    # evening update: one story (only exists when the evening run added items)
+    if images.get("evening_story") and "evening_story" not in today:
+        plan.append(("evening_story", images["evening_story"], ""))
     if not plan:
         log("nothing to do: edition", date, "already fully posted")
         return 0
@@ -134,7 +147,7 @@ def main():
     # Posting as the Page needs a *Page* access token, not the system-user token itself
     # (otherwise Graph answers "(#200) publish_actions ... deprecated").
     page_token = None
-    if any(k == "facebook" for k, _, _ in plan):
+    if any(k in ("facebook", "voices_facebook") for k, _, _ in plan):
         try:
             page_token = graph("GET", PAGE_ID, fields="access_token")["access_token"]
         except Exception as e:
@@ -143,15 +156,19 @@ def main():
     rc = 0
     for kind, img, txt in plan:
         try:
-            if kind == "facebook":
+            if kind in ("facebook", "voices_facebook"):
                 if not page_token:
                     raise RuntimeError("no Page access token (system user needs pages_manage_posts on this Page)")
                 r = graph("POST", f"{PAGE_ID}/photos", _token=page_token, url=img, message=txt, published="true")
-                today["facebook"] = r.get("post_id") or r.get("id")
-                log("facebook ok", today["facebook"])
-            elif kind == "instagram":
-                today["instagram"] = ig_publish(IG_ID, image_url=img, caption=txt)
-                log("instagram feed ok", today["instagram"])
+                today[kind] = r.get("post_id") or r.get("id")
+                log(kind, "ok", today[kind])
+            elif kind in ("instagram", "voices_instagram"):
+                today[kind] = ig_publish(IG_ID, image_url=img, caption=txt)
+                log(kind, "ok", today[kind])
+                time.sleep(3)
+            elif kind == "evening_story":
+                today["evening_story"] = ig_publish(IG_ID, image_url=img, media_type="STORIES")
+                log("evening story ok", today["evening_story"])
             else:
                 n = kind.split("-")[1]
                 mid = ig_publish(IG_ID, image_url=img, media_type="STORIES")

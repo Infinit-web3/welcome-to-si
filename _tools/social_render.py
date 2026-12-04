@@ -161,6 +161,87 @@ def story_card(path, it, W=1080, H=1920):
     im.save(path, optimize=True)
 
 
+def voices_list():
+    v = brief.get("voices")
+    if isinstance(v, dict):
+        return v.get("items") or []
+    return v or []
+
+
+def pick_voice():
+    """The quote for the card: the first voice short enough to read on a phone; else the shortest."""
+    vs = voices_list()
+    if not vs:
+        return None
+    ok = [v for v in vs if len(v.get("quote", "")) <= 220]
+    return ok[0] if ok else min(vs, key=lambda v: len(v.get("quote", "")))
+
+
+def voices_card(path, v, W=1080, H=1350):
+    """Quote card for the feed: one verbatim quote, attribution, date."""
+    im = Image.new("RGB", (W, H), INK)
+    d = ImageDraw.Draw(im)
+    m = 72
+    y = m
+    y = stamp(d, m, y, f"Voices · {DATE_SHORT}") + 26
+    y = wordmark(d, m, y) + 20
+    top_free, bottom_free = y, H - m - 120   # area between the masthead and the footer rule
+    q = v["quote"].strip()
+    size = 80 if len(q) < 80 else 68 if len(q) < 140 else 56 if len(q) < 220 else 46
+    fnt, lines = fit_lines(d, q, W - 2 * m, 10, size, 700, 100, min_size=36)
+    sub = " · ".join(x for x in (v.get("role", ""), v.get("where", ""), dt.date.fromisoformat(v["date"]).strftime("%-d %B") if v.get("date") else "") if x)
+    sf, slines = fit_lines(d, sub, W - 2 * m, 2, 30, 500, 100, min_size=24)
+    n_more = max(len(voices_list()) - 1, 0)
+    block = 150 + len(lines) * fnt.size * 1.18 + 40 + 34 + 52 + len(slines) * 30 * 1.25 + (70 if n_more else 0)
+    y = max(top_free, top_free + (bottom_free - top_free - block) / 2)
+    # big yellow opening quote mark
+    qf = font(260, 800, 125)
+    d.text((m - 10, y - 60), "“", font=qf, fill=YELLOW)
+    y += 150
+    y = draw_lines(d, m, y, lines, fnt, PAPER, 1.18) + 40
+    d.line((m, y, m + 140, y), fill=YELLOW, width=6)
+    y += 34
+    who = font(40, 700, 100)
+    d.text((m, y), v["who"], font=who, fill=PAPER)
+    y += 52
+    y = draw_lines(d, m, y, slines, sf, MUTED, 1.25)
+    if n_more:
+        y += 40
+        mf = font(28, 600, 100)
+        d.text((m, y), f"+ {n_more} more voices today on welcome-to.si", font=mf, fill=YELLOW)
+    footer(d, W, H, m)
+    im.save(path, optimize=True)
+
+
+def evening_story(path, ev, W=1080, H=1920):
+    """Story for the evening update: up to 3 new headlines."""
+    its = ev.get("items") or []
+    im = Image.new("RGB", (W, H), INK)
+    d = ImageDraw.Draw(im)
+    m = 84
+    y = 260
+    y = stamp(d, m, y, f"Evening update · {DATE_SHORT}", size=28) + 30
+    t = font(34, 500, 100)
+    d.text((m, y), f"{len(its)} more from the labs since this morning", font=t, fill=MUTED)
+    y += 70
+    per = (1600 - y) / max(len(its[:3]), 1)
+    for it in its[:3]:
+        top = y
+        y = chip(d, m, y, it["lab"], size=26) + 18
+        fnt, lines = fit_lines(d, it["headline"], W - 2 * m, 4, 58, 800, 100, min_size=40)
+        y = draw_lines(d, m, y, lines, fnt, PAPER, 1.06)
+        y = top + per
+        if it is not its[:3][-1]:
+            d.line((m, y - 26, W - m, y - 26), fill=(45, 52, 66), width=2)
+    fnt = font(36, 700, 100)
+    d.line((m, 1650, W - m, 1650), fill=PAPER, width=3)
+    d.text((m, 1672), "welcome-to.si", font=fnt, fill=YELLOW)
+    f2 = font(26, 500, 100)
+    note = "Full update · link in bio"
+    d.text((W - m - d.textlength(note, font=f2), 1680), note, font=f2, fill=MUTED)
+    im.save(path, optimize=True)
+
+
 def wide_card(path, W=1600, H=900):
     im = Image.new("RGB", (W, H), INK)
     d = ImageDraw.Draw(im)
@@ -207,7 +288,23 @@ def texts():
             break
         x += line
     x += "\nAll six, sourced, in bio."
-    return {"facebook": fb, "linkedin": li, "instagram": ig, "x": x.strip()}
+    out = {"facebook": fb, "linkedin": li, "instagram": ig, "x": x.strip()}
+
+    v = pick_voice()
+    if v:
+        who = v["who"] + (f", {v['role']}" if v.get("role") else "")
+        others = [w["who"] for w in voices_list() if w is not v][:6]
+        more = (" Also today: " + ", ".join(others) + ".") if others else ""
+        out["voices_facebook"] = (f"Voices, {DATE_LONG}. What the people who build and study this said today, in their own words:\n\n"
+                                  f"“{v['quote']}”\n— {who}, {v.get('where', '')}\n\n{more}\n\nEvery quote verbatim and linked to the original: {url}#voices")
+        out["voices_instagram"] = (f"“{v['quote']}”\n— {who}\n\n"
+                                   f"Voices, {DATE_LONG}: {len(voices_list())} things said today by the people who build, study and cover this.{more} "
+                                   f"Every quote verbatim and linked on the page. Link in bio.\n\n"
+                                   f"#AI #superintelligence #SI #technews #bluesky #welcometosi")
+    ev = brief.get("evening") or {}
+    if ev.get("items"):
+        out["evening"] = (f"Evening update, {DATE_LONG}: " + "; ".join(it["headline"] for it in ev["items"][:3]) + f". {url}#evening")
+    return out
 
 
 # ---------- RSS ----------
@@ -244,6 +341,14 @@ def main():
     latest = {"date": DATE, "texts": t,
               "images": {"feed": f"{base}/feed.png", "wide": f"{base}/wide.png",
                          "stories": [f"{base}/story-{i}.png" for i in range(1, min(3, len(items)) + 1)]}}
+    v = pick_voice()
+    if v:
+        voices_card(os.path.join(out_dir, "voices.png"), v)
+        latest["images"]["voices"] = f"{base}/voices.png"
+    ev = brief.get("evening") or {}
+    if ev.get("items"):
+        evening_story(os.path.join(out_dir, "story-evening.png"), ev)
+        latest["images"]["evening_story"] = f"{base}/story-evening.png"
     with open(os.path.join(SITE, "social", "latest.json"), "w", encoding="utf-8") as fh:
         json.dump(latest, fh, ensure_ascii=False, indent=1)
     # editions list (shared with render.py) – update today's entry, keep the rest

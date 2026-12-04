@@ -24,19 +24,37 @@ Hitrost pulls and deploys automatically through a GitHub webhook (live within ~1
      uses "super intelligence (SI)" vs "AI" (a company blog, an earnings call transcript, a government page).
      When an organisation flips, also append to `scoreboard.changes` {date, who, to: "SI" or "AI", note}
      (date = date of the primary source, not today). Never backdate or invent entries.
+   - A new day's briefing.json has NO `evening` key (the evening run adds it) – do not carry yesterday's over.
+3b. Voices – what people said about it. `python3 fetch_voices.py` (about 10 s, no keys) writes `voices_raw.json`:
+   `bluesky` (posts from ~115 named researchers, founders, reporters and orgs, sorted by engagement, with
+   `group` research/writer/policy/press/org), `essays` (named newsletters and blogs, last 48 h), `press` (AI desks),
+   `hn` (AI stories on the Hacker News front page), `papers` (Hugging Face daily papers by upvotes + arXiv IDs people
+   linked to), `reddit` (often empty – Reddit blocks cloud IPs; fine). Pick 5–8 for `briefing.json["voices"]`:
+   `{"intro": "...", "items": [{who, role, where, kind, date, quote, note?, url, more?{label,url}}]}`.
+   - Mix them: at least two researchers or lab people, one essay, one reporter; at most one entry per person;
+     at most two from the `press` group (outlet accounts post a lot, they are not the point). Prefer posts that say
+     something – a claim, a number, a position – over links-only posts and jokes. The HN thread or a paper counts
+     when the community clearly cared (hundreds of points / many upvotes).
+   - `quote` is VERBATIM from the post or page (open the URL and copy; trim only at sentence boundaries, never
+     change the meaning, keep their spelling). Max ~280 characters. For an essay, quote one real sentence from the
+     text, not the headline. `note` is our context, one or two sentences, plain, optional. `kind` ∈ post, essay,
+     paper, thread, talk, report. `where` is the platform or outlet (Bluesky, Substack, Hacker News, arXiv…).
+     `date` is the post's date. Never invent a quote; if you cannot open the source, drop it.
+   - The first item should be a short, strong quote (≤ 220 chars): it becomes the day's quote card on IG/FB.
 4. `python3 render.py` – writes `index.html`, `editions/YYYY-MM-DD/index.html` (permanent archive copy),
    `editions/index.html`, `about.html`, `news.json`, `sitemap.xml` to the repo root and updates
    `_tools/editions.json`. Never delete anything under `editions/`.
-5. `python3 social_render.py` – writes `social/YYYY-MM-DD/*.png` (feed card, 3 story cards, wide card),
-   `social/latest.json` (texts per platform) and `feed.xml`. Pillow only; no browser needed.
-6. Quick check: `index.html` contains today's date in the stamp, no empty lab blocks, no placeholder text;
-   `social/latest.json` has today's date.
+5. `python3 social_render.py` – writes `social/YYYY-MM-DD/*.png` (feed card, 3 story cards, wide card, the Voices
+   quote card `voices.png`), `social/latest.json` (texts per platform) and `feed.xml`. Pillow only; no browser needed.
+6. Quick check: `index.html` contains today's date in the stamp, no empty lab blocks, no placeholder text, a
+   `<section id="voices">` with 5–8 figures; `social/latest.json` has today's date and an `images.voices` entry.
 7. Commit and push to `main` from the repository root:
    `cd .. && git add -A && git -c user.name="Welcome to SI bot" -c user.email="hello@made-with.si" commit -m "Edition YYYY-MM-DD" && git push origin main`.
 8. Verify: `curl -s https://welcome-to.si/ | grep -o 'class="stamp">[^<]*'` shows today's date. If it does not
    within 60 s, report it; do not retry the push.
-9. Publish to social (Facebook Page + Instagram feed + 3 stories) – only after step 8 passed, because Meta
-   fetches the images from welcome-to.si: `cd _tools && python3 social_post.py`. It reads the credentials from
+9. Publish to social (Facebook Page + Instagram feed + 3 stories + the Voices quote card as a second post on
+   both) – only after step 8 passed, because Meta fetches the images from welcome-to.si:
+   `cd _tools && python3 social_post.py`. It reads the credentials from
    the environment variables `META_PAGE_TOKEN`, `META_PAGE_ID`, `IG_USER_ID` (never print or commit them) and
    records what went out in `_tools/posted.json`, so a re-run never double-posts. If it reports a failure,
    run it once more after 60 s; if it still fails, report the error text and move on.
@@ -51,3 +69,6 @@ Hitrost pulls and deploys automatically through a GitHub webhook (live within ~1
 - Do not touch `og.png`, `robots.txt`, `.htaccess`.
 - Social texts and cards come from `briefing.json` automatically; do not hand-write posts. Never put the
   token or any credential in a file, a commit message or the report.
+- Voices are quotes, not endorsements: pick for relevance and substance, across the spectrum (builders, critics,
+  policy, reporters). No X/Twitter: its API is pay-per-post and we do not scrape it.
+- There is a second run at 18:06 (see `EVENING.md`); the morning run never touches `evening`.

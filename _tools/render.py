@@ -125,6 +125,23 @@ section { padding-block: 48px; border-bottom: 1px solid var(--line); }
 .src { font-size: 0.9rem; color: var(--ink-2); display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .src a { color: var(--ink); text-underline-offset: 3px; }
 
+.evening { margin-top: 40px; padding-top: 28px; border-top: 2px dashed var(--line); display: grid; gap: 24px; max-width: 72ch; }
+.evening-head { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.evening-head .stamp { background: var(--ink); color: var(--paper); }
+.evening-head span.t { color: var(--ink-2); font-size: 0.95rem; }
+
+.voices { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 36px; }
+.voice { margin: 0; display: grid; gap: 10px; align-content: start; padding-left: 18px; border-left: 4px solid var(--si); }
+.voice blockquote { margin: 0; }
+.voice blockquote p { font-size: 1.12rem; font-weight: 600; line-height: 1.4; text-wrap: pretty; }
+.voice figcaption { display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; font-size: 0.92rem; color: var(--ink-2); }
+.voice figcaption strong { color: var(--ink); font-weight: 700; }
+.voice figcaption a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.voice figcaption a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.voice .note { font-size: 0.95rem; color: var(--ink-2); text-wrap: pretty; }
+.voice .kind { display: inline-block; padding: 0 7px; border-radius: 4px; background: var(--paper-2); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase; }
+#voices .src { margin-top: 28px; }
+
 .share { display: grid; grid-template-columns: 220px 1fr; gap: 24px; align-items: center; }
 .share img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); display: block; }
 .share .btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
@@ -184,7 +201,8 @@ footer p { max-width: 70ch; text-wrap: pretty; }
 footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 
 @media (max-width: 860px) { .labs { grid-template-columns: 1fr 1fr; } .hero, .subscribe { grid-template-columns: 1fr; } }
-@media (max-width: 560px) { .labs, .board, .share { grid-template-columns: 1fr; } section { padding-block: 36px; } .share { gap: 16px; } .share img { max-width: 260px; } }
+@media (max-width: 860px) { .voices { gap: 24px; } }
+@media (max-width: 560px) { .labs, .board, .share, .voices { grid-template-columns: 1fr; } section { padding-block: 36px; } .share { gap: 16px; } .share img { max-width: 260px; } }
 """
 
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E"
@@ -237,6 +255,7 @@ def masthead(nav_archive=True, home_link=False):
     <h1>{h1}</h1>
     <nav aria-label="Sections">
       <a href="/#today">Today</a>
+      <a href="/#voices">Voices</a>
       <a href="/#scoreboard">Who says SI</a>
       <a href="/#labs">From the labs</a>
       <a href="/editions/">Archive</a>
@@ -292,9 +311,9 @@ def hero_html():
     return '<div class="wrap hero">' + "\n".join(parts) + '</div>'
 
 
-def briefing_html():
+def briefing_html(lst=None):
     out = []
-    for it in items:
+    for it in (items if lst is None else lst):
         srcs = " ".join(f'<a href="{esc(s["url"])}" rel="noopener">{esc(s["label"])}</a>' for s in it["sources"])
         out.append(f'''
       <article class="item">
@@ -304,6 +323,65 @@ def briefing_html():
         <p class="src">{srcs}</p>
       </article>''')
     return "\n".join(out)
+
+
+def evening_block():
+    """Items added by the evening run (briefing.json["evening"] = {time, items}); empty when there was none."""
+    ev = brief.get("evening") or {}
+    ev_items = ev.get("items") or []
+    if not ev_items:
+        return ""
+    when = f'Added {esc(ev.get("time"))} CET' if ev.get("time") else "Added this evening"
+    return f'''
+    <div class="evening" id="evening">
+      <div class="evening-head"><span class="stamp">Evening update</span><span class="t">{when} · {len(ev_items)} more from the labs</span></div>
+      <div class="briefing">{briefing_html(ev_items)}
+      </div>
+    </div>'''
+
+
+def voices_list():
+    v = brief.get("voices")
+    if isinstance(v, dict):
+        return v.get("items") or []
+    return v or []
+
+
+KIND_LABEL = {"post": "post", "essay": "essay", "paper": "paper", "thread": "discussion", "talk": "talk", "report": "report"}
+
+
+def voices_html():
+    vs = voices_list()
+    if not vs:
+        return ""
+    intro = (brief.get("voices") or {}).get("intro") if isinstance(brief.get("voices"), dict) else None
+    intro = intro or "What the people who build, study and cover this said today, in their own words. Quotes are verbatim and linked; our context is in grey."
+    cards = []
+    for v in vs:
+        where = v.get("where", "")
+        date = nice_date(v.get("date")) if v.get("date") else ""
+        link_txt = " · ".join(x for x in (where, date) if x) or "source"
+        role = f'<span>{esc(v["role"])}</span>' if v.get("role") else ""
+        kind = f'<span class="kind">{esc(KIND_LABEL.get(v.get("kind", "post"), v.get("kind")))}</span>' if v.get("kind") else ""
+        note = f'<p class="note">{esc(v["note"])}</p>' if v.get("note") else ""
+        more = v.get("more") or {}
+        more_html = f' <a href="{esc(more["url"])}" rel="noopener">{esc(more.get("label", "more"))} →</a>' if more.get("url") else ""
+        cards.append(f'''
+      <figure class="voice">
+        <blockquote cite="{esc(v["url"])}"><p>“{esc(v["quote"])}”</p></blockquote>
+        <figcaption><strong>{esc(v["who"])}</strong>{role}{kind}<a href="{esc(v["url"])}" rel="noopener">{esc(link_txt)} →</a>{more_html}</figcaption>
+        {note}
+      </figure>''')
+    return f'''
+  <section id="voices">
+    <div class="sec-head">
+      <h2>Voices</h2>
+      <p class="muted">{esc(intro)}</p>
+    </div>
+    <div class="voices">{"".join(cards)}
+    </div>
+    <p class="src">Read every day: about 115 researchers, founders and reporters on Bluesky, 26 newsletters and blogs, the Hacker News front page and Hugging Face's daily papers. <a href="/about.html#voices">How the picks are made</a></p>
+  </section>'''
 
 
 def share_html():
@@ -425,15 +503,16 @@ def edition_page(is_latest):
       <div class="dateline">
         <span class="stamp">{esc(edition_date)}</span>
         <span>Updated <strong>{esc(gen_txt)}</strong></span>
-        <span>Sources: {len([l for l in news["labs"] if l["items"]])} labs, {sum(len(l["items"]) for l in news["labs"])} posts</span>
+        <span>Sources: {len([l for l in news["labs"] if l["items"]])} labs, {sum(len(l["items"]) for l in news["labs"])} posts{(", " + str(len(voices_list())) + " voices") if voices_list() else ""}</span>
         <a href="{esc(edition_url)}">Permanent link</a>
       </div>
       <h2>Today in SI</h2>
       <p class="muted">{esc(brief["edition_note"])}</p>
     </div>
     <div class="briefing">{briefing_html()}
-    </div>
+    </div>{evening_block()}
   </section>
+{voices_html()}
 {share_html()}
 {scoreboard_html()}
   <section id="labs">
@@ -479,12 +558,25 @@ def about_page():
         srcs = "".join(f'<li><a href="{esc(s["home"])}" rel="noopener">{esc(s["name"])}</a></li>' for s in fn.SOURCES)
     except Exception:
         srcs = "".join(f'<li><a href="{esc(l["home"])}" rel="noopener">{esc(l["name"])}</a></li>' for l in news["labs"])
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("fetch_voices", os.path.join(HERE, "fetch_voices.py"))
+        fv = importlib.util.module_from_spec(spec); spec.loader.exec_module(fv)
+        n_accounts = len(fv.BLUESKY)
+        essays = "".join(f'<li>{esc(e["outlet"])} ({esc(e["who"])})</li>' for e in fv.ESSAYS)
+        press = ", ".join(p["outlet"] for p in fv.PRESS)
+    except Exception:
+        n_accounts, essays, press = 115, "", "MIT Technology Review, The Verge, Ars Technica, 404 Media, WIRED"
     body = f'''{masthead(home_link=True)}
 <main class="wrap">
   <section>
     <div class="prose">
       <h2>How Welcome to SI is made</h2>
-      <p>Every morning before 7:00 CET a script collects the newest posts from the labs' own newsrooms and blogs, and an editor model (Claude) picks the five or six that matter, reads each source page and writes the items from the facts in it: numbers, dates, names. Nothing here is a rewrite of someone else's rewrite.</p>
+      <p>Every morning before 7:00 CET a script collects the newest posts from the labs' own newsrooms and blogs, and an editor model (Claude) picks the five or six that matter, reads each source page and writes the items from the facts in it: numbers, dates, names. Nothing here is a rewrite of someone else's rewrite. Around 18:00 CET a second pass adds anything the labs published during the day as an evening update.</p>
+      <h2 id="voices">Voices</h2>
+      <p>"Voices" is the day's conversation around the news: what researchers, founders, policy people and reporters said, in their own words. A second script reads, every day and without any paid API, about {n_accounts} named accounts on Bluesky, {len(fv.ESSAYS) if essays else 26} newsletters and blogs, the AI desks of {esc(press)}, the Hacker News front page and Hugging Face's community-voted daily papers. The editor model picks five to eight entries. Quotes are verbatim, never trimmed into a different meaning, and every one links to the original; where we add context it is set in grey and is ours. We do not read X: its API is pay-per-post and we don't scrape.</p>
+      <p>Newsletters and blogs we read:</p>
+      <ul>{essays}</ul>
       <h2>The rules</h2>
       <ul>
         <li><strong>Primary sources only.</strong> A lab blog, a newsroom post, a paper, a government page. If a story has no primary source, it is left out.</li>
