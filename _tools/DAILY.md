@@ -31,6 +31,9 @@ Hitrost pulls and deploys automatically through a GitHub webhook (live within ~1
    `hn` (AI stories on the Hacker News front page), `papers` (Hugging Face daily papers by upvotes + arXiv IDs people
    linked to), `reddit` (often empty – Reddit blocks cloud IPs; fine). Pick 5–8 for `briefing.json["voices"]`:
    `{"intro": "...", "items": [{who, role, where, kind, date, quote, note?, url, more?{label,url}}]}`.
+   - Never repeat a voice from an earlier edition: candidates carrying a `used` field (the date they ran) are out,
+     and so is any URL listed in `_tools/voices_used.json` (render.py maintains it). A person may return on
+     another day with a new post; the same post never.
    - Mix them: at least two researchers or lab people, one essay, one reporter; at most one entry per person;
      at most two from the `press` group (outlet accounts post a lot, they are not the point). Prefer posts that say
      something – a claim, a number, a position – over links-only posts and jokes. The HN thread or a paper counts

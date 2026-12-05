@@ -408,6 +408,22 @@ def main():
             pass
 
     n_ex = add_excerpts(es, hn, bs); print(f"excerpts: {n_ex}", file=sys.stderr)
+    # flag anything already published in an earlier edition (render.py keeps voices_used.json)
+    used_path = os.path.join(HERE, "voices_used.json")
+    used = {}
+    if os.path.exists(used_path):
+        try:
+            used = json.load(open(used_path, encoding="utf-8"))
+        except Exception:
+            used = {}
+    n_used = 0
+    for coll in (bs, es, pr, hn, pa):
+        for it in coll:
+            if it.get("url") in used or any(l in used for l in it.get("links", [])):
+                it["used"] = used.get(it.get("url")) or next(used[l] for l in it.get("links", []) if l in used)
+                n_used += 1
+    if n_used:
+        print(f"already used in earlier editions: {n_used} (flagged 'used')", file=sys.stderr)
     data = {"generated": iso(NOW), "window_hours": HOURS,
             "accounts": len(BLUESKY), "bluesky": bs[:80], "essays": es, "press": pr[:25], "hn": hn, "papers": pa, "reddit": rd,
             "errors": errors}

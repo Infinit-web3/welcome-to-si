@@ -616,6 +616,15 @@ def main():
     with open(ed_path, "w", encoding="utf-8") as fh:
         json.dump(editions, fh, ensure_ascii=False, indent=1)
 
+    # register of voices already published, so fetch_voices.py can flag them and no quote is repeated
+    used_path = os.path.join(HERE, "voices_used.json")
+    used = json.load(open(used_path, encoding="utf-8")) if os.path.exists(used_path) else {}
+    for v in voices_list():
+        if v.get("url"):
+            used.setdefault(v["url"], DATE)
+    with open(used_path, "w", encoding="utf-8") as fh:
+        json.dump(used, fh, ensure_ascii=False, indent=1)
+
     with open(os.path.join(SITE, "index.html"), "w", encoding="utf-8") as fh:
         fh.write(edition_page(is_latest=True))
     ed_dir = os.path.join(SITE, "editions", DATE)
