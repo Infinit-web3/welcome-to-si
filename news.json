@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T12:06:12Z",
+ "generated": "2026-12-05T05:06:36Z",
  "labs": [
   {
    "id": "anthropic",
@@ -56,6 +56,22 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
+     "title": "Expanding AI access for California’s public servants",
+     "url": "https://openai.com/index/expanding-ai-access-california-government",
+     "date": "2026-12-04",
+     "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "Sierra completes 3 months of work in 2 days with Codex",
+     "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+     "date": "2026-12-04",
+     "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
      "title": "How we measure alignment",
      "url": "https://openai.com/index/how-we-measure-alignment",
      "date": "2026-12-03",
@@ -76,22 +92,6 @@
      "url": "https://openai.com/business/customer-stories/pillsbury",
      "date": "2026-12-03",
      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "The demand for frontier intelligence",
-     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-     "date": "2026-12-02",
-     "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-     "url": "https://openai.com/business/customer-stories/leave-a-nest",
-     "date": "2026-12-02",
-     "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
     }
    ]
   },
@@ -201,14 +201,6 @@
      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
      "date": "2026-11-24",
      "summary": ""
-    },
-    {
-     "source": "meta",
-     "source_name": "Meta",
-     "title": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
-     "url": "https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/",
-     "date": "2026-11-23",
-     "summary": ""
     }
    ]
   },
@@ -228,6 +220,22 @@
     {
      "source": "microsoft",
      "source_name": "Microsoft",
+     "title": "7 legal aid groups test whether AI can help them serve more people",
+     "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/",
+     "date": "2026-12-03",
+     "summary": ""
+    },
+    {
+     "source": "microsoft",
+     "source_name": "Microsoft",
+     "title": "Who controls AI in the classroom? What families and schools can expect from Microsoft",
+     "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/",
+     "date": "2026-12-02",
+     "summary": ""
+    },
+    {
+     "source": "microsoft",
+     "source_name": "Microsoft",
      "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
      "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
      "date": "2026-12-01",
@@ -236,25 +244,9 @@
     {
      "source": "microsoft",
      "source_name": "Microsoft",
-     "title": "How AI could support radiologists without replacing their expertise",
-     "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/healthcare/2026/11/23/radiology-at-the-center-of-care-making-room-for-clinical-judgment/",
-     "date": "2026-11-25",
-     "summary": ""
-    },
-    {
-     "source": "microsoft",
-     "source_name": "Microsoft",
-     "title": "3 questions that can help universities turn AI experiments into results",
-     "url": "https://www.microsoft.com/en-us/education/blog/2026/11/how-higher-education-leaders-can-turn-institutional-intelligence-into-impact/",
-     "date": "2026-11-23",
-     "summary": ""
-    },
-    {
-     "source": "microsoft",
-     "source_name": "Microsoft",
-     "title": "4 cybersecurity steps every organization should take in the age of AI",
-     "url": "https://blogs.microsoft.com/on-the-issues/2026/11/19/security-fundamentals-to-enable-the-frontier/",
-     "date": "2026-11-20",
+     "title": "AI adoption takes a culture of change, not just training",
+     "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/",
+     "date": "2026-12-01",
      "summary": ""
     }
    ]
@@ -361,6 +353,14 @@
     {
      "source": "huggingface",
      "source_name": "Hugging Face",
+     "title": "Ash: a leading Physical AI model built for the edge",
+     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+     "date": "2026-12-04",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
      "url": "https://huggingface.co/blog/qwen4",
      "date": "2026-12-04",
@@ -387,14 +387,6 @@
      "source_name": "Hugging Face",
      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-     "date": "2026-12-02",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "Voice Code Bench joins the Open ASR Leaderboard",
-     "url": "https://huggingface.co/blog/voice-code-bench",
      "date": "2026-12-02",
      "summary": ""
     }
