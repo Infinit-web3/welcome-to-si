@@ -1,96 +1,88 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
   "items": [
     {
-      "lab": "OpenAI",
-      "headline": "An unreleased OpenAI model claims a disproof of the smooth four-dimensional Poincaré conjecture",
-      "body": "On 4 December OpenAI added six manuscripts to its public openai/math repository that construct exotic four-spheres by two independent routes, one using Khovanov homology and one using nonabelian monopoles; the lead paper runs to 177 pages. OpenAI says an accompanying Lean proof establishes that a smooth four-manifold exists which is homeomorphic but not diffeomorphic to the standard four-sphere. The repository now holds 736 manuscripts in 376 families, produced by an unnamed internal model from about 4,000 posed problems at roughly three hours of ChatGPT Pro thinking compute each; about 42% of top-line results are formalised in Lean, and OpenAI warns that unformalised results 'could have issues' and calls the papers raw research data. None of it is peer reviewed yet. Separately, a statewide agreement announced the same day gives California state and local agencies ChatGPT Enterprise with no monthly per-user platform fee and 50% off usage.",
+      "lab": "Anthropic and OpenAI",
+      "headline": "Anthropic and OpenAI say their unreleased models found weaknesses in internet cryptography",
+      "body": "In a joint statement published on 5 December, Anthropic and OpenAI said researchers at each company, while testing unreleased models in recent months, separately found weaknesses in some of the cryptography that protects the internet. They say the weaknesses lie in the underlying mathematics, do not affect NIST's post-quantum standards and are not an immediate threat to the public, and that they are unrelated to Anthropic's recent papers on lattice cryptography. Both companies reported the findings to the US government, which referred to them in its 2 December announcement urging a faster move to post-quantum cryptography. The two labs say they are bringing forward the migration of their own systems from several years out to the first half of 2027, with critical systems finishing earlier. They have restricted access to the findings and say they will not publish their methods or exact discovery timelines.",
       "sources": [
         {
-          "label": "OpenAI: Exotic four-spheres detected by Khovanov homology (PDF)",
-          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+          "label": "Anthropic: Joint statement on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
         },
         {
-          "label": "OpenAI math repository: release history",
-          "url": "https://github.com/openai/math/blob/main/history.md"
+          "label": "OpenAI: Joint statement on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
         },
         {
-          "label": "OpenAI: Expanding AI access for California's public servants",
-          "url": "https://openai.com/index/expanding-ai-access-california-government"
-        }
-      ]
-    },
-    {
-      "lab": "Anthropic",
-      "headline": "Anthropic publishes its pretraining loss curve and argues loss alone is a poor speed limit",
-      "body": "Responding to OpenAI chief scientist Jakub Pachocki's proposal that labs pace the frontier with 'common limits' on pretraining loss, Anthropic co-founder Jared Kaplan shared Anthropic's own loss curve on 4 December. He lists three drawbacks: loss misses gains from reinforcement learning, it is easy to game, and capping it would push labs towards more RL. His example: GPT-4o and o1 sat at about the same loss (0.904) while Anthropic's internal capability index rose from 127 to 142.5. He also says most Claude models released this year, including frontier ones, were trained with less than 1e26 FLOPs, and proposes tracking overall capability, monitor evasion and how much AI is speeding up AI research as well.",
-      "sources": [
-        {
-          "label": "Anthropic: Measuring model capabilities for pacing the frontier",
-          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-        }
-      ]
-    },
-    {
-      "lab": "NVIDIA",
-      "headline": "NVIDIA says flexible data centres could free about 100 GW on the US grid",
-      "body": "At GTC Washington, D.C. on 3 December, NVIDIA's Warren Barkley said roughly 100 gigawatts of capacity could open up on the US grid if data centres curtailed power just 0.5% of the time, about 44 hours a year. After NVIDIA's Eos data centre showed it could cut demand on request, Silicon Valley Power raised its capacity by 25%, from about 9 to 11 megawatts. In the quantum session, Sam Stanwyck put today's qubit error rate at about one in 1,000 operations and showed Groq 3 LPX systems beating leading FPGAs at error-correction decoding, while Iceberg Quantum estimated 1,000 logical qubits from 150,000 physical ones on Diraq hardware, a tenth of its earlier figure.",
-      "sources": [
-        {
-          "label": "NVIDIA: Data centers that work with the grid",
-          "url": "https://blogs.nvidia.com/blog/grid-data-centers/"
-        },
-        {
-          "label": "NVIDIA: Sam Stanwyck on the quantum timeline",
-          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/"
-        }
-      ]
-    },
-    {
-      "lab": "Ai2",
-      "headline": "Ai2 releases Molmo 3, an open vision-language model that reasons about depth and 3D space",
-      "body": "Molmo 3, released on 3 December in 4B and 8B sizes with open weights, training data and code, estimates distance to objects and surface orientation, matches points across camera views and outputs points, segmentation masks or 3D bounding boxes. Ai2 reports it beats Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal prediction and leads the open models it tested on 2D pointing. Training drew on 22.32 million unique examples, including 11 new datasets. It is the last of four releases in Ai2's 'Beyond the Model' week of open research.",
-      "sources": [
-        {
-          "label": "Ai2 on Hugging Face: Molmo 3",
-          "url": "https://huggingface.co/blog/allenai/molmo3"
+          "label": "CISA: Joint statement on recent advances in cryptographic and cybersecurity capabilities",
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
         }
       ]
     },
     {
       "lab": "Mistral AI",
-      "headline": "Mistral details the text watermark behind its new content marking",
-      "body": "A 2 December research post describes Keyrings, a distortion-free watermark that keeps every sampled token on the model's own distribution, and TextOrca, a detector that returns conservative p-values. On 256-token outputs at a 0.1% false-positive target it detects 91–95% of watermarked responses, ahead of SynthID-Text and TextSeal in Mistral's comparison, with no significant difference on quality and agentic benchmarks; it works under speculative decoding and its guarantees are machine-checked in Lean 4. The same day Mistral Cloud added Z.ai's GLM-5.4 on day zero, a coding and agent model with a 1M-token context that reuses 28 layers of the GLM-5 base model across two iterations.",
+      "headline": "Mistral previews Crashtral, a physics model that predicts car crash deformation in seconds",
+      "body": "Mistral announced Mistral Crash Dynamics, nicknamed Crashtral, on 3 December as its first physics foundation model and the next in its 'Forged' family of specialised models. It predicts how a vehicle structure deforms in a frontal impact, and Mistral says it reaches millimetre-scale accuracy in seconds, against hours on hundreds or thousands of CPU cores for a conventional finite element run. Mistral trained it on more than 40,000 full-vehicle crash simulations across eight vehicle designs, in three sizes from 29 million to 1.5 billion parameters, and reports that accuracy keeps improving with scale; adapting to a finer mesh took 18 times less data than training from scratch. Stellantis is evaluating it against its own crash data. The preview is available now, with open weights due on Hugging Face in January 2027.",
       "sources": [
         {
-          "label": "Mistral: Keyrings and TextOrca",
-          "url": "https://mistral.ai/news/keyrings-textorca-watermark/"
-        },
-        {
-          "label": "Mistral: GLM-5.4 on Mistral Cloud",
-          "url": "https://mistral.ai/news/glm-5-4/"
+          "label": "Mistral: Introducing Mistral Crash Dynamics",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics/"
         }
       ]
     },
     {
-      "lab": "Multiverse Computing",
-      "headline": "A compressed robot model that fits on an 8 GB edge board",
-      "body": "Multiverse Computing published Ash on Hugging Face on 4 December, a compressed version of Physical Intelligence's open π0.5 vision-language-action model. Its two variants have about 1.5B parameters against the original's 3.62B, roughly 60% fewer, with weights of about 3 GB instead of 7.47 GB. In Multiverse's own runs Ash-Droid scores 30.8% on MolmoSpaces against 20.5% for the original, and it runs at 230 ms per decision on a Jetson Orin Nano Super, where the original did not fit in memory at full precision.",
+      "lab": "Google DeepMind",
+      "headline": "DeepMind releases CellGemma, an open model that predicts how cells respond to drugs",
+      "body": "Google DeepMind released CellGemma on 1 December, an open foundation model under the Apache 2.0 licence that predicts how human cells respond to drugs, immune signals and genetic changes. It was trained on more than 564 million cell states, gives each of nearly 20,000 human genes its own token, and is small enough to run on a single workstation GPU. DeepMind says it captures nearly 50% more true biological signal than a simple statistical average. With academic partners, the team ran over a million virtual simulations across a genome-wide screen and a chemical screen of 15,000 drugs to find ways to raise the antigen GPNMB on tumour cells; in thyroid cancer cell lines, several prioritised drugs did so and made previously resistant cells vulnerable to CAR T cells in the lab.",
       "sources": [
         {
-          "label": "Multiverse Computing on Hugging Face: Ash",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+          "label": "Google DeepMind: CellGemma",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+        }
+      ]
+    },
+    {
+      "lab": "OpenAI",
+      "headline": "Sierra says Codex cut a three-month permissions overhaul to two days",
+      "body": "In a customer story published on 4 December, OpenAI describes how Sierra, which builds customer-service agents for companies such as DIRECTV and Rocket Mortgage, built an internal AI platform called Pinecone on the Codex app server. The team had an end-to-end cloud agent running within one week, and three months after the internal launch more than 90% of Sierra's staff were using it. Engineer Allen Chen estimates that adding role-based access control would have taken at least a quarter without Codex; he says he finished it in two days, covering 80 permissions, with Codex sub-agents writing pull requests in parallel and an orchestrator checking each one in a browser. The figures are Sierra's own estimates, published by OpenAI.",
+      "sources": [
+        {
+          "label": "OpenAI: Sierra completes 3 months of work in 2 days with Codex",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+        }
+      ]
+    },
+    {
+      "lab": "NVIDIA",
+      "headline": "NVIDIA's networking chief says co-packaged optics cut latency 10% in a live SI factory",
+      "body": "Speaking at GTC Washington, D.C. on 3 December, NVIDIA networking SVP Gilad Shainer said NVIDIA now builds five distinct networks to turn racks of servers into what he called 'one computer' for super intelligence (SI) factories, with scale-up links connecting 72 GPUs today and plans for more than 1,000. He said optical networking uses nearly 10% of compute power today. Lambda, running more than 10,000 Blackwell Ultra GPUs split between pluggable and co-packaged optics, reported that latency fell 10% at a full 16-rack pod and the co-packaged optics ran 15 °C cooler, with throughput and error rates unchanged. Shainer put the value of each switch converted to co-packaged optics at about $100,000 over three years, because the saved power can run more GPUs.",
+      "sources": [
+        {
+          "label": "NVIDIA: Gilad Shainer on the network as one computer",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
+        }
+      ]
+    },
+    {
+      "lab": "Tether AI Research",
+      "headline": "VisionPsy2 puts a sub-1B vision-language model on a phone, with open weights",
+      "body": "Tether AI Research released VisionPsy2 on Hugging Face on 3 December: an 850-million-parameter vision-language model and a 490-million-parameter version made by pruning depth, MLP width and vocabulary. The team says the 850M model has the highest average across 26 multimodal benchmarks of any model under 4B parameters it evaluated, scoring 95.6 on DocVQA and 81.2 on ChartQA, and answers in under four seconds using 1.2 GB of memory on a Galaxy S26+. The 490M model keeps 88% of that performance at 2.9 seconds and 0.8 GB. Both are released under Apache 2.0 in safetensors and GGUF formats, with quantised builds for llama.cpp. The benchmark results are the developer's own.",
+      "sources": [
+        {
+          "label": "Tether AI Research on Hugging Face: VisionPsy2",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
         }
       ]
     }
   ],
   "number": {
-    "value": "736",
-    "label": "mathematical manuscripts an unreleased OpenAI model has produced from about 4,000 posed problems, now public in OpenAI's math repository",
+    "value": "40,000",
+    "label": "full-vehicle crash simulations Mistral used to train Crashtral, its first physics foundation model, across eight vehicle designs",
     "source": {
-      "label": "OpenAI math repository, README",
-      "url": "https://github.com/openai/math"
+      "label": "Mistral: Introducing Mistral Crash Dynamics",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/"
     }
   },
   "scoreboard": {
@@ -183,73 +175,81 @@
     "intro": "What the people who build, study and cover this said today, in their own words. Quotes are verbatim and linked; our context is in grey.",
     "items": [
       {
-        "who": "Nilay Patel",
-        "role": "Editor-in-chief, The Verge",
+        "who": "Ethan Mollick",
+        "role": "Professor, Wharton School",
         "where": "Bluesky",
         "kind": "post",
-        "date": "2026-12-04",
-        "quote": "When a car company sells more cars, all of its suppliers get more wealthy and employ more people. When tech companies sell more software, they just get more money and fire more workers",
-        "url": "https://bsky.app/profile/reckless.bsky.social/post/3n3u53tohbs2v"
+        "date": "2026-12-05",
+        "quote": "The recommendation is to move migration to post-quantum cryptography in months, not years",
+        "note": "On the Anthropic–OpenAI statement; he separates it from Anthropic's lattice papers, which he calls overhyped.",
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wviv6m6c2d"
       },
       {
-        "who": "Jeff Dean",
-        "role": "Researcher, Discovery Loop",
+        "who": "Zvi Mowshowitz",
+        "role": "Writer, Don't Worry About the Vase",
+        "where": "Substack",
+        "kind": "essay",
+        "date": "2026-12-05",
+        "quote": "Then it turned out these were more than rumors. Our systems are less secure than we expected, and will remain secure for less time than we expected.",
+        "url": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography"
+      },
+      {
+        "who": "Melanie Mitchell",
+        "role": "Professor, Santa Fe Institute",
         "where": "Bluesky",
         "kind": "post",
-        "date": "2026-12-04",
-        "quote": "I'm delighted to announce that Discovery Loop has raised our seed round of $1.2B to help us towards our mission of accelerating science and engineering.",
-        "url": "https://bsky.app/profile/jeffdean.bsky.social/post/3n3tbnv3sqk2y",
+        "date": "2026-12-05",
+        "quote": "A really terrific article by Seb Krier from DeepMind.  It resonates with a lot of things I have been thinking and writing about with respect to AI, \"superintelligence\",  \"recursive self-improvement\", etc.",
+        "url": "https://bsky.app/profile/melaniemitchell.bsky.social/post/3n3wxmdpbek2l",
         "more": {
-          "label": "Discovery Loop: Our seed round",
-          "url": "https://www.discoveryloop.com/blog/our-seed-round/"
+          "label": "Seb Krier: Intelligence as a Resource (PDF)",
+          "url": "https://github.com/sebkrier/intelligence-as-a-resource/blob/main/Krier_2026_Intelligence_as_a_Resource.pdf"
         }
       },
       {
-        "who": "Noah A. Smith",
-        "role": "Researcher, Ai2 and University of Washington",
-        "where": "Bluesky",
-        "kind": "post",
-        "date": "2026-12-03",
-        "quote": "Molmo goes 3D: our new models estimate depth, match points across camera views, and reason about space .... with open weights, training data, and code for you to build on.",
-        "url": "https://bsky.app/profile/nlpnoah.bsky.social/post/3n3s7wqm2bs2k"
-      },
-      {
-        "who": "Zilan Qian",
-        "role": "Research scholar, GovAI",
-        "where": "ChinaTalk",
+        "who": "Nate Soares",
+        "role": "President, Machine Intelligence Research Institute",
+        "where": "LessWrong",
         "kind": "essay",
-        "date": "2026-12-04",
-        "quote": "There seems to be a magic number on how large a lead over China the US would feel comfortable with: a number big enough that it can start regulating the pace of its own progress without worrying about China’s.",
-        "note": "A reply to Dario Amodei's 'We Must Pace the Frontier': nobody she met in Washington could say how big a lead is big enough.",
-        "url": "https://www.chinatalk.media/p/why-the-us-may-never-feel-comfortable"
+        "date": "2026-11-19",
+        "quote": "Leaders of AI companies regularly acknowledge a sizable chance that superintelligent machines would destroy humanity. Their excuse for pursuing it anyway is that while they can’t stop the train, they can race more safely than the competition.",
+        "note": "Resurfaced on the Hacker News front page this weekend with 326 points and over 200 comments.",
+        "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
       },
       {
-        "who": "Epoch AI",
-        "role": "Research organisation",
+        "who": "Dr Abeba Birhane",
+        "role": "Cognitive scientist, AI Accountability Lab, Trinity College Dublin",
         "where": "Bluesky",
         "kind": "post",
-        "date": "2026-12-03",
-        "quote": "For models released since 2025, people correctly identify AI-generated images only 54% of the time—close to the 50% expected by chance.",
-        "note": "For the earliest Midjourney models Epoch tested, the figure was 71%.",
-        "url": "https://bsky.app/profile/epochai.bsky.social/post/3n3rwwbnyrk2d"
+        "date": "2026-12-05",
+        "quote": "Apple announced a new partnership with far-right media organization Newsmax for its content to be used in Siri AI responses. This means that when users ask Siri AI questions, it will be picking up news from Newsmax to generate its responses.",
+        "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n3vvnjwqqs25",
+        "more": {
+          "label": "Popular Information: Apple AI will promote far-right propaganda",
+          "url": "https://open.substack.com/pub/popularinformation/p/apple-ai-will-promote-far-right-propaganda"
+        }
       },
       {
-        "who": "Garrison Lovely",
-        "role": "Journalist and author",
-        "where": "Bluesky",
-        "kind": "post",
-        "date": "2026-12-04",
-        "quote": "OpenAI's revenue basically didn't grow at all for the last two months. This is obviously a huge problem for the company, which raised less than half as much as it intended to in its last fundraising round.",
-        "url": "https://bsky.app/profile/garrisonlovely.bsky.social/post/3n3umotacxt2b"
-      },
-      {
-        "who": "Abeba Birhane",
-        "role": "Cognitive scientist, Trinity College Dublin",
+        "who": "Brian Merchant",
+        "role": "Journalist, Blood in the Machine",
         "where": "Bluesky",
         "kind": "post",
         "date": "2026-12-04",
-        "quote": "overhearing teens on the train. \"I didn't vote for her because her poster was ai generated\" taking about some election for \"student council\" at their school",
-        "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n3ug3hiehc2t"
+        "quote": "A new report, drawing from a survey of hundreds of faculty members, offers a wide-ranging look at how AI is impacting higher ed. Faculty detail new ways that AI is being used by admin, like to surveil DEI language in course materials.",
+        "url": "https://bsky.app/profile/bcmerchant.bsky.social/post/3n3uidbm5vc2k",
+        "more": {
+          "label": "Blood in the Machine: “I feel like refusal is my only option”",
+          "url": "https://www.bloodinthemachine.com/p/i-feel-like-refusal-is-my-only-option"
+        }
+      },
+      {
+        "who": "404 Media",
+        "role": "Independent tech newsroom",
+        "where": "Bluesky",
+        "kind": "post",
+        "date": "2026-12-05",
+        "quote": "With its new AI features, any passing remark or fleeting conversation could end up captured, processed, and stored by someone wearing an Apple Watch. In my tests, the Watch captured other peoples’ conversations I wasn’t even a part of.",
+        "url": "https://bsky.app/profile/404media.co/post/3n3xhke5uyn2q"
       }
     ]
   }

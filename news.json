@@ -1,11 +1,19 @@
 {
- "generated": "2026-12-05T05:06:36Z",
+ "generated": "2026-12-06T05:06:42Z",
  "labs": [
   {
    "id": "anthropic",
    "name": "Anthropic",
    "home": "https://www.anthropic.com/news",
    "items": [
+    {
+     "source": "anthropic",
+     "source_name": "Anthropic",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "date": "2026-12-05",
+     "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to…"
+    },
     {
      "source": "anthropic",
      "source_name": "Anthropic",
@@ -37,14 +45,6 @@
      "url": "https://www.anthropic.com/news/roadshow-launch",
      "date": "2026-11-10",
      "summary": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock."
-    },
-    {
-     "source": "anthropic",
-     "source_name": "Anthropic",
-     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
-     "url": "https://www.anthropic.com/news/announcements",
-     "date": "2026-11-09",
-     "summary": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences."
     }
    ]
   },
@@ -53,6 +53,14 @@
    "name": "OpenAI",
    "home": "https://openai.com/news",
    "items": [
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "date": "2026-12-05",
+     "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+    },
     {
      "source": "openai",
      "source_name": "OpenAI",
@@ -84,14 +92,6 @@
      "url": "https://openai.com/business/customer-stories/intuit",
      "date": "2026-12-03",
      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "Pillsbury is rethinking access to its collective legal knowledge",
-     "url": "https://openai.com/business/customer-stories/pillsbury",
-     "date": "2026-12-03",
-     "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
     }
    ]
   },
