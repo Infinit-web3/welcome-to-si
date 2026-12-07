@@ -1,88 +1,69 @@
 {
-  "date": "2026-12-06",
-  "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
+  "date": "2026-12-07",
+  "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite. The labs published nothing new over the weekend, so today catches up on last week's posts we had not yet covered.",
   "items": [
     {
-      "lab": "Anthropic and OpenAI",
-      "headline": "Anthropic and OpenAI say their unreleased models found weaknesses in internet cryptography",
-      "body": "In a joint statement published on 5 December, Anthropic and OpenAI said researchers at each company, while testing unreleased models in recent months, separately found weaknesses in some of the cryptography that protects the internet. They say the weaknesses lie in the underlying mathematics, do not affect NIST's post-quantum standards and are not an immediate threat to the public, and that they are unrelated to Anthropic's recent papers on lattice cryptography. Both companies reported the findings to the US government, which referred to them in its 2 December announcement urging a faster move to post-quantum cryptography. The two labs say they are bringing forward the migration of their own systems from several years out to the first half of 2027, with critical systems finishing earlier. They have restricted access to the findings and say they will not publish their methods or exact discovery timelines.",
+      "lab": "OpenAI and Intuit",
+      "headline": "Intuit says 87% of findings from NightFalcon, its AI security reviewer built with OpenAI, were real vulnerabilities",
+      "body": "In a customer story published on 3 December, OpenAI and Intuit described NightFalcon, a security-review system that uses OpenAI models available through Daybreak Red and Daybreak Blue to trace flaws across services and repositories. It maps an application's services, data and workflows into a code graph, sends agents to follow business workflows looking for logic flaws, and puts higher-severity findings through an adversarial review in which separate agents challenge the evidence. Intuit reports that 87% of NightFalcon's findings were confirmed vulnerabilities that were fixed, with the rest assessed as benign. The most common findings were authorisation gaps (about 3 in 10), excessive permissions (nearly 2 in 10) and missing authentication (about 1 in 7). Intuit has open-sourced the system so other security teams can build on it.",
       "sources": [
         {
-          "label": "Anthropic: Joint statement on recent advances in cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-        },
-        {
-          "label": "OpenAI: Joint statement on recent advances in cryptography",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-        },
-        {
-          "label": "CISA: Joint statement on recent advances in cryptographic and cybersecurity capabilities",
-          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
-        }
-      ]
-    },
-    {
-      "lab": "Mistral AI",
-      "headline": "Mistral previews Crashtral, a physics model that predicts car crash deformation in seconds",
-      "body": "Mistral announced Mistral Crash Dynamics, nicknamed Crashtral, on 3 December as its first physics foundation model and the next in its 'Forged' family of specialised models. It predicts how a vehicle structure deforms in a frontal impact, and Mistral says it reaches millimetre-scale accuracy in seconds, against hours on hundreds or thousands of CPU cores for a conventional finite element run. Mistral trained it on more than 40,000 full-vehicle crash simulations across eight vehicle designs, in three sizes from 29 million to 1.5 billion parameters, and reports that accuracy keeps improving with scale; adapting to a finer mesh took 18 times less data than training from scratch. Stellantis is evaluating it against its own crash data. The preview is available now, with open weights due on Hugging Face in January 2027.",
-      "sources": [
-        {
-          "label": "Mistral: Introducing Mistral Crash Dynamics",
-          "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+          "label": "OpenAI: Intuit and OpenAI build NightFalcon",
+          "url": "https://openai.com/business/customer-stories/intuit"
         }
       ]
     },
     {
       "lab": "Google DeepMind",
-      "headline": "DeepMind releases CellGemma, an open model that predicts how cells respond to drugs",
-      "body": "Google DeepMind released CellGemma on 1 December, an open foundation model under the Apache 2.0 licence that predicts how human cells respond to drugs, immune signals and genetic changes. It was trained on more than 564 million cell states, gives each of nearly 20,000 human genes its own token, and is small enough to run on a single workstation GPU. DeepMind says it captures nearly 50% more true biological signal than a simple statistical average. With academic partners, the team ran over a million virtual simulations across a genome-wide screen and a chemical screen of 15,000 drugs to find ways to raise the antigen GPNMB on tumour cells; in thyroid cancer cell lines, several prioritised drugs did so and made previously resistant cells vulnerable to CAR T cells in the lab.",
+      "headline": "DeepMind adds a dataset curator and a citation checker for scientific papers to Google Antigravity",
+      "body": "On 1 December Google DeepMind added two customisations to the Scientific Literature plugin in Google Antigravity: Dataset Curator, which extracts measurements from papers, figures and supplementary files and links every value back to its exact place in the source, and Citation Checker, which checks that references exist and that cited papers actually support the claims made. Across 12 expert-curated benchmarks covering 1,036 papers, Gemini 4 Carbon reached 0.65 F1 at about $1.05 per paper, and Gemini 4 Neon 0.63 F1 at about $0.38. On 17 papers with 969 references, 74 of them problematic, Citation Checker with Gemini 4 Argon found faulty references with 90.2% precision and 70.1% recall. One researcher quoted in the post says it took a plant immune-receptor database from 481 to 891 entries in under a week, work that had first taken a year by hand.",
       "sources": [
         {
-          "label": "Google DeepMind: CellGemma",
-          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+          "label": "Google DeepMind: Data curation and citation verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        }
+      ]
+    },
+    {
+      "lab": "Mistral AI",
+      "headline": "Mistral details Voxtral Transcribe 3, which now covers 53 languages including all 22 official EU languages",
+      "body": "In a technical post dated 1 December, Mistral described the architecture and training of Voxtral Transcribe 3 and Voxtral Transcribe Realtime 3, its speech recognition models. Language support rises to 53 from 13 in the previous version, including 22 official EU languages and several low-resource Asian and Indic languages. The Mini model, built on Ministral 3B, transcribes audio up to 60 minutes long for $0.003 a minute; the Small model is initialised from Mistral Small 4. On the FLEURS benchmark, averaged over the 45 languages all compared systems support, Mistral says Voxtral Small Transcribe 3 beats Whisper large-v3, GPT Transcribe, Scribe v2 and Gemini 3.5 Transcribe and matches Microsoft AI Transcribe 2. Mistral is open-sourcing the multilingual text normaliser it used for scoring.",
+      "sources": [
+        {
+          "label": "Mistral: Voxtral Transcribe 3, under the hood",
+          "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+        }
+      ]
+    },
+    {
+      "lab": "ServiceNow AI Research",
+      "headline": "ServiceNow's multilingual voice-agent benchmark finds every tested system does worse outside English",
+      "body": "On 2 December ServiceNow released EVA-Multilingual, an extension of its EVA-Bench voice-agent benchmark that runs all 213 enterprise scenarios in English and eight other languages: French, Spanish, Italian, German, Dutch, Japanese, Korean and Hindi. It tested six systems, including Gemini 3.8 Live, GPT Realtime 2.1, Grok Voice 3.0, Cartesia Managed Agents and ElevenAgents. Averaged across systems and languages, accuracy was 17 points below English and conversational experience 11 points below; Japanese and Korean were hardest, 35 and 26 points down on accuracy, while German came closest to English. No system passed more than 12% of scenarios on accuracy in all nine languages. Typical errors included writing a digit for a letter that sounds the same and using the wrong gendered verb forms.",
+      "sources": [
+        {
+          "label": "ServiceNow on Hugging Face: EVA-Bench goes multilingual",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
         }
       ]
     },
     {
       "lab": "OpenAI",
-      "headline": "Sierra says Codex cut a three-month permissions overhaul to two days",
-      "body": "In a customer story published on 4 December, OpenAI describes how Sierra, which builds customer-service agents for companies such as DIRECTV and Rocket Mortgage, built an internal AI platform called Pinecone on the Codex app server. The team had an end-to-end cloud agent running within one week, and three months after the internal launch more than 90% of Sierra's staff were using it. Engineer Allen Chen estimates that adding role-based access control would have taken at least a quarter without Codex; he says he finished it in two days, covering 80 permissions, with Codex sub-agents writing pull requests in parallel and an orchestrator checking each one in a browser. The figures are Sierra's own estimates, published by OpenAI.",
+      "headline": "OpenAI and Salesforce bring Salesforce workflows into ChatGPT and give all Salesforce staff ChatGPT Enterprise and Codex",
+      "body": "OpenAI said on 2 December that it is expanding its partnership with Salesforce. An enhanced Salesforce plugin for ChatGPT, now in beta, adds Marketing Cloud and Revenue Cloud workflows alongside new Sales Cloud skills, and OpenAI's personal agents, called dots, can use Salesforce customer data to prepare materials and follow up on work in ChatGPT or Slack. Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers, and Slack Voice will run on OpenAI's GPT-Live models. Salesforce is also joining OpenAI's Daybreak security programme as a partner and customer. Admins control whether the plugin can write to Salesforce, and users approve proposed record updates on screen.",
       "sources": [
         {
-          "label": "OpenAI: Sierra completes 3 months of work in 2 days with Codex",
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-        }
-      ]
-    },
-    {
-      "lab": "NVIDIA",
-      "headline": "NVIDIA's networking chief says co-packaged optics cut latency 10% in a live SI factory",
-      "body": "Speaking at GTC Washington, D.C. on 3 December, NVIDIA networking SVP Gilad Shainer said NVIDIA now builds five distinct networks to turn racks of servers into what he called 'one computer' for super intelligence (SI) factories, with scale-up links connecting 72 GPUs today and plans for more than 1,000. He said optical networking uses nearly 10% of compute power today. Lambda, running more than 10,000 Blackwell Ultra GPUs split between pluggable and co-packaged optics, reported that latency fell 10% at a full 16-rack pod and the co-packaged optics ran 15 °C cooler, with throughput and error rates unchanged. Shainer put the value of each switch converted to co-packaged optics at about $100,000 over three years, because the saved power can run more GPUs.",
-      "sources": [
-        {
-          "label": "NVIDIA: Gilad Shainer on the network as one computer",
-          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
-        }
-      ]
-    },
-    {
-      "lab": "Tether AI Research",
-      "headline": "VisionPsy2 puts a sub-1B vision-language model on a phone, with open weights",
-      "body": "Tether AI Research released VisionPsy2 on Hugging Face on 3 December: an 850-million-parameter vision-language model and a 490-million-parameter version made by pruning depth, MLP width and vocabulary. The team says the 850M model has the highest average across 26 multimodal benchmarks of any model under 4B parameters it evaluated, scoring 95.6 on DocVQA and 81.2 on ChartQA, and answers in under four seconds using 1.2 GB of memory on a Galaxy S26+. The 490M model keeps 88% of that performance at 2.9 seconds and 0.8 GB. Both are released under Apache 2.0 in safetensors and GGUF formats, with quantised builds for llama.cpp. The benchmark results are the developer's own.",
-      "sources": [
-        {
-          "label": "Tether AI Research on Hugging Face: VisionPsy2",
-          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+          "label": "OpenAI: OpenAI and Salesforce expand partnership",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership"
         }
       ]
     }
   ],
   "number": {
-    "value": "40,000",
-    "label": "full-vehicle crash simulations Mistral used to train Crashtral, its first physics foundation model, across eight vehicle designs",
+    "value": "87%",
+    "label": "of the findings from NightFalcon, the AI security-review system Intuit built with OpenAI, were confirmed vulnerabilities that Intuit then fixed",
     "source": {
-      "label": "Mistral: Introducing Mistral Crash Dynamics",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+      "label": "OpenAI: Intuit and OpenAI build NightFalcon",
+      "url": "https://openai.com/business/customer-stories/intuit"
     }
   },
   "scoreboard": {
@@ -179,77 +160,62 @@
         "role": "Professor, Wharton School",
         "where": "Bluesky",
         "kind": "post",
-        "date": "2026-12-05",
-        "quote": "The recommendation is to move migration to post-quantum cryptography in months, not years",
-        "note": "On the Anthropic–OpenAI statement; he separates it from Anthropic's lattice papers, which he calls overhyped.",
-        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wviv6m6c2d"
+        "date": "2026-12-07",
+        "quote": "We will need to reconstruct the nature of science for our new AI era. Much of its institutional and intellectual structure was built around the strengths & limitations of human intelligence.",
+        "note": "Fits today's DeepMind item: agents that curate datasets and check citations take over work that science's institutions assumed people would do.",
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n42dqkrltc2d"
       },
       {
-        "who": "Zvi Mowshowitz",
-        "role": "Writer, Don't Worry About the Vase",
-        "where": "Substack",
+        "who": "Nathan Lambert",
+        "role": "AI researcher; writer, Interconnects",
+        "where": "Bluesky",
+        "kind": "post",
+        "date": "2026-12-06",
+        "quote": "I'm VERY surprised Anthropic in particular hasn't started to have many leaks. They have a fairly open culture and have hired a lot of people who are definitely not true believers.",
+        "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n3zyfxafnl2m"
+      },
+      {
+        "who": "Emily M. Bender",
+        "role": "Professor of Linguistics, University of Washington",
+        "where": "Bluesky",
+        "kind": "post",
+        "date": "2026-12-07",
+        "quote": "Has anyone traced the origin of the term \"hallucination\" in the context of NLG systems? (I feel like someone was looking into this a few months ago...)",
+        "note": "She recalls the term from statistical machine translation in the late 1990s and early 2000s.",
+        "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n423p4awpk2e"
+      },
+      {
+        "who": "Arjun Kumar",
+        "role": "Hatchery",
+        "where": "Hatchery blog",
         "kind": "essay",
-        "date": "2026-12-05",
-        "quote": "Then it turned out these were more than rumors. Our systems are less secure than we expected, and will remain secure for less time than we expected.",
-        "url": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography"
-      },
-      {
-        "who": "Melanie Mitchell",
-        "role": "Professor, Santa Fe Institute",
-        "where": "Bluesky",
-        "kind": "post",
-        "date": "2026-12-05",
-        "quote": "A really terrific article by Seb Krier from DeepMind.  It resonates with a lot of things I have been thinking and writing about with respect to AI, \"superintelligence\",  \"recursive self-improvement\", etc.",
-        "url": "https://bsky.app/profile/melaniemitchell.bsky.social/post/3n3wxmdpbek2l",
+        "date": "2026-12-02",
+        "quote": "Allowing an agent to run SQL queries and search over its own event log beats or matches specialised memory systems in all major memory benchmarks and scales with model intelligence.",
+        "note": "Reached 587 points and 180 comments on the Hacker News front page this weekend.",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
         "more": {
-          "label": "Seb Krier: Intelligence as a Resource (PDF)",
-          "url": "https://github.com/sebkrier/intelligence-as-a-resource/blob/main/Krier_2026_Intelligence_as_a_Resource.pdf"
+          "label": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50779419"
         }
       },
       {
-        "who": "Nate Soares",
-        "role": "President, Machine Intelligence Research Institute",
-        "where": "LessWrong",
+        "who": "swyx",
+        "role": "Co-host, Latent Space",
+        "where": "Latent Space",
         "kind": "essay",
-        "date": "2026-11-19",
-        "quote": "Leaders of AI companies regularly acknowledge a sizable chance that superintelligent machines would destroy humanity. Their excuse for pursuing it anyway is that while they can’t stop the train, they can race more safely than the competition.",
-        "note": "Resurfaced on the Hacker News front page this weekend with 326 points and over 200 comments.",
-        "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
+        "date": "2026-12-06",
+        "quote": "A lot of social-media-driven hyperbole seeking adoption and validation, that nevertheless tracks real progress.",
+        "note": "His description of current AI engineering talk, in an essay arguing for a systems-engineering approach to AI.",
+        "url": "https://latent.space/p/aisys/"
       },
       {
-        "who": "Dr Abeba Birhane",
-        "role": "Cognitive scientist, AI Accountability Lab, Trinity College Dublin",
+        "who": "WIRED",
+        "role": "Technology magazine",
         "where": "Bluesky",
         "kind": "post",
-        "date": "2026-12-05",
-        "quote": "Apple announced a new partnership with far-right media organization Newsmax for its content to be used in Siri AI responses. This means that when users ask Siri AI questions, it will be picking up news from Newsmax to generate its responses.",
-        "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n3vvnjwqqs25",
-        "more": {
-          "label": "Popular Information: Apple AI will promote far-right propaganda",
-          "url": "https://open.substack.com/pub/popularinformation/p/apple-ai-will-promote-far-right-propaganda"
-        }
-      },
-      {
-        "who": "Brian Merchant",
-        "role": "Journalist, Blood in the Machine",
-        "where": "Bluesky",
-        "kind": "post",
-        "date": "2026-12-04",
-        "quote": "A new report, drawing from a survey of hundreds of faculty members, offers a wide-ranging look at how AI is impacting higher ed. Faculty detail new ways that AI is being used by admin, like to surveil DEI language in course materials.",
-        "url": "https://bsky.app/profile/bcmerchant.bsky.social/post/3n3uidbm5vc2k",
-        "more": {
-          "label": "Blood in the Machine: “I feel like refusal is my only option”",
-          "url": "https://www.bloodinthemachine.com/p/i-feel-like-refusal-is-my-only-option"
-        }
-      },
-      {
-        "who": "404 Media",
-        "role": "Independent tech newsroom",
-        "where": "Bluesky",
-        "kind": "post",
-        "date": "2026-12-05",
-        "quote": "With its new AI features, any passing remark or fleeting conversation could end up captured, processed, and stored by someone wearing an Apple Watch. In my tests, the Watch captured other peoples’ conversations I wasn’t even a part of.",
-        "url": "https://bsky.app/profile/404media.co/post/3n3xhke5uyn2q"
+        "date": "2026-12-06",
+        "quote": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads.",
+        "url": "https://bsky.app/profile/wired.com/post/3n3yrjnjkoi2i"
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:06:42Z",
+ "generated": "2026-12-07T05:06:36Z",
  "labs": [
   {
    "id": "anthropic",
@@ -208,48 +208,7 @@
    "id": "microsoft",
    "name": "Microsoft",
    "home": "https://news.microsoft.com/source/",
-   "items": [
-    {
-     "source": "microsoft",
-     "source_name": "Microsoft",
-     "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
-     "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
-     "date": "2026-12-03",
-     "summary": ""
-    },
-    {
-     "source": "microsoft",
-     "source_name": "Microsoft",
-     "title": "7 legal aid groups test whether AI can help them serve more people",
-     "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/",
-     "date": "2026-12-03",
-     "summary": ""
-    },
-    {
-     "source": "microsoft",
-     "source_name": "Microsoft",
-     "title": "Who controls AI in the classroom? What families and schools can expect from Microsoft",
-     "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/",
-     "date": "2026-12-02",
-     "summary": ""
-    },
-    {
-     "source": "microsoft",
-     "source_name": "Microsoft",
-     "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
-     "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
-     "date": "2026-12-01",
-     "summary": ""
-    },
-    {
-     "source": "microsoft",
-     "source_name": "Microsoft",
-     "title": "AI adoption takes a culture of change, not just training",
-     "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/",
-     "date": "2026-12-01",
-     "summary": ""
-    }
-   ]
+   "items": []
   },
   {
    "id": "nvidia",
