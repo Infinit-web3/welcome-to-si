@@ -218,5 +218,32 @@
         "url": "https://bsky.app/profile/wired.com/post/3n3yrjnjkoi2i"
       }
     ]
+  },
+  "evening": {
+    "time": "18:10",
+    "items": [
+      {
+        "lab": "Meta",
+        "headline": "Meta launches Muse, its personal AI agent, in the EU",
+        "body": "Meta made Muse, its personal AI agent, available in the EU on 7 December, in its own app and inside WhatsApp. Muse runs on Muse Spark, which Meta describes as the first model from Meta Superintelligence Labs, and works through connected apps and websites, including local brands and retailers in each market. Each user's Muse gets its own virtual computer in the cloud that holds their information and logins; Meta says it asks for approval before actions such as sending an email or making a purchase, cannot see passwords or card details, and does not share conversations with Meta's advertising systems. It is free to use, with optional paid plans for more usage.",
+        "sources": [
+          {
+            "label": "Meta: Meet Muse, your personal AI agent, now in the EU",
+            "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+          }
+        ]
+      },
+      {
+        "lab": "Hugging Face",
+        "headline": "Hugging Face publishes a recipe for 'harness adapters' that teach open models to use specific coding agents",
+        "body": "Hugging Face describes harness adapters: small LoRA weights trained with reinforcement learning (TRL's asynchronous GRPO) while the model works inside a particular agent harness, with the base weights frozen. It trained six adapters for Inkling 2 Mini, for Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode and DeepSeek Harness. On Terminal-Bench 2.1 with a one-hour limit, the Pi adapter solved 70.8% of 89 tasks in at least one of three attempts, against 56.2% for the base model; the Hermes Agent adapter solved 42 of 50 hard SWE-bench Pro tasks against 36. The recipes are public, and about 200 community runs are tagged harness-adapter on the Hub.",
+        "sources": [
+          {
+            "label": "Hugging Face: Harness Adapters for All, Now!",
+            "url": "https://huggingface.co/blog/harness-adapters-for-all"
+          }
+        ]
+      }
+    ]
   }
 }

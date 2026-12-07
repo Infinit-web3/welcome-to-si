@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T05:06:36Z",
+ "generated": "2026-12-07T17:06:57Z",
  "labs": [
   {
    "id": "anthropic",
@@ -197,9 +197,9 @@
     {
      "source": "meta",
      "source_name": "Meta",
-     "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
-     "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
-     "date": "2026-11-24",
+     "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+     "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+     "date": "2026-12-07",
      "summary": ""
     }
    ]
@@ -208,7 +208,48 @@
    "id": "microsoft",
    "name": "Microsoft",
    "home": "https://news.microsoft.com/source/",
-   "items": []
+   "items": [
+    {
+     "source": "microsoft",
+     "source_name": "Microsoft",
+     "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
+     "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+     "date": "2026-12-03",
+     "summary": ""
+    },
+    {
+     "source": "microsoft",
+     "source_name": "Microsoft",
+     "title": "Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey",
+     "url": "https://news.microsoft.com/source/asia/2026/12/02/modernizing-finance-for-the-ai-era-four-lessons-from-microsofts-transformation-journey/",
+     "date": "2026-12-03",
+     "summary": ""
+    },
+    {
+     "source": "microsoft",
+     "source_name": "Microsoft",
+     "title": "7 legal aid groups test whether AI can help them serve more people",
+     "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/",
+     "date": "2026-12-03",
+     "summary": ""
+    },
+    {
+     "source": "microsoft",
+     "source_name": "Microsoft",
+     "title": "Who controls AI in the classroom? What families and schools can expect from Microsoft",
+     "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/",
+     "date": "2026-12-02",
+     "summary": ""
+    },
+    {
+     "source": "microsoft",
+     "source_name": "Microsoft",
+     "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+     "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+     "date": "2026-12-01",
+     "summary": ""
+    }
+   ]
   },
   {
    "id": "nvidia",
@@ -312,6 +353,14 @@
     {
      "source": "huggingface",
      "source_name": "Hugging Face",
+     "title": "Harness Adapters for All, Now!",
+     "url": "https://huggingface.co/blog/harness-adapters-for-all",
+     "date": "2026-12-07",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
      "title": "Ash: a leading Physical AI model built for the edge",
      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
      "date": "2026-12-04",
@@ -339,14 +388,6 @@
      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
      "date": "2026-12-03",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-     "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-     "date": "2026-12-02",
      "summary": ""
     }
    ]
