@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T04:31:35Z",
+ "generated": "2026-12-08T05:06:43Z",
  "window_hours": 36,
  "accounts": 118,
  "bluesky": [
@@ -14,11 +14,11 @@
    ],
    "url": "https://bsky.app/profile/arstechnica.com/post/3n43xbpfbzs2x",
    "when": "2026-12-07T18:22:35Z",
-   "likes": 466,
-   "reposts": 110,
-   "replies": 18,
+   "likes": 468,
+   "reposts": 111,
+   "replies": 19,
    "quotes": 12,
-   "score": 728,
+   "score": 733,
    "ai": true,
    "excerpt": "It happened to me—I accidentally listened to AI music. On a recent run, I let the YouTube Music algorithm pick songs until a dance track hit my ears with uncanny repetition; it sounded just a bit off. When I looked at the ChatGPT-style cover art, it confirmed my suspicions: I was unwittingly jamming out to AI slop .\nI’m not alone in this experience, as AI music has increasingly infiltrated every streaming service . Whether it’s a synthetic dancehall beat or an over-the-top satire, like BannedVinylCollection’s “ Make Love to My Shitter ,” you can encounter AI music through streaming apps without ever seeking it out.\nTidal is over it. Starting December 9 , Tidal will remove every song the platform deems likely 100-percent AI-generated. An estimated 29 million tracks will be scrubbed from the streaming service. The process is technically challenging and will take a couple of weeks to complete. Tidal hopes banishing them might attract listeners who also want to avoid wholly generated songs .\n“We saw a natural ability to have a differentiated catalog by simply having the standards to not carry certain things,” Robert Andersen, head of Tidal, tells WIRED. “It’s one of the only safe havens now where you won’t be inundated with AI.”\nAn uptick in AI-powered artist impersonations was initially why Tidal reconsidered its policies. Spammers used generative AI to make fake albums under the names of popular artists, like Pink Floyd, to confuse fans into streaming the synthetic songs and pr"
   },
@@ -52,11 +52,11 @@
    ],
    "url": "https://bsky.app/profile/404media.co/post/3n43smkjlxs22",
    "when": "2026-12-07T16:59:10Z",
-   "likes": 258,
+   "likes": 260,
    "reposts": 115,
    "replies": 17,
    "quotes": 15,
-   "score": 535,
+   "score": 537,
    "ai": true,
    "excerpt": "At least one state Attorney General is actively reviewing the Apple Watch’s new AI features which let the Watch constantly listen to people around it and generate transcripts or AI summaries, given that the features may run afoul of state laws around consent and recording. In other instances, experts have flagged the issues directly to state lawmakers.\nThe comments come after I reported last week on the new Apple Watch features, called Live Rewind and Siri Recap. In my tests, the Apple Watch captured conversations in a cafe I wasn’t a part of at all, and parts of a phone call happening in another room. Those features bring up obvious concerns about whether use of the technology is legal from state to state; in many states around the U.S., someone recording needs the permission of all parties involved. By design, Apple’s new features record ambiently, making it difficult to obtain consent from recorded people both legally and ethically.\n“The New Hampshire Department of Justice’s Data Privacy Unit is actively reviewing this matter and has been in contact with Apple regarding the technology and its potential implications under New Hampshire law. Our office takes seriously the privacy concerns raised by technology that may capture or retain audio of individuals without their knowledge or consent,” Michael S. Garrity, deputy chief of staff at the State of New Hampshire Department of Justice, said in an email. “We will continue to evaluate the matter and engage with Apple as approp"
   },
@@ -163,11 +163,11 @@
    ],
    "url": "https://bsky.app/profile/wired.com/post/3n44lbte46s25",
    "when": "2026-12-08T00:20:33Z",
-   "likes": 111,
+   "likes": 112,
    "reposts": 19,
    "replies": 3,
    "quotes": 0,
-   "score": 152,
+   "score": 153,
    "ai": true,
    "excerpt": "Save this story Save this story Nvidia general counsel Tim Teter’s account of how the chipmaker complied with US export controls differed in several key respects from that of CEO Jensen Huang , according to congressional testimony made public on Monday.\nTeter downplayed both his own responsibility for overseeing compliance and Nvidia’s ability to trace the location of its chips. He also offered a different account of what Huang knew about Megaspeed, an Nvidia customer that US authorities are investigating for potentially diverting semiconductors to China.\nTeter’s testimony last week before the House Foreign Affairs Committee and the Select Committee on the Chinese Communist Party raises fresh questions about Huang’s ability to lead Nvidia as it navigates increasingly complex national security challenges.\nTeter told lawmakers that Huang “has the broadest scope of any CEO I've ever heard” of in terms of the depth of technology, business, and geopolitical information he needs to remember. “From time to time, I have been surprised, I don't know why I should be, but surprised when I say something to him that I think he knows and he doesn't,” Teter added.\nTeter acknowledged having “personal feelings” about Huang’s failure to disclose his extramarital affairs before the media reported on them. But he said he hadn’t considered resigning over his frustration and expressed continued admiration for the CEO. “He is, no matter what you want to say about these events, he was—and is—a true "
   },
@@ -189,25 +189,6 @@
    "used": "2026-12-07"
   },
   {
-   "who": "WIRED",
-   "handle": "wired.com",
-   "group": "press",
-   "text": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
-   "link_title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
-   "links": [
-    "https://buff.ly/tuRh10v"
-   ],
-   "url": "https://bsky.app/profile/wired.com/post/3n3zasip64x2i",
-   "when": "2026-12-06T16:35:01Z",
-   "likes": 82,
-   "reposts": 24,
-   "replies": 8,
-   "quotes": 5,
-   "score": 148,
-   "ai": true,
-   "excerpt": "Save this story Save this story A coalition of tech titans have urged organizations around the world to update their cryptography to more secure standards “as soon as possible” to protect communications systems and other digital infrastructure from increasingly capable artificial intelligence models.\nWhile the warning follows a recent disclosure from Anthropic about how its AI model could potentially affect future forms of cryptography , it relates to a separate—and more immediate—threat to modern-day encryption standards.\nAmazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued their joint statement Wednesday night supporting US government advice that organizations should transition to post-quantum cryptography. These encryption methods are designed to withstand attacks by quantum computers—nascent machines that may one day be powerful enough to solve the complex math problems current cryptography is built on—and so are seen as more secure than current standards in use.\nThe companies said they are helping organizations and governments make the transition. SpaceX later added its name to the statement, with Musk saying he’d missed it between meetings.\n“Do not ignore this. Do not underestimate it,” Cloudflare chief executive Matthew Prince wrote on X. “Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) st"
-  },
-  {
    "who": "Ed Zitron",
    "handle": "edzitron.com",
    "group": "press",
@@ -218,11 +199,11 @@
    ],
    "url": "https://bsky.app/profile/edzitron.com/post/3n44wb5xulk2l",
    "when": "2026-12-08T03:37:03Z",
-   "likes": 111,
+   "likes": 127,
    "reposts": 4,
    "replies": 0,
    "quotes": 0,
-   "score": 119,
+   "score": 135,
    "ai": true,
    "excerpt": "A mother charged with murdering her three children became a referendum on mental illness and criminal responsibility. As a retrial looms, a question remains: is Lindsay Clancy a murderer or a mentally ill mother crying out for help?\nIran and the Bomb: A Fareed Zakaria Special\nAgainst the backdrop of ongoing conflict, Fareed Zakaria traces Iran's decades-long nuclear program - examining how war, foreign intervention and failed diplomacy have shaped one of the world's most consequential geopolitical challenges.\nThe Whole Story with Anderson Cooper\nAnderson Cooper hosts a deeply reported series that goes behind the headlines and into the heart of the most important stories of our time.\nReal Time with Bill Maher\nAcerbic comic Bill Maher welcomes a panel of guests from diverse parts of the political spectrum for a lively discussion of current events, as well as offering his own perspective on contemporary issues.\nMidterms 2026: Election Week in America\nCNN covers the 2026 Midterm elections with in-depth reporting and analysis as Democrats regain control of both the House and Senate.\nThe Detour with David Chang\nChef David Chang puts down his phone and hits the open road with various friends in search of deliciousness - ignoring influencers, algorithms, and listicles - as they scour the country following local leads and their own instincts.\nCNN News Primetime\nThe Arena with Kasie Hunt\nKasie Hunt brings key players into the arena for sharp analysis and panel discussion on the latest "
   },
@@ -237,12 +218,13 @@
    ],
    "url": "https://bsky.app/profile/parismarx.com/post/3n4373hbiw22p",
    "when": "2026-12-07T11:09:35Z",
-   "likes": 70,
+   "likes": 71,
    "reposts": 18,
    "replies": 4,
    "quotes": 4,
-   "score": 118,
-   "ai": true
+   "score": 119,
+   "ai": true,
+   "excerpt": "AI price inflation is something Airbus is factoring into its disaster recovery blueprint, according to the aerospace designer’s executive vice president of digital.\n\"T he price that we are currently paying for AI solutions is very low,\" Catherine Jestin told The Register . She said software vendors always try to ratchet up licensing bills when negotiating renewals and suspects \" the same mechanism with the AI providers.\"\nTokenomics, the economics of tokens (the currency of AI), is a major challenge for enterprises. Forrester warned in July that software budgets will expand next year as vendors raise their prices or add usage charges to \"pass on their AI costs.\" Gartner questioned in January whether the all-you-can eat AI buffet will last . Microsoft, OpenAI, Anthropic and GitHub all moved to usage-based billing this year, causing some concern for customers.\nREG AD\nAirbus uses Anthropic's Claude for development, Google's Gemini alongside Google Workspace, and is creating 17 agents in various functions of the organization.\nREG AD\nTo protect itself against what seem like inevitable price rises, Airbus builds risk into every business case, Jestin said.\n\" My business case needs to be resilient, even if the price of the AI engine is increasing by five times,\" she said. \"If we don't get there, then we start to be very, very cautious in the development.\"\nThe second safeguard is a fallback. \"If the price of your agent is becoming too high, you need to have a B plan where you can go ba"
   },
   {
    "who": "Ethan Mollick",
@@ -271,11 +253,11 @@
    ],
    "url": "https://bsky.app/profile/theverge.com/post/3n43dvznatm2z",
    "when": "2026-12-07T12:36:00Z",
-   "likes": 59,
+   "likes": 60,
    "reposts": 9,
    "replies": 7,
    "quotes": 13,
-   "score": 110,
+   "score": 111,
    "ai": true
   },
   {
@@ -314,6 +296,24 @@
    "used": "2026-12-07"
   },
   {
+   "who": "Ethan Mollick",
+   "handle": "emollick.bsky.social",
+   "group": "writer",
+   "text": "I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark for years.\n\nWith some help from Astra, here is a full gallery of 86 models, a useful way to see AI progress visually and compare: the-drowned-city.netlify.app",
+   "link_title": "",
+   "links": [
+    "https://the-drowned-city.netlify.app/"
+   ],
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n44oachdgk25",
+   "when": "2026-12-08T01:13:24Z",
+   "likes": 44,
+   "reposts": 3,
+   "replies": 1,
+   "quotes": 0,
+   "score": 51,
+   "ai": true
+  },
+  {
    "who": "Simon Willison",
    "handle": "simonwillison.net",
    "group": "writer",
@@ -329,24 +329,6 @@
    "replies": 6,
    "quotes": 0,
    "score": 51,
-   "ai": true
-  },
-  {
-   "who": "Ethan Mollick",
-   "handle": "emollick.bsky.social",
-   "group": "writer",
-   "text": "I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark for years.\n\nWith some help from Astra, here is a full gallery of 86 models, a useful way to see AI progress visually and compare: the-drowned-city.netlify.app",
-   "link_title": "",
-   "links": [
-    "https://the-drowned-city.netlify.app/"
-   ],
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n44oachdgk25",
-   "when": "2026-12-08T01:13:24Z",
-   "likes": 41,
-   "reposts": 3,
-   "replies": 1,
-   "quotes": 0,
-   "score": 48,
    "ai": true
   },
   {
@@ -376,11 +358,11 @@
    "links": [],
    "url": "https://bsky.app/profile/epochai.bsky.social/post/3n44d2ynu5f2w",
    "when": "2026-12-07T21:53:34Z",
-   "likes": 28,
+   "likes": 29,
    "reposts": 3,
    "replies": 2,
    "quotes": 4,
-   "score": 44,
+   "score": 45,
    "ai": true
   },
   {
@@ -448,11 +430,11 @@
    ],
    "url": "https://bsky.app/profile/technologyreview.com/post/3n44264zzm52b",
    "when": "2026-12-07T19:14:16Z",
-   "likes": 12,
+   "likes": 13,
    "reposts": 6,
    "replies": 2,
    "quotes": 1,
-   "score": 28,
+   "score": 29,
    "ai": true
   },
   {
@@ -510,6 +492,24 @@
    "ai": true
   },
   {
+   "who": "Simon Willison",
+   "handle": "simonwillison.net",
+   "group": "writer",
+   "text": "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette www.youtube.com/watch?v=Ssea...",
+   "link_title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Advent Day 7)",
+   "links": [
+    "https://www.youtube.com/watch?v=Sseapp4W3yk"
+   ],
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n44pih4qfs2h",
+   "when": "2026-12-08T01:35:51Z",
+   "likes": 13,
+   "reposts": 1,
+   "replies": 3,
+   "quotes": 0,
+   "score": 18,
+   "ai": true
+  },
+  {
    "who": "Ai2",
    "handle": "ai2.bsky.social",
    "group": "org",
@@ -528,24 +528,6 @@
    "ai": true
   },
   {
-   "who": "Simon Willison",
-   "handle": "simonwillison.net",
-   "group": "writer",
-   "text": "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette www.youtube.com/watch?v=Ssea...",
-   "link_title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Advent Day 7)",
-   "links": [
-    "https://www.youtube.com/watch?v=Sseapp4W3yk"
-   ],
-   "url": "https://bsky.app/profile/simonwillison.net/post/3n44pih4qfs2h",
-   "when": "2026-12-08T01:35:51Z",
-   "likes": 11,
-   "reposts": 1,
-   "replies": 3,
-   "quotes": 0,
-   "score": 16,
-   "ai": true
-  },
-  {
    "who": "Nathan Lambert",
    "handle": "natolambert.bsky.social",
    "group": "research",
@@ -557,11 +539,11 @@
    ],
    "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n44dtqfbzb25",
    "when": "2026-12-07T22:07:24Z",
-   "likes": 10,
+   "likes": 11,
    "reposts": 1,
    "replies": 1,
    "quotes": 0,
-   "score": 13,
+   "score": 14,
    "ai": true
   },
   {
@@ -665,6 +647,24 @@
    "when": "2026-12-07T22:06:36Z",
    "likes": 2,
    "reposts": 0,
+   "replies": 0,
+   "quotes": 0,
+   "score": 2,
+   "ai": true
+  },
+  {
+   "who": "MIT Technology Review",
+   "handle": "technologyreview.com",
+   "group": "press",
+   "text": "Recent hacks have shown that the law is lagging when it comes to holding companies accountable.",
+   "link_title": "Who’s liable when AI agents go rogue?",
+   "links": [
+    "https://trib.al/DrrmcVG"
+   ],
+   "url": "https://bsky.app/profile/technologyreview.com/post/3n4532vl2662t",
+   "when": "2026-12-08T05:03:01Z",
+   "likes": 0,
+   "reposts": 1,
    "replies": 0,
    "quotes": 0,
    "score": 2,
@@ -788,11 +788,11 @@
    "links": [],
    "url": "https://bsky.app/profile/edzitron.com/post/3n43yj3zets2b",
    "when": "2026-12-07T18:44:37Z",
-   "likes": 1789,
+   "likes": 1801,
    "reposts": 73,
-   "replies": 126,
+   "replies": 128,
    "quotes": 21,
-   "score": 2103,
+   "score": 2117,
    "ai": false
   },
   {
@@ -804,11 +804,11 @@
    "links": [],
    "url": "https://bsky.app/profile/edzitron.com/post/3n3zpuotzg22d",
    "when": "2026-12-06T21:04:42Z",
-   "likes": 1133,
+   "likes": 1134,
    "reposts": 133,
    "replies": 32,
    "quotes": 0,
-   "score": 1431,
+   "score": 1432,
    "ai": false
   },
   {
@@ -836,11 +836,11 @@
    "links": [],
    "url": "https://bsky.app/profile/parismarx.com/post/3n435kerva22p",
    "when": "2026-12-07T10:42:08Z",
-   "likes": 478,
-   "reposts": 211,
+   "likes": 480,
+   "reposts": 213,
    "replies": 2,
    "quotes": 6,
-   "score": 914,
+   "score": 920,
    "ai": false
   },
   {
@@ -852,11 +852,11 @@
    "links": [],
    "url": "https://bsky.app/profile/edzitron.com/post/3n426n2n3w226",
    "when": "2026-12-07T01:28:52Z",
-   "likes": 686,
-   "reposts": 91,
+   "likes": 688,
+   "reposts": 92,
    "replies": 9,
    "quotes": 3,
-   "score": 883,
+   "score": 887,
    "ai": false
   },
   {
@@ -870,11 +870,11 @@
    ],
    "url": "https://bsky.app/profile/wired.com/post/3n44db6qftg2u",
    "when": "2026-12-07T21:57:01Z",
-   "likes": 426,
-   "reposts": 112,
+   "likes": 436,
+   "reposts": 115,
    "replies": 12,
    "quotes": 15,
-   "score": 692,
+   "score": 708,
    "ai": false
   },
   {
@@ -936,11 +936,11 @@
    "links": [],
    "url": "https://bsky.app/profile/edzitron.com/post/3n42ryex24c2x",
    "when": "2026-12-07T07:15:13Z",
-   "likes": 461,
+   "likes": 463,
    "reposts": 15,
    "replies": 8,
    "quotes": 0,
-   "score": 499,
+   "score": 501,
    "ai": false
   },
   {
@@ -954,11 +954,11 @@
    ],
    "url": "https://bsky.app/profile/wired.com/post/3n443uxukoz2l",
    "when": "2026-12-07T19:44:55Z",
-   "likes": 237,
+   "likes": 239,
    "reposts": 75,
    "replies": 10,
    "quotes": 6,
-   "score": 409,
+   "score": 411,
    "ai": false
   },
   {
@@ -972,11 +972,11 @@
    ],
    "url": "https://bsky.app/profile/meredithmeredith.bsky.social/post/3n43dpj3v5c2h",
    "when": "2026-12-07T12:32:23Z",
-   "likes": 218,
+   "likes": 221,
    "reposts": 80,
-   "replies": 5,
+   "replies": 6,
    "quotes": 6,
-   "score": 395,
+   "score": 399,
    "ai": false
   },
   {
@@ -998,6 +998,24 @@
    "ai": false
   },
   {
+   "who": "Ars Technica",
+   "handle": "arstechnica.com",
+   "group": "press",
+   "text": "",
+   "link_title": "California orders wireless carriers to publish accurate signal strength maps",
+   "links": [
+    "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/?utm_source=bsky&utm_medium=social"
+   ],
+   "url": "https://bsky.app/profile/arstechnica.com/post/3n44cfjxu6425",
+   "when": "2026-12-07T21:41:34Z",
+   "likes": 223,
+   "reposts": 66,
+   "replies": 6,
+   "quotes": 2,
+   "score": 365,
+   "ai": false
+  },
+  {
    "who": "WIRED",
    "handle": "wired.com",
    "group": "press",
@@ -1013,24 +1031,6 @@
    "replies": 12,
    "quotes": 9,
    "score": 361,
-   "ai": false
-  },
-  {
-   "who": "Ars Technica",
-   "handle": "arstechnica.com",
-   "group": "press",
-   "text": "",
-   "link_title": "California orders wireless carriers to publish accurate signal strength maps",
-   "links": [
-    "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/?utm_source=bsky&utm_medium=social"
-   ],
-   "url": "https://bsky.app/profile/arstechnica.com/post/3n44cfjxu6425",
-   "when": "2026-12-07T21:41:34Z",
-   "likes": 217,
-   "reposts": 63,
-   "replies": 6,
-   "quotes": 2,
-   "score": 353,
    "ai": false
   },
   {
@@ -1079,11 +1079,11 @@
    "links": [],
    "url": "https://bsky.app/profile/timnitgebru.blacksky.app/post/3n44utghzh22l",
    "when": "2026-12-08T03:11:28Z",
-   "likes": 167,
-   "reposts": 43,
+   "likes": 192,
+   "reposts": 51,
    "replies": 1,
    "quotes": 5,
-   "score": 264,
+   "score": 305,
    "ai": false
   },
   {
@@ -1123,6 +1123,24 @@
    "ai": false
   },
   {
+   "who": "WIRED",
+   "handle": "wired.com",
+   "group": "press",
+   "text": "In 'Blade Runner 2099,' stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
+   "link_title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+   "links": [
+    "https://buff.ly/jmmoIXB"
+   ],
+   "url": "https://bsky.app/profile/wired.com/post/3n3zjr6rj7o2g",
+   "when": "2026-12-06T19:15:21Z",
+   "likes": 132,
+   "reposts": 10,
+   "replies": 9,
+   "quotes": 3,
+   "score": 167,
+   "ai": false
+  },
+  {
    "who": "404 Media",
    "handle": "404media.co",
    "group": "press",
@@ -1137,24 +1155,6 @@
    "reposts": 14,
    "replies": 8,
    "quotes": 19,
-   "score": 166,
-   "ai": false
-  },
-  {
-   "who": "WIRED",
-   "handle": "wired.com",
-   "group": "press",
-   "text": "In 'Blade Runner 2099,' stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
-   "link_title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
-   "links": [
-    "https://buff.ly/jmmoIXB"
-   ],
-   "url": "https://bsky.app/profile/wired.com/post/3n3zjr6rj7o2g",
-   "when": "2026-12-06T19:15:21Z",
-   "likes": 131,
-   "reposts": 10,
-   "replies": 9,
-   "quotes": 3,
    "score": 166,
    "ai": false
   },
@@ -1187,11 +1187,11 @@
    ],
    "url": "https://bsky.app/profile/404media.co/post/3n44awlhgq52l",
    "when": "2026-12-07T21:15:19Z",
-   "likes": 94,
+   "likes": 95,
    "reposts": 14,
    "replies": 3,
    "quotes": 13,
-   "score": 151,
+   "score": 152,
    "ai": false
   },
   {
@@ -1276,10 +1276,10 @@
    "url": "https://bsky.app/profile/nature.com/post/3n44h5gnlrz2z",
    "when": "2026-12-07T23:06:31Z",
    "likes": 81,
-   "reposts": 20,
-   "replies": 2,
+   "reposts": 19,
+   "replies": 3,
    "quotes": 5,
-   "score": 133,
+   "score": 132,
    "ai": false
   },
   {
@@ -1352,6 +1352,24 @@
    "who": "Ars Technica",
    "handle": "arstechnica.com",
    "group": "press",
+   "text": "",
+   "link_title": "Shady spreadsheets, altered Scantrons: Arkansas bar exam scandal blows wide open",
+   "links": [
+    "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/?utm_source=bsky&utm_medium=social"
+   ],
+   "url": "https://bsky.app/profile/arstechnica.com/post/3n44f4zjx3u25",
+   "when": "2026-12-07T22:30:29Z",
+   "likes": 44,
+   "reposts": 19,
+   "replies": 2,
+   "quotes": 6,
+   "score": 96,
+   "ai": false
+  },
+  {
+   "who": "Ars Technica",
+   "handle": "arstechnica.com",
+   "group": "press",
    "text": "The Los Angeles Fire Department doesn't typically trash social media creators in public, but in this case, they were willing to make an exception.",
    "link_title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
    "links": [
@@ -1387,35 +1405,17 @@
    "handle": "arstechnica.com",
    "group": "press",
    "text": "",
-   "link_title": "Shady spreadsheets, altered Scantrons: Arkansas bar exam scandal blows wide open",
-   "links": [
-    "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/?utm_source=bsky&utm_medium=social"
-   ],
-   "url": "https://bsky.app/profile/arstechnica.com/post/3n44f4zjx3u25",
-   "when": "2026-12-07T22:30:29Z",
-   "likes": 44,
-   "reposts": 16,
-   "replies": 2,
-   "quotes": 6,
-   "score": 90,
-   "ai": false
-  },
-  {
-   "who": "Ars Technica",
-   "handle": "arstechnica.com",
-   "group": "press",
-   "text": "",
    "link_title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
    "links": [
     "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/?utm_source=bsky&utm_medium=social"
    ],
    "url": "https://bsky.app/profile/arstechnica.com/post/3n44seo4sau2h",
    "when": "2026-12-08T02:27:25Z",
-   "likes": 55,
+   "likes": 58,
    "reposts": 15,
    "replies": 0,
    "quotes": 1,
-   "score": 87,
+   "score": 90,
    "ai": false
   }
  ],
@@ -1437,6 +1437,15 @@
    "who": "swyx & Alessio",
    "outlet": "Latent Space",
    "excerpt": "One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when the batch size stays at one ?\nWe visited Fred Parietti , cofounder and CEO of Multiply Labs, to see the robots he’s building to answer that question. Fred earned his robotics PhD at MIT and started out building robots for personalized capsules with pharmaceutical scientist Alice Melocchi. MIT tells their origin story here.\nWatch the factory tour on YouTube if you can. Once you see the equipment the robots have to reach, Fred’s insistence on two arms, wheels and zero legs makes a lot of sense.\nHow much AI does a robotics company actually need?\nSponsored Your sponsor ad here Reach the AI engineers building what comes next. Latent Space is read by the people shipping agents, models and infrastructure. Enquire about sponsoring this slot.\nbusiness@latent.space → Fred says the team can hand-code most of the work. The last 5–10% of unusual tasks are where learning from demonstrations pays off. But give an expert a joystick and you change the very behavior you want the robot to learn. A camera captures less information and lets the expert work as usual. Fred makes the case for taking that trade.\nWho gets the savings?\nMultiply charges for usage, so it has a stake in how many patients its customers can serve. Fred wants a treatment that costs as much as a house to cost as much as a car. His $50,000 figure is a goa"
+  },
+  {
+   "title": "AI Research Into Cryptography Is Paused",
+   "url": "https://thezvi.substack.com/p/ai-research-into-cryptography-is",
+   "when": "2026-12-07T22:03:20Z",
+   "summary": "We have decided to pause AI research, but only into cryptography.",
+   "who": "Zvi Mowshowitz",
+   "outlet": "Don't Worry About the Vase",
+   "excerpt": "This, and a series of cryptic announcements about unknown breakthroughs while urging us to upgrade our systems, is for now our national strategy for cryptography in the age of AI, following AI having made various cryptographic breakthroughs .\nTable of Contents\nA Cryptic Pause.\nNo Safe Play.\nNo Such Agency.\nWhat Do We Know?\nHe’s the Worst.\nEveryone Is Going to Hate Whatever We Do on This.\nEchoes of the Past.\nFaster, Faster.\nWhat Comes Next?\nA Cryptic Pause\nAll three top AI labs - Anthropic, OpenAI and to a lesser extent Google told the NSA they are making way faster-than-expected progress on breaking encryption , the same way they are making way faster-than-expected progress in the rest of mathematics.\nReuters confirms that all three labs have indeed paused their research.\nJim VandeHei (Axios): The Trump administration asked the labs to pause work on this front.\n… One fear among intel officials: China could potentially steal this work to make progress on cracking encryption themselves. Remember, the labs secure and police themselves .\nAll this prompted the NSA to issue its public warning quicker than even the companies anticipated and then release specific guidelines for companies. That’s good news in the eyes of all three companies.\n… The NSA is the only federal agency with the technical chops — and personnel — to be capable of red-teaming top models and dealing with an unexpected encryption crisis.\nNate Soares (MIRI): Huh. So it turns out that we can regulate math.\nEvan Miya"
   },
   {
    "title": "RSI's human factors",
@@ -1501,6 +1510,15 @@
    "outlet": "Latent Space",
    "excerpt": "It’s been 3.5 years since the Rise of the AI Engineer , and, one million AI Engineers later , I confess that I’ve become a bit disillusioned with typical AI Engineering discourse:\nSoftware engineering is solved ! Or it’s not !\nTry my skill! It’ll change your life!\nHere’s our new personal agent! It’s done with taste!\nIntroducing our {NEW_MODEL}! The numbers went up!\nA lot of social-media-driven hyperbole seeking adoption and validation, that nevertheless tracks real progress. At the same time, as Satya noted in our pod , where is the impact?\nIf AI makes us so productive, why aren’t we all rich yet?\nWhile there’s a lot of ”Canadian Girlfriend” AI Productivity theater out there, I will defend that it -IS- showing up - in model labs that have tripled revenue per employee , in agent labs that are growing faster than any startup in history , in tiny teams like Jeff Dean’s new Discovery Loop that are nimble enough to replace git in a day .\nGreat for them, but for the broader world, CFOs can’t show ROI on exploding AI spend , and Goldman Sachs and the Federal Reserve estimate AI lifting GDP by just 0.1% in 2026.\nThe common answer is some kind of hot poteto blame game — “everyone is a product engineer now”, or taste is the bottleneck, understanding is the bottleneck, or ambition is the bottleneck, or, if you’re feeling particularly spicy, “ LLMs and RLHF were a mistake ”. It’s vibes based, which is authentic and truthful, but anecdotal, unscientific, and unserious. I would consider ou",
    "used": "2026-12-07"
+  },
+  {
+   "title": "Congress Roasts Jensen Huang",
+   "url": "https://thezvi.substack.com/p/congress-roasts-jensen-huang",
+   "when": "2026-12-06T16:53:15Z",
+   "summary": "Jensen Huang was never going to have a good time testifying before Congress.",
+   "who": "Zvi Mowshowitz",
+   "outlet": "Don't Worry About the Vase",
+   "excerpt": "He played with fire for years. Jensen Huang did not only constantly berate his staff, he has also threatened, cajoled, strong-armed and berates Congress and its staff for years. He did so in the service of selling maximally advanced chips to China, in ways most of the Senators correctly think endangers national security. He at least flouted the laws against chip smuggling while sleeping with CEO of a chip smuggling company to whom he sold billions in chips and kept assuring us wasn’t doing all the chip smuggling. As one example of this, Senator Banks made his feelings about Jensen’s lobbying on the GAIN Act very clear.\nTurnabout is fair play. It was inevitable he would be berated, in front of the cameras, for the spying and thus the affairs , and for all the chip smuggling, and for taking a generally adversarial stance towards the American government and Congress.\nSenators from both parties were rather sick of it, and furious at him. Jensen played an aggressive strategy that depended on never getting busted. Now he is busted. The Congress smells and wants blood, for very good reasons. Jensen was going to have to dodge a lot of questions and eat a lot of crow, show humility, and recognize the duly legitimate authority of Congress, as the best case.\nHe chose not to do that. If you ask the Senators, or watch the tape, this was not the worst case, as it did not create a full viral or gotcha moment. It also was quite far from the best case. Jensen Huang further antagonized the Sen"
   },
   {
    "title": "BookTalk: The Social History of the Machine Gun",
@@ -1635,38 +1653,29 @@
    "excerpt": "reuters.com Please enable JS and disable any ad blocker"
   },
   {
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "hn_url": "https://news.ycombinator.com/item?id=50796504",
+   "points": 244,
+   "comments": 226,
+   "when": "2026-12-07T15:39:06Z"
+  },
+  {
    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
    "hn_url": "https://news.ycombinator.com/item?id=50792109",
-   "points": 242,
+   "points": 243,
    "comments": 98,
    "when": "2026-12-07T07:08:03Z",
    "excerpt": "Dark Mode Toggle\nWhat AI math is like: a look into the sub-n-log-n multiplication algorithm\n2026 Dec 07\nSee all posts\nWhat AI math is like: a look into the sub-n-log-n multiplication algorithm\nRecently, AI has made a significant number of algorithmic\ndiscoveries: sub-n-log-n\ninteger multiplication , matrix\nmultiplication in O(n 9/4 ) , disproving\nthe exponential time hypothesis , a quantum\nquasi-polynomial attack on lattices , and there are reports of more\ncryptographic attacks soon to come. As of the time of this writing, the\nmost-feared is a rumored O(n 1/3 ) attack on elliptic curves,\nwhich would move some existing real-world cryptography deployments into\nthe realm of (albeit very very expensive) practical attackability.\nHowever, most - but not all - of the results appear \"galactic\" -\nimpressive asymptotic runtimes, but with constant factors so large that\nthey do not matter at any practical sizes.\nThis article will describe in detail one of the above results\n- specifically, how sub-n-log-n multiplication works . The goal\nof this is not to gain any direct value from a particular multiplication\nalgorithm that is galactic and in any case already\nnot optimal . Rather, it's to shine a light on some deeper questions\nthat the above results have caused many of us to start pondering:\nWhat is AI math like? What kind of algorithms are the AIs\ncoming up with?\nWhere does the galacticness come from?\nWhat does this imply about advancements that AI will bring in the\nfuture? Where might th"
   },
   {
-   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-   "url": "https://news.ycombinator.com/item?id=50796504",
-   "hn_url": "https://news.ycombinator.com/item?id=50796504",
-   "points": 231,
-   "comments": 219,
-   "when": "2026-12-07T15:39:06Z"
-  },
-  {
    "title": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
    "url": "https://arxiv.org/abs/2612.07426",
    "hn_url": "https://news.ycombinator.com/item?id=50797112",
-   "points": 164,
+   "points": 165,
    "comments": 109,
    "when": "2026-12-07T16:26:54Z"
-  },
-  {
-   "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-   "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-   "hn_url": "https://news.ycombinator.com/item?id=50798847",
-   "points": 115,
-   "comments": 73,
-   "when": "2026-12-07T18:47:02Z",
-   "excerpt": "The nation’s largest school district has turned off artificial intelligence features in Google Search while it continues discussions with the tech giant in a standoff over the future of AI in education, New York City schools Chancellor Kamar Samuels said Thursday.\nAfter Google’s recent refusal to remove AI from search tools students use, city schools found a workaround — for now — while they gear up for Google’s pledge to take away schools’ access to Google Search in the new year if they prohibit AI tools in the software used on school devices.\nSamuels said the city is considering alternative search engines, but officials gave no timeline for making a decision to pivot away from Google. Such a transition would be difficult given how schools heavily rely on Google Classroom.\n“We are taking a stand,” Samuels said. “We are saying to big tech, we will not budge on our values. We are here to protect children, to help them grow and learn, and that requires critical thinking. It requires productive struggle.”\nFor this school year, New York City schools banned student-facing generative AI, including chatbots in elementary and middle school and restricted AI in high school, allowing it under teacher supervision in certain circumstances and through five forthcoming approved AI programs. The city is convening a group of about 70 educators, parents, students, elected officials and experts to help shape next year’s tech policy.\nA Google spokesperson said in a statement that the company is"
   },
   {
    "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
@@ -1683,13 +1692,14 @@
    "hn_url": "https://news.ycombinator.com/item?id=50792833",
    "points": 38,
    "comments": 2,
-   "when": "2026-12-07T08:45:33Z"
+   "when": "2026-12-07T08:45:33Z",
+   "excerpt": "Raphael Satter at Reuters ran a story this weekend that puts some meat on the bones of recent conversations between the US National Security Agency and OpenAI, Anthropic, and possibly Google, about AI cryptography research, and lists steps the agency is considering:\n… potential rules include requiring US government-issued security clearances for sensitive cryptography work by people in the AI industry and steps to limit the ability of commercial AI users to find weaknesses in cryptographic algorithms, according to the sources, who spoke on condition of anonymity.\nSatter says his sources were “two people familiar with the matter”. The sources are hinting at a discussion between the AI companies and the NSA. So we can presume people are either from the labs themselves, or the intelligence community (maybe, and optimally for Satter in terms of triangulating what’s really going on, one from each).\nIf one or both are from the intelligence community, this article is, effectively, a trial balloon. How might the wider world, including, potentially, legislators and allies, react to the restrictions they’re considering?\nIf one or both are from the AI labs, then this is more a cry for help.\nThis article follows extremely hard on the heels of Saturday’s joint statement by Anthropic and OpenAI.\nI think most people read that statement as their belated commentary on the past week’s drama surrounding potential flaws in modern cryptographic approaches. Reading it alongside Satter’s piece, I’m"
   },
   {
    "title": "Is Amazon's writing culture collapsing because of AI?",
    "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
    "hn_url": "https://news.ycombinator.com/item?id=50801291",
-   "points": 30,
+   "points": 32,
    "comments": 7,
    "when": "2026-12-07T22:04:30Z"
   },
@@ -1710,6 +1720,14 @@
    "when": "2026-12-07T15:10:53Z"
   },
   {
+   "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+   "url": "https://getfrostbyte.dev/?via=hn",
+   "hn_url": "https://news.ycombinator.com/item?id=50802246",
+   "points": 10,
+   "comments": 7,
+   "when": "2026-12-07T23:38:36Z"
+  },
+  {
    "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
    "url": "https://www.nature.com/articles/d41586-026-03994-0",
    "hn_url": "https://news.ycombinator.com/item?id=50803412",
@@ -1718,20 +1736,20 @@
    "when": "2026-12-08T02:07:08Z"
   },
   {
-   "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-   "url": "https://getfrostbyte.dev/?via=hn",
-   "hn_url": "https://news.ycombinator.com/item?id=50802246",
-   "points": 6,
-   "comments": 3,
-   "when": "2026-12-07T23:38:36Z"
-  },
-  {
    "title": "Why Google's search chief insists AI is 'best thing that's ever happened'",
    "url": "https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai/",
    "hn_url": "https://news.ycombinator.com/item?id=50803572",
    "points": 4,
    "comments": 1,
    "when": "2026-12-08T02:32:51Z"
+  },
+  {
+   "title": "Pangram's CEO admits AI detectors just don't work",
+   "url": "https://fullanalysis.substack.com/p/pangrams-ceo-admits-ai-detectors-just-dont-work",
+   "hn_url": "https://news.ycombinator.com/item?id=50804386",
+   "points": 3,
+   "comments": 1,
+   "when": "2026-12-08T04:49:08Z"
   }
  ],
  "papers": [
@@ -1758,7 +1776,7 @@
    "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
    "url": "https://arxiv.org/abs/2612.05429",
    "hf_url": "https://huggingface.co/papers/2612.05429",
-   "upvotes": 100,
+   "upvotes": 110,
    "authors": [
     "Jintao Zhang",
     "Kai Jiang",
@@ -1775,7 +1793,7 @@
    "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
    "url": "https://arxiv.org/abs/2612.05701",
    "hf_url": "https://huggingface.co/papers/2612.05701",
-   "upvotes": 32,
+   "upvotes": 40,
    "authors": [
     "Shiyu Huang",
     "Junjie He",
@@ -1822,28 +1840,11 @@
    "mentioned_by": []
   },
   {
-   "id": "2612.06851",
-   "title": "Asynchronous Agentic Poisoning",
-   "url": "https://arxiv.org/abs/2612.06851",
-   "hf_url": "https://huggingface.co/papers/2612.06851",
-   "upvotes": 15,
-   "authors": [
-    "Guangnian Wan",
-    "Shizun Wang",
-    "Qi Li",
-    "Xinchao Wang"
-   ],
-   "summary": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory…",
-   "when": "2026-12-04T00:00:00.000Z",
-   "via": "huggingface daily papers",
-   "mentioned_by": []
-  },
-  {
    "id": "2612.07585",
    "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
    "url": "https://arxiv.org/abs/2612.07585",
    "hf_url": "https://huggingface.co/papers/2612.07585",
-   "upvotes": 12,
+   "upvotes": 16,
    "authors": [
     "Yuchen Xie",
     "Weijie Wang",
@@ -1856,17 +1857,51 @@
    "mentioned_by": []
   },
   {
+   "id": "2612.06851",
+   "title": "Asynchronous Agentic Poisoning",
+   "url": "https://arxiv.org/abs/2612.06851",
+   "hf_url": "https://huggingface.co/papers/2612.06851",
+   "upvotes": 16,
+   "authors": [
+    "Guangnian Wan",
+    "Shizun Wang",
+    "Qi Li",
+    "Xinchao Wang"
+   ],
+   "summary": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory…",
+   "when": "2026-12-04T00:00:00.000Z",
+   "via": "huggingface daily papers",
+   "mentioned_by": []
+  },
+  {
    "id": "2612.07983",
    "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
    "url": "https://arxiv.org/abs/2612.07983",
    "hf_url": "https://huggingface.co/papers/2612.07983",
-   "upvotes": 12,
+   "upvotes": 14,
    "authors": [
     "Jaehyeok Kim",
     "Dan Xu"
    ],
    "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular…",
    "when": "2026-12-04T00:00:00.000Z",
+   "via": "huggingface daily papers",
+   "mentioned_by": []
+  },
+  {
+   "id": "2612.05662",
+   "title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting",
+   "url": "https://arxiv.org/abs/2612.05662",
+   "hf_url": "https://huggingface.co/papers/2612.05662",
+   "upvotes": 11,
+   "authors": [
+    "Haoren Zheng",
+    "Ruisi Zhao",
+    "Zechuan Zhang",
+    "Zongxin Yang"
+   ],
+   "summary": "Query-based feed-forward 3D Gaussian reconstruction enables flexible primitive placement with a fixed query budget. Its effectiveness depends on allocating these queries to cover image observations and aggregating multi-view evidence through appropriate geometric relationships. We present…",
+   "when": "2026-12-03T00:00:00.000Z",
    "via": "huggingface daily papers",
    "mentioned_by": []
   },
@@ -1901,19 +1936,19 @@
    "mentioned_by": []
   },
   {
-   "id": "2612.05662",
-   "title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting",
-   "url": "https://arxiv.org/abs/2612.05662",
-   "hf_url": "https://huggingface.co/papers/2612.05662",
-   "upvotes": 10,
+   "id": "2612.08340",
+   "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+   "url": "https://arxiv.org/abs/2612.08340",
+   "hf_url": "https://huggingface.co/papers/2612.08340",
+   "upvotes": 9,
    "authors": [
-    "Haoren Zheng",
-    "Ruisi Zhao",
-    "Zechuan Zhang",
-    "Zongxin Yang"
+    "Haolin Chen",
+    "Frank Wang",
+    "Leon Qi",
+    "Steve Brown"
    ],
-   "summary": "Query-based feed-forward 3D Gaussian reconstruction enables flexible primitive placement with a fixed query budget. Its effectiveness depends on allocating these queries to cover image observations and aggregating multi-view evidence through appropriate geometric relationships. We present…",
-   "when": "2026-12-03T00:00:00.000Z",
+   "summary": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but…",
+   "when": "2026-12-04T00:00:00.000Z",
    "via": "huggingface daily papers",
    "mentioned_by": []
   },
@@ -1951,45 +1986,25 @@
    "mentioned_by": []
   },
   {
-   "id": "2611.36923",
-   "title": "Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes",
-   "url": "https://arxiv.org/abs/2611.36923",
-   "hf_url": "https://huggingface.co/papers/2611.36923",
-   "upvotes": 7,
+   "id": "2612.00957",
+   "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
+   "url": "https://arxiv.org/abs/2612.00957",
+   "hf_url": "https://huggingface.co/papers/2612.00957",
+   "upvotes": 6,
    "authors": [
-    "Suyun Lee",
-    "Minsoo Choi",
-    "Jihwan Gong",
-    "Unghui Nam"
+    "Bingxuan Li",
+    "Siqi Song",
+    "Rui Yang",
+    "Jiarui Yao"
    ],
-   "summary": "Active exploration in cluttered environments is essential for reconstructing occluded 3D scenes, requiring both observation and physical interaction. Existing methods rely on belief maps that indicate where the scene is unresolved but not how each region can be resolved, estimating the gains of…",
-   "when": "2026-11-27T00:00:00.000Z",
-   "via": "huggingface daily papers",
-   "mentioned_by": []
-  },
-  {
-   "id": "2611.34397",
-   "title": "Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists",
-   "url": "https://arxiv.org/abs/2611.34397",
-   "hf_url": "https://huggingface.co/papers/2611.34397",
-   "upvotes": 5,
-   "authors": [
-    "Wenzheng Chang",
-    "Taiqiang Wu",
-    "Yuqi Xu",
-    "Yongfu Zhu"
-   ],
-   "summary": "Multi-teacher on-policy distillation (MOPD) integrates separately trained domain specialists into a single unified model. Existing methods focus on refining the distillation procedure while initializing the student from a base model or a multi-domain SFT checkpoint, which leaves capability…",
-   "when": "2026-11-25T00:00:00.000Z",
+   "summary": "Simulation is a proving ground for robot learning and evaluation, yet building high-fidelity simulated worlds still demands costly manual effort. Despite rapid gains in coding agents, it remains unclear whether they can turn real observations into physically valid environments where robots can…",
+   "when": "2026-12-01T00:00:00.000Z",
    "via": "huggingface daily papers",
    "mentioned_by": []
   }
  ],
  "reddit": [],
  "errors": [
-  "essay Don't Worry About the Vase: not well-formed (invalid token): line 1, column 1341",
-  "essay Marcus on AI: not well-formed (invalid token): line 1, column 1341",
-  "essay Air Street Press: not well-formed (invalid token): line 1, column 1341",
   "reddit r/MachineLearning: HTTP Error 403: Blocked (skipped)",
   "reddit r/LocalLLaMA: HTTP Error 403: Blocked (skipped)",
   "reddit r/artificial: HTTP Error 403: Blocked (skipped)"

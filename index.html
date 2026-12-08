@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Welcome to SI</title>
-<meta name="description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Monday, 7 December 2026: Intuit says 87% of findings from NightFalcon, its AI security reviewer built with OpenAI, were real vulnerabilities; DeepMind adds a dataset curator and a citation checker for scientific papers to Google Antigravity.">
+<meta name="description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Tuesday, 8 December 2026: Meta launches its Muse personal agent in the EU, free to use, with optional paid plans; At NeurIPS, NVIDIA shows a block-writing 8B model, an award-winning 14B reasoning model and a storm simulator that uses 50x less energy.">
 <link rel="canonical" href="https://welcome-to.si/">
 <link rel="alternate" type="application/rss+xml" title="Welcome to SI" href="https://welcome-to.si/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Welcome to SI">
 <meta property="og:title" content="Welcome to SI">
-<meta property="og:description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Monday, 7 December 2026: Intuit says 87% of findings from NightFalcon, its AI security reviewer built with OpenAI, were real vulnerabilities; DeepMind adds a dataset curator and a citation checker for scientific papers to Google Antigravity.">
+<meta property="og:description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Tuesday, 8 December 2026: Meta launches its Muse personal agent in the EU, free to use, with optional paid plans; At NeurIPS, NVIDIA shows a block-writing 8B model, an award-winning 14B reasoning model and a storm simulator that uses 50x less energy.">
 <meta property="og:url" content="https://welcome-to.si/">
-<meta property="og:image" content="https://welcome-to.si/social/2026-12-07/wide.png">
+<meta property="og:image" content="https://welcome-to.si/social/2026-12-08/wide.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1420'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='30' fill='%23ffd400'%3ESI%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#0e1420">
@@ -193,9 +193,9 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 </header>
 <div class="wrap hero"><div class="num">
       <span class="kicker">Number of the day</span>
-      <div class="value">87%</div>
-      <p class="label">of the findings from NightFalcon, the AI security-review system Intuit built with OpenAI, were confirmed vulnerabilities that Intuit then fixed</p>
-      <p class="src muted">Source: <a href="https://openai.com/business/customer-stories/intuit" rel="noopener">OpenAI: Intuit and OpenAI build NightFalcon</a></p>
+      <div class="value">50x</div>
+      <p class="label">less energy for STRATA, NVIDIA&#x27;s open model that simulates the whole planet&#x27;s atmosphere for 24 hours at about 5 km resolution, than the supercomputer simulation it imitates</p>
+      <p class="src muted">Source: <a href="https://blogs.nvidia.com/blog/neurips-open-models-research/" rel="noopener">NVIDIA: Open models invite researchers to break ground across fields</a></p>
     </div>
 <div class="meter">
       <span class="kicker">SI-o-meter · who says "SI"</span>
@@ -209,67 +209,49 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
   <section id="today">
     <div class="sec-head">
       <div class="dateline">
-        <span class="stamp">Monday, 7 December 2026</span>
-        <span>Updated <strong>7 Dec 2026, 18:06 CET</strong></span>
+        <span class="stamp">Tuesday, 8 December 2026</span>
+        <span>Updated <strong>8 Dec 2026, 06:06 CET</strong></span>
         <span>Sources: 9 labs, 41 posts, 6 voices</span>
-        <a href="https://welcome-to.si/editions/2026-12-07/">Permanent link</a>
+        <a href="https://welcome-to.si/editions/2026-12-08/">Permanent link</a>
       </div>
       <h2>Today in SI</h2>
-      <p class="muted">Written from the primary sources linked below. Nothing here is a rewrite of someone else&#x27;s rewrite. The labs published nothing new over the weekend, so today catches up on last week&#x27;s posts we had not yet covered.</p>
+      <p class="muted">Written from the primary sources linked below. Nothing here is a rewrite of someone else&#x27;s rewrite.</p>
     </div>
     <div class="briefing">
       <article class="item">
-        <span class="chip">OpenAI and Intuit</span>
-        <h3>Intuit says 87% of findings from NightFalcon, its AI security reviewer built with OpenAI, were real vulnerabilities</h3>
-        <p>In a customer story published on 3 December, OpenAI and Intuit described NightFalcon, a security-review system that uses OpenAI models available through Daybreak Red and Daybreak Blue to trace flaws across services and repositories. It maps an application&#x27;s services, data and workflows into a code graph, sends agents to follow business workflows looking for logic flaws, and puts higher-severity findings through an adversarial review in which separate agents challenge the evidence. Intuit reports that 87% of NightFalcon&#x27;s findings were confirmed vulnerabilities that were fixed, with the rest assessed as benign. The most common findings were authorisation gaps (about 3 in 10), excessive permissions (nearly 2 in 10) and missing authentication (about 1 in 7). Intuit has open-sourced the system so other security teams can build on it.</p>
-        <p class="src"><a href="https://openai.com/business/customer-stories/intuit" rel="noopener">OpenAI: Intuit and OpenAI build NightFalcon</a></p>
-      </article>
-
-      <article class="item">
-        <span class="chip">Google DeepMind</span>
-        <h3>DeepMind adds a dataset curator and a citation checker for scientific papers to Google Antigravity</h3>
-        <p>On 1 December Google DeepMind added two customisations to the Scientific Literature plugin in Google Antigravity: Dataset Curator, which extracts measurements from papers, figures and supplementary files and links every value back to its exact place in the source, and Citation Checker, which checks that references exist and that cited papers actually support the claims made. Across 12 expert-curated benchmarks covering 1,036 papers, Gemini 4 Carbon reached 0.65 F1 at about $1.05 per paper, and Gemini 4 Neon 0.63 F1 at about $0.38. On 17 papers with 969 references, 74 of them problematic, Citation Checker with Gemini 4 Argon found faulty references with 90.2% precision and 70.1% recall. One researcher quoted in the post says it took a plant immune-receptor database from 481 to 891 entries in under a week, work that had first taken a year by hand.</p>
-        <p class="src"><a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/" rel="noopener">Google DeepMind: Data curation and citation verification with Google Antigravity</a></p>
-      </article>
-
-      <article class="item">
-        <span class="chip">Mistral AI</span>
-        <h3>Mistral details Voxtral Transcribe 3, which now covers 53 languages including all 22 official EU languages</h3>
-        <p>In a technical post dated 1 December, Mistral described the architecture and training of Voxtral Transcribe 3 and Voxtral Transcribe Realtime 3, its speech recognition models. Language support rises to 53 from 13 in the previous version, including 22 official EU languages and several low-resource Asian and Indic languages. The Mini model, built on Ministral 3B, transcribes audio up to 60 minutes long for $0.003 a minute; the Small model is initialised from Mistral Small 4. On the FLEURS benchmark, averaged over the 45 languages all compared systems support, Mistral says Voxtral Small Transcribe 3 beats Whisper large-v3, GPT Transcribe, Scribe v2 and Gemini 3.5 Transcribe and matches Microsoft AI Transcribe 2. Mistral is open-sourcing the multilingual text normaliser it used for scoring.</p>
-        <p class="src"><a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/" rel="noopener">Mistral: Voxtral Transcribe 3, under the hood</a></p>
-      </article>
-
-      <article class="item">
-        <span class="chip">ServiceNow AI Research</span>
-        <h3>ServiceNow&#x27;s multilingual voice-agent benchmark finds every tested system does worse outside English</h3>
-        <p>On 2 December ServiceNow released EVA-Multilingual, an extension of its EVA-Bench voice-agent benchmark that runs all 213 enterprise scenarios in English and eight other languages: French, Spanish, Italian, German, Dutch, Japanese, Korean and Hindi. It tested six systems, including Gemini 3.8 Live, GPT Realtime 2.1, Grok Voice 3.0, Cartesia Managed Agents and ElevenAgents. Averaged across systems and languages, accuracy was 17 points below English and conversational experience 11 points below; Japanese and Korean were hardest, 35 and 26 points down on accuracy, while German came closest to English. No system passed more than 12% of scenarios on accuracy in all nine languages. Typical errors included writing a digit for a letter that sounds the same and using the wrong gendered verb forms.</p>
-        <p class="src"><a href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual" rel="noopener">ServiceNow on Hugging Face: EVA-Bench goes multilingual</a></p>
-      </article>
-
-      <article class="item">
-        <span class="chip">OpenAI</span>
-        <h3>OpenAI and Salesforce bring Salesforce workflows into ChatGPT and give all Salesforce staff ChatGPT Enterprise and Codex</h3>
-        <p>OpenAI said on 2 December that it is expanding its partnership with Salesforce. An enhanced Salesforce plugin for ChatGPT, now in beta, adds Marketing Cloud and Revenue Cloud workflows alongside new Sales Cloud skills, and OpenAI&#x27;s personal agents, called dots, can use Salesforce customer data to prepare materials and follow up on work in ChatGPT or Slack. Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers, and Slack Voice will run on OpenAI&#x27;s GPT-Live models. Salesforce is also joining OpenAI&#x27;s Daybreak security programme as a partner and customer. Admins control whether the plugin can write to Salesforce, and users approve proposed record updates on screen.</p>
-        <p class="src"><a href="https://openai.com/index/expanding-our-salesforce-partnership" rel="noopener">OpenAI: OpenAI and Salesforce expand partnership</a></p>
-      </article>
-    </div>
-    <div class="evening" id="evening">
-      <div class="evening-head"><span class="stamp">Evening update</span><span class="t">Added 18:10 CET · 2 more from the labs</span></div>
-      <div class="briefing">
-      <article class="item">
         <span class="chip">Meta</span>
-        <h3>Meta launches Muse, its personal AI agent, in the EU</h3>
-        <p>Meta made Muse, its personal AI agent, available in the EU on 7 December, in its own app and inside WhatsApp. Muse runs on Muse Spark, which Meta describes as the first model from Meta Superintelligence Labs, and works through connected apps and websites, including local brands and retailers in each market. Each user&#x27;s Muse gets its own virtual computer in the cloud that holds their information and logins; Meta says it asks for approval before actions such as sending an email or making a purchase, cannot see passwords or card details, and does not share conversations with Meta&#x27;s advertising systems. It is free to use, with optional paid plans for more usage.</p>
+        <h3>Meta launches its Muse personal agent in the EU, free to use, with optional paid plans</h3>
+        <p>On 7 December Meta made Muse, its personal AI agent, available to anyone aged 18 and over in the EU on iOS, Android and muse.ai, and in WhatsApp. Muse runs on Muse Spark, which Meta calls the first model from Meta Superintelligence Labs, and can plan and carry out tasks across connected apps and websites, including sending email, booking travel and filling out forms. Meta says every Muse gets its own virtual computer in the cloud, that it asks for approval before important actions such as a purchase, and that it cannot see passwords or payment methods. Conversations and data in that virtual machine are not shared with Meta&#x27;s advertising systems, and users can choose whether their interactions are used to train Meta&#x27;s models. The EU launch includes local connector partners alongside global ones; Meta says Muse will come to its AI glasses in the months ahead.</p>
         <p class="src"><a href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/" rel="noopener">Meta: Meet Muse, your personal AI agent, now in the EU</a></p>
       </article>
 
       <article class="item">
+        <span class="chip">NVIDIA</span>
+        <h3>At NeurIPS, NVIDIA shows a block-writing 8B model, an award-winning 14B reasoning model and a storm simulator that uses 50x less energy</h3>
+        <p>NVIDIA said on 7 December that its researchers are presenting more than 150 papers, talks and workshops at NeurIPS, which runs in Sydney until 12 December with satellite events in Atlanta and Paris. Nemotron-Cascade, a family of open reasoning models trained one domain at a time, won a best-paper award; its 14-billion-parameter model beats its teacher, DeepSeek-R1-0528, on coding benchmarks. Nemotron-Labs-Sigma, an 8-billion-parameter open model, generates a block of text at once from noise rather than one token at a time and writes more than 16 tokens per pass on maths and coding; NVIDIA says it was downloaded more than 40,000 times in two weeks. STRATA, built with Lawrence Berkeley and Pacific Northwest national laboratories, produces stable 24-hour global atmosphere simulations at about 5 km resolution using about 50 times less energy. NVIDIA also counts at least 288 physical AI papers at the conference that report using its technology.</p>
+        <p class="src"><a href="https://blogs.nvidia.com/blog/neurips-open-models-research/" rel="noopener">NVIDIA: Open models invite researchers to break ground across fields</a></p>
+      </article>
+
+      <article class="item">
         <span class="chip">Hugging Face</span>
-        <h3>Hugging Face publishes a recipe for &#x27;harness adapters&#x27; that teach open models to use specific coding agents</h3>
-        <p>Hugging Face describes harness adapters: small LoRA weights trained with reinforcement learning (TRL&#x27;s asynchronous GRPO) while the model works inside a particular agent harness, with the base weights frozen. It trained six adapters for Inkling 2 Mini, for Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode and DeepSeek Harness. On Terminal-Bench 2.1 with a one-hour limit, the Pi adapter solved 70.8% of 89 tasks in at least one of three attempts, against 56.2% for the base model; the Hermes Agent adapter solved 42 of 50 hard SWE-bench Pro tasks against 36. The recipes are public, and about 200 community runs are tagged harness-adapter on the Hub.</p>
+        <h3>Hugging Face publishes a recipe for &#x27;harness adapters&#x27;, small LoRA weights that teach open models a specific agent tool</h3>
+        <p>In a post on 7 December, Hugging Face described harness adapters: small LoRA weights trained with reinforcement learning, base weights frozen, so an open-weight model works better inside a particular agent harness. It trained six adapters for Inkling 2 Mini, for Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode and DeepSeek Harness. On Terminal-Bench 2.1, the Pi adapter solved 70.8% of 89 tasks in at least one of three one-hour attempts, against 56.2% for the base model; with a four-hour limit the base model caught up, but the adapter used 38% fewer output tokens and 22% fewer tool calls. The Hermes Agent adapter solved 42 of 50 hard SWE-bench Pro tasks, against 36 for the base model. The training recipes are public, and about 200 runs are already published under the harness-adapter tag on the Hub.</p>
         <p class="src"><a href="https://huggingface.co/blog/harness-adapters-for-all" rel="noopener">Hugging Face: Harness Adapters for All, Now!</a></p>
       </article>
-      </div>
+
+      <article class="item">
+        <span class="chip">Google</span>
+        <h3>Google and Kaggle open registration for a free five-day course on evaluating AI agents, 25–29 January</h3>
+        <p>Google announced on 7 December a 5-Day AI Evaluation Intensive with Kaggle, running from 25 to 29 January 2027 at no cost. It is aimed at developers and engineers who have already shipped an agent and want to move from informal checks to rigorous, repeatable evaluation. Each day pairs a whitepaper, a companion podcast and a codelab with a case study of a real Kaggle benchmark and a livestream. Google says the course was created by its researchers and engineers with the teams behind public Kaggle benchmarks, and that it is platform neutral, so it applies to any model, framework or stack. More than 2 million learners have joined the earlier 5-Day AI Intensive courses, according to Google.</p>
+        <p class="src"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/" rel="noopener">Google: Join Google and Kaggle&#x27;s new AI Evaluation Intensive</a></p>
+      </article>
+
+      <article class="item">
+        <span class="chip">NVIDIA and suppliers</span>
+        <h3>NVIDIA&#x27;s suppliers say people, not chips, are the bottleneck for US manufacturing: 67,000 workers short by 2030</h3>
+        <p>NVIDIA published on 7 December an account of a panel at GTC Washington on 2 December, led by its vice president of physical AI simulation, Rev Lebaredian, with Amkor, Corning, Micron and Rockwell Automation. Micron&#x27;s Jessica McBroom said the company has announced investments of more than $250 billion to build up to six new memory fabs, creating over 90,000 US jobs, and cited the Semiconductor Industry Association&#x27;s estimate that the US will be 67,000 workers short by 2030. Amkor&#x27;s Kevin Kan said a wafer or packaging fab takes two to three years to build, while new power generation and transmission take eight to 10 years. Corning&#x27;s John McGirr said fewer than 10% of the workforce today is in manufacturing. Lebaredian said &quot;the super intelligence that we&#x27;re manufacturing&quot; would be used to reindustrialise.</p>
+        <p class="src"><a href="https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/" rel="noopener">NVIDIA: American manufacturing needs you, NVIDIA&#x27;s suppliers say</a></p>
+      </article>
     </div>
   </section>
 
@@ -280,33 +262,33 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
     </div>
     <div class="voices">
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/emollick.bsky.social/post/3n42dqkrltc2d"><p>“We will need to reconstruct the nature of science for our new AI era. Much of its institutional and intellectual structure was built around the strengths &amp; limitations of human intelligence.”</p></blockquote>
-        <figcaption><strong>Ethan Mollick</strong><span>Professor, Wharton School</span><span class="kind">post</span><a href="https://bsky.app/profile/emollick.bsky.social/post/3n42dqkrltc2d" rel="noopener">Bluesky · 7 Dec →</a></figcaption>
-        <p class="note">Fits today&#x27;s DeepMind item: agents that curate datasets and check citations take over work that science&#x27;s institutions assumed people would do.</p>
+        <blockquote cite="https://bsky.app/profile/emollick.bsky.social/post/3n3zr3ti6rk2l"><p>“The idea of having little graphical simulations or visualizations to illustrate points is a long-time pedagogical dream, but now it is just a thing the big chatbots do.”</p></blockquote>
+        <figcaption><strong>Ethan Mollick</strong><span>Professor, Wharton School</span><span class="kind">post</span><a href="https://bsky.app/profile/emollick.bsky.social/post/3n3zr3ti6rk2l" rel="noopener">Bluesky · 6 Dec →</a></figcaption>
+        <p class="note">On the inline interactive visuals that ChatGPT, Claude and Gemini now put into their answers.</p>
       </figure>
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/natolambert.bsky.social/post/3n3zyfxafnl2m"><p>“I&#x27;m VERY surprised Anthropic in particular hasn&#x27;t started to have many leaks. They have a fairly open culture and have hired a lot of people who are definitely not true believers.”</p></blockquote>
-        <figcaption><strong>Nathan Lambert</strong><span>AI researcher; writer, Interconnects</span><span class="kind">post</span><a href="https://bsky.app/profile/natolambert.bsky.social/post/3n3zyfxafnl2m" rel="noopener">Bluesky · 6 Dec →</a></figcaption>
-        
+        <blockquote cite="https://bsky.app/profile/natolambert.bsky.social/post/3n44dtqfbzb25"><p>“I’ve long believed that so much of the LLM race comes down to intense competition of the labs, especially between their leadership. Today, these human factors driving progress are all but swept under the rug as discussion of RSI comes to the forefront.”</p></blockquote>
+        <figcaption><strong>Nathan Lambert</strong><span>AI researcher; writer, Interconnects</span><span class="kind">post</span><a href="https://bsky.app/profile/natolambert.bsky.social/post/3n44dtqfbzb25" rel="noopener">Bluesky · 7 Dec →</a> <a href="https://www.interconnects.ai/p/rsis-human-factors" rel="noopener">Interconnects: RSI&#x27;s human factors →</a></figcaption>
+        <p class="note">RSI is recursive self-improvement. The post introduces his essay on the subject.</p>
       </figure>
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/emilymbender.bsky.social/post/3n423p4awpk2e"><p>“Has anyone traced the origin of the term &quot;hallucination&quot; in the context of NLG systems? (I feel like someone was looking into this a few months ago...)”</p></blockquote>
-        <figcaption><strong>Emily M. Bender</strong><span>Professor of Linguistics, University of Washington</span><span class="kind">post</span><a href="https://bsky.app/profile/emilymbender.bsky.social/post/3n423p4awpk2e" rel="noopener">Bluesky · 7 Dec →</a></figcaption>
-        <p class="note">She recalls the term from statistical machine translation in the late 1990s and early 2000s.</p>
+        <blockquote cite="https://bsky.app/profile/epochai.bsky.social/post/3n44d2ynu5f2w"><p>“Earlier AI models barely improved with practice on our board game benchmark. Gemini 4 Carbon gains 80% as much as people do.”</p></blockquote>
+        <figcaption><strong>Epoch AI</strong><span>AI research institute</span><span class="kind">post</span><a href="https://bsky.app/profile/epochai.bsky.social/post/3n44d2ynu5f2w" rel="noopener">Bluesky · 7 Dec →</a></figcaption>
+        <p class="note">After 8 practice games on EBR-bench, Carbon completes 7 more of 21 objectives, Epoch says.</p>
       </figure>
       <figure class="voice">
-        <blockquote cite="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"><p>“Allowing an agent to run SQL queries and search over its own event log beats or matches specialised memory systems in all major memory benchmarks and scales with model intelligence.”</p></blockquote>
-        <figcaption><strong>Arjun Kumar</strong><span>Hatchery</span><span class="kind">essay</span><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" rel="noopener">Hatchery blog · 2 Dec →</a> <a href="https://news.ycombinator.com/item?id=50779419" rel="noopener">Hacker News discussion →</a></figcaption>
-        <p class="note">Reached 587 points and 180 comments on the Hacker News front page this weekend.</p>
+        <blockquote cite="https://www.transformernews.ai/p/how-to-govern-self-improving-ai"><p>“We’re barrelling toward a future where AI could advance through self-improvement. What we need is a way to ensure that, if that happens, humans don’t lose control.”</p></blockquote>
+        <figcaption><strong>James Ginns, Lydia Preston and Malcolm Murray</strong><span>Opinion authors, Transformer</span><span class="kind">essay</span><a href="https://www.transformernews.ai/p/how-to-govern-self-improving-ai" rel="noopener">Transformer · 7 Dec →</a></figcaption>
+        <p class="note">An opinion piece on how recursive self-improvement could be overseen.</p>
       </figure>
       <figure class="voice">
-        <blockquote cite="https://latent.space/p/aisys/"><p>“A lot of social-media-driven hyperbole seeking adoption and validation, that nevertheless tracks real progress.”</p></blockquote>
-        <figcaption><strong>swyx</strong><span>Co-host, Latent Space</span><span class="kind">essay</span><a href="https://latent.space/p/aisys/" rel="noopener">Latent Space · 6 Dec →</a></figcaption>
-        <p class="note">His description of current AI engineering talk, in an essay arguing for a systems-engineering approach to AI.</p>
+        <blockquote cite="https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/"><p>“The largest AI conference in the world is in full swing in Sydney, with 30,709 main-track submissions, up 42% from last year.”</p></blockquote>
+        <figcaption><strong>swyx and Alessio</strong><span>Hosts, Latent Space</span><span class="kind">essay</span><a href="https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/" rel="noopener">Latent Space · 8 Dec →</a></figcaption>
+        <p class="note">Their NeurIPS field report; NVIDIA&#x27;s papers at the same conference are in today&#x27;s news above.</p>
       </figure>
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/wired.com/post/3n3yrjnjkoi2i"><p>“Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads.”</p></blockquote>
-        <figcaption><strong>WIRED</strong><span>Technology magazine</span><span class="kind">post</span><a href="https://bsky.app/profile/wired.com/post/3n3yrjnjkoi2i" rel="noopener">Bluesky · 6 Dec →</a></figcaption>
+        <blockquote cite="https://bsky.app/profile/tomwarren.co.uk/post/3n43xn6zm2225"><p>“Microsoft, Nvidia, and OpenAI are teaming up to connect AI agents. Their &quot;Interoperable Context&quot; plan includes adopting existing AI interoperability standards and developing new ones if necessary”</p></blockquote>
+        <figcaption><strong>Tom Warren</strong><span>Senior editor, The Verge</span><span class="kind">post</span><a href="https://bsky.app/profile/tomwarren.co.uk/post/3n43xn6zm2225" rel="noopener">Bluesky · 7 Dec →</a></figcaption>
         
       </figure>
     </div>
@@ -315,15 +297,15 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 
   <section id="share">
     <div class="share">
-      <a href="/social/2026-12-07/feed.png"><img src="/social/2026-12-07/feed.png" alt="Today in SI card, 7 December 2026" width="1080" height="1350" loading="lazy"></a>
+      <a href="/social/2026-12-08/feed.png"><img src="/social/2026-12-08/feed.png" alt="Today in SI card, 8 December 2026" width="1080" height="1350" loading="lazy"></a>
       <div>
         <h2>Share today's briefing</h2>
         <p class="muted">Each edition has its own link and card. Pass it on; the card is free to reuse with a link back.</p>
         <div class="btns">
-          <a class="btn si" href="https://twitter.com/intent/tweet?text=Today%20in%20SI%2C%207%20December%202026%3A%20Intuit%20says%2087%25%20of%20findings%20from%20NightFalcon%2C%20its%20AI%20security%20reviewer%20built%20with%20OpenAI%2C%20were%20real%20vulnerabilities%3B%20DeepMind%20adds%20a%20dataset%20curator%20and%20a%20citation%20checker%20for%20scientific%20papers%20to%20Google%20Antigravity%20%E2%80%94%20every%20line%20sourced.&amp;url=https%3A//welcome-to.si/editions/2026-12-07/" rel="noopener">Post on X</a>
-          <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//welcome-to.si/editions/2026-12-07/" rel="noopener">LinkedIn</a>
-          <a class="btn" href="https://wa.me/?text=Today%20in%20SI%2C%207%20December%202026%3A%20Intuit%20says%2087%25%20of%20findings%20from%20NightFalcon%2C%20its%20AI%20security%20reviewer%20built%20with%20OpenAI%2C%20were%20real%20vulnerabilities%3B%20DeepMind%20adds%20a%20dataset%20curator%20and%20a%20citation%20checker%20for%20scientific%20papers%20to%20Google%20Antigravity%20%E2%80%94%20every%20line%20sourced.%20https%3A//welcome-to.si/editions/2026-12-07/" rel="noopener">WhatsApp</a>
-          <button class="btn" type="button" data-copy="Today in SI, 7 December 2026: Intuit says 87% of findings from NightFalcon, its AI security reviewer built with OpenAI, were real vulnerabilities; DeepMind adds a dataset curator and a citation checker for scientific papers to Google Antigravity — every line sourced. https://welcome-to.si/editions/2026-12-07/">Copy text</button>
+          <a class="btn si" href="https://twitter.com/intent/tweet?text=Today%20in%20SI%2C%208%20December%202026%3A%20Meta%20launches%20its%20Muse%20personal%20agent%20in%20the%20EU%2C%20free%20to%20use%2C%20with%20optional%20paid%20plans%3B%20At%20NeurIPS%2C%20NVIDIA%20shows%20a%20block-writing%208B%20model%2C%20an%20award-winning%2014B%20reasoning%20model%20and%20a%20storm%20simulator%20that%20uses%2050x%20less%20energy%20%E2%80%94%20every%20line%20sourced.&amp;url=https%3A//welcome-to.si/editions/2026-12-08/" rel="noopener">Post on X</a>
+          <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//welcome-to.si/editions/2026-12-08/" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://wa.me/?text=Today%20in%20SI%2C%208%20December%202026%3A%20Meta%20launches%20its%20Muse%20personal%20agent%20in%20the%20EU%2C%20free%20to%20use%2C%20with%20optional%20paid%20plans%3B%20At%20NeurIPS%2C%20NVIDIA%20shows%20a%20block-writing%208B%20model%2C%20an%20award-winning%2014B%20reasoning%20model%20and%20a%20storm%20simulator%20that%20uses%2050x%20less%20energy%20%E2%80%94%20every%20line%20sourced.%20https%3A//welcome-to.si/editions/2026-12-08/" rel="noopener">WhatsApp</a>
+          <button class="btn" type="button" data-copy="Today in SI, 8 December 2026: Meta launches its Muse personal agent in the EU, free to use, with optional paid plans; At NeurIPS, NVIDIA shows a block-writing 8B model, an award-winning 14B reasoning model and a storm simulator that uses 50x less energy — every line sourced. https://welcome-to.si/editions/2026-12-08/">Copy text</button>
         </div>
       </div>
     </div>
@@ -371,22 +353,22 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 <li><time datetime="2026-11-24">24 Nov</time><a href="https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/" rel="noopener">From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity</a></li>
 <li><time datetime="2026-11-23">23 Nov</time><a href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/" rel="noopener">Finding faster quantum algorithms with agents and formal verification</a></li>
 <li><time datetime="2026-11-18">18 Nov</time><a href="https://deepmind.google/blog/introducing-gemini-4-neon/" rel="noopener">Introducing Gemini 4 Neon</a></li></ul></div>
-<div class="lab"><h3><a href="https://blog.google/technology/ai/" rel="noopener">Google</a></h3><ul><li><time datetime="2026-12-03">3 Dec</time><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" rel="noopener">Introducing mid-conversation instructions in the Gemini API</a></li>
+<div class="lab"><h3><a href="https://blog.google/technology/ai/" rel="noopener">Google</a></h3><ul><li><time datetime="2026-12-07">7 Dec</time><a href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/" rel="noopener">Join Google and Kaggle’s new AI Evaluation Intensive</a></li>
+<li><time datetime="2026-12-03">3 Dec</time><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" rel="noopener">Introducing mid-conversation instructions in the Gemini API</a></li>
 <li><time datetime="2026-12-03">3 Dec</time><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/" rel="noopener">The latest AI news we announced in November 2026</a></li>
 <li><time datetime="2026-12-03">3 Dec</time><a href="https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/" rel="noopener">3 Gemini holiday trends — and prompts to try</a></li>
-<li><time datetime="2026-11-30">30 Nov</time><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" rel="noopener">How agents are reshaping software engineering</a></li>
-<li><time datetime="2026-11-30">30 Nov</time><a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" rel="noopener">We&#x27;re rolling out a new model training control for Search Services History.</a></li></ul></div>
+<li><time datetime="2026-11-30">30 Nov</time><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" rel="noopener">How agents are reshaping software engineering</a></li></ul></div>
 <div class="lab"><h3><a href="https://about.fb.com/news/" rel="noopener">Meta</a></h3><ul><li><time datetime="2026-12-07">7 Dec</time><a href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/" rel="noopener">Meet Muse: Your Personal AI Agent, Now in the EU</a></li></ul></div>
 <div class="lab"><h3><a href="https://news.microsoft.com/source/" rel="noopener">Microsoft</a></h3><ul><li><time datetime="2026-12-03">3 Dec</time><a href="https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/" rel="noopener">A philosopher’s take on AI: Responsibility must rest in human hands</a></li>
 <li><time datetime="2026-12-03">3 Dec</time><a href="https://news.microsoft.com/source/asia/2026/12/02/modernizing-finance-for-the-ai-era-four-lessons-from-microsofts-transformation-journey/" rel="noopener">Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey</a></li>
 <li><time datetime="2026-12-03">3 Dec</time><a href="https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/" rel="noopener">7 legal aid groups test whether AI can help them serve more people</a></li>
 <li><time datetime="2026-12-02">2 Dec</time><a href="https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/" rel="noopener">Who controls AI in the classroom? What families and schools can expect from Microsoft</a></li>
 <li><time datetime="2026-12-01">1 Dec</time><a href="https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/" rel="noopener">Designing tomorrow’s airport journeys with the help of Microsoft Copilot</a></li></ul></div>
-<div class="lab"><h3><a href="https://blogs.nvidia.com/" rel="noopener">NVIDIA</a></h3><ul><li><time datetime="2026-12-03">3 Dec</time><a href="https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/" rel="noopener">NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’</a></li>
+<div class="lab"><h3><a href="https://blogs.nvidia.com/" rel="noopener">NVIDIA</a></h3><ul><li><time datetime="2026-12-07">7 Dec</time><a href="https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/" rel="noopener">American Manufacturing Needs You, NVIDIA’s Suppliers Say</a></li>
+<li><time datetime="2026-12-07">7 Dec</time><a href="https://blogs.nvidia.com/blog/neurips-open-models-research/" rel="noopener">NVIDIA Open Models Invite Researchers to Break Ground Across Fields</a></li>
+<li><time datetime="2026-12-03">3 Dec</time><a href="https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/" rel="noopener">NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’</a></li>
 <li><time datetime="2026-12-03">3 Dec</time><a href="https://blogs.nvidia.com/blog/grid-data-centers/" rel="noopener">Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid</a></li>
-<li><time datetime="2026-12-03">3 Dec</time><a href="https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/" rel="noopener">NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline</a></li>
-<li><time datetime="2026-12-03">3 Dec</time><a href="https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/" rel="noopener">NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench</a></li>
-<li><time datetime="2026-12-02">2 Dec</time><a href="https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/" rel="noopener">‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year</a></li></ul></div>
+<li><time datetime="2026-12-03">3 Dec</time><a href="https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/" rel="noopener">NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline</a></li></ul></div>
 <div class="lab"><h3><a href="https://mistral.ai/news" rel="noopener">Mistral AI</a></h3><ul><li><time datetime="2026-12-03">3 Dec</time><a href="https://mistral.ai/news/mistral-crash-dynamics/" rel="noopener">Introducing Mistral Crash Dynamics.</a></li>
 <li><time datetime="2026-12-02">2 Dec</time><a href="https://mistral.ai/news/keyrings-textorca-watermark/" rel="noopener">Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</a></li>
 <li><time datetime="2026-12-02">2 Dec</time><a href="https://mistral.ai/news/content-authenticity/" rel="noopener">Content authenticity and detection tools for generative AI transparency</a></li>
