@@ -219,5 +219,43 @@
         "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n43xn6zm2225"
       }
     ]
+  },
+  "evening": {
+    "time": "18:10",
+    "items": [
+      {
+        "lab": "Microsoft",
+        "headline": "Microsoft asks Congress to pass AI safety law in the first half of 2027, with mandatory government tests of frontier models",
+        "body": "In a post accompanying a white paper, Microsoft President Brad Smith sets out five steps. They include legal limits on dangerous capabilities such as AI built to break encryption, mandatory government evaluations of frontier models with authority to halt or delay a release, and risk-based Know Your Customer rules for cloud providers. Non-frontier and open-weight models would be excluded. The post also proposes mandatory reporting of critical AI incidents and an international framework modelled on the 1944 Chicago Convention.",
+        "sources": [
+          {
+            "label": "Microsoft: AI safety can't wait",
+            "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+          }
+        ]
+      },
+      {
+        "lab": "Google DeepMind",
+        "headline": "Google DeepMind releases Nano Banana 3, an image model that splits pictures into editable layers",
+        "body": "Nano Banana 3 can isolate an object from a tap, doodle or prompt and edit it while leaving the rest of the scene untouched, and can split a flat image into background, object and text layers. It adds transparent backgrounds, recolouring by hex code, SVG output with editable text, and upscaling to 4K and 8K. It is available from today in the Gemini app, Google Flow, the Gemini API, Search, Adobe and Figma.",
+        "sources": [
+          {
+            "label": "Google DeepMind: Nano Banana 3 brings precise creative control to your images",
+            "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+          }
+        ]
+      },
+      {
+        "lab": "Hugging Face",
+        "headline": "Hugging Face rotates its SSH host keys tomorrow and adds post-quantum keys",
+        "body": "On 9 December at 09:00 UTC, the SSH host keys of hf.co, ssh.hf.space and ssh.hf.jobs change, and each new set includes a post-quantum ML-DSA-44 key. Users who connect to the Hub over SSH will see a host-key warning and must install the new keys; HTTPS and token access are not affected. The servers already offer the hybrid mlkem768x25519-sha256 key exchange, accept ssh-mldsa44-ed25519 account keys, and will refuse SHA-1 RSA signatures and DSA keys.",
+        "sources": [
+          {
+            "label": "Hugging Face: Post-quantum SSH on the Hub",
+            "url": "https://huggingface.co/blog/ssh-post-quantum"
+          }
+        ]
+      }
+    ]
   }
 }
