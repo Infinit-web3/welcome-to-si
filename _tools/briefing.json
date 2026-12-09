@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
   "items": [
     {
-      "lab": "Meta",
-      "headline": "Meta launches its Muse personal agent in the EU, free to use, with optional paid plans",
-      "body": "On 7 December Meta made Muse, its personal AI agent, available to anyone aged 18 and over in the EU on iOS, Android and muse.ai, and in WhatsApp. Muse runs on Muse Spark, which Meta calls the first model from Meta Superintelligence Labs, and can plan and carry out tasks across connected apps and websites, including sending email, booking travel and filling out forms. Meta says every Muse gets its own virtual computer in the cloud, that it asks for approval before important actions such as a purchase, and that it cannot see passwords or payment methods. Conversations and data in that virtual machine are not shared with Meta's advertising systems, and users can choose whether their interactions are used to train Meta's models. The EU launch includes local connector partners alongside global ones; Meta says Muse will come to its AI glasses in the months ahead.",
+      "lab": "OpenAI",
+      "headline": "OpenAI says it used Codex to map how far a .NET flaw found by Searchlight Cyber reached into Exchange and SharePoint",
+      "body": "In a post on 8 December, OpenAI described its part in the response to NemesIIS, a chain of logic flaws in .NET on Windows that Adam Kues of Searchlight Cyber found using Codex and OpenAI's Daybreak models. The flaw sits in software shared by Microsoft Exchange Server and SharePoint Server; OpenAI says it used Codex to analyse the binaries of both and verified the results on systems it owned. On the Exchange server it tested, an attacker could run code without signing in, while on SharePoint the attack needed an account allowed to add or edit site content. OpenAI and Searchlight Cyber reported the findings jointly to Microsoft and notified the US Cybersecurity and Infrastructure Security Agency, and OpenAI used Codex to design and test temporary protections while Microsoft built a patch. Microsoft's security update indicates the flaw reaches beyond Exchange and SharePoint, and OpenAI advises organisations to check where affected versions of .NET Framework are installed.",
       "sources": [
         {
-          "label": "Meta: Meet Muse, your personal AI agent, now in the EU",
-          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+          "label": "OpenAI: Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai"
+        }
+      ]
+    },
+    {
+      "lab": "Google DeepMind",
+      "headline": "Google DeepMind releases Nano Banana 3, an image model that isolates objects and splits pictures into editable layers",
+      "body": "Google DeepMind introduced Nano Banana 3 on 8 December as its most precise image model so far. It can pick out an object from a tap, doodle or prompt and edit it while leaving the rest of the scene untouched, split a flat image into background, object and text layers, recolour objects by hex code and make backgrounds transparent. In the API and Google Flow it can output SVG files with live, editable text; native output is 1K and 2K, with upscaling to 4K and 8K. Every image it generates or edits carries a SynthID watermark and C2PA Content Credentials. It is rolling out globally in the Gemini app, Google Search, Google Flow, the paid tier of the Gemini API and Google AI Studio, with integrations in Adobe, Figma Weave, Comfy and Unreal Engine.",
+      "sources": [
+        {
+          "label": "Google DeepMind: Nano Banana 3 brings precise creative control to your images",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
         }
       ]
     },
     {
       "lab": "NVIDIA",
-      "headline": "At NeurIPS, NVIDIA shows a block-writing 8B model, an award-winning 14B reasoning model and a storm simulator that uses 50x less energy",
-      "body": "NVIDIA said on 7 December that its researchers are presenting more than 150 papers, talks and workshops at NeurIPS, which runs in Sydney until 12 December with satellite events in Atlanta and Paris. Nemotron-Cascade, a family of open reasoning models trained one domain at a time, won a best-paper award; its 14-billion-parameter model beats its teacher, DeepSeek-R1-0528, on coding benchmarks. Nemotron-Labs-Sigma, an 8-billion-parameter open model, generates a block of text at once from noise rather than one token at a time and writes more than 16 tokens per pass on maths and coding; NVIDIA says it was downloaded more than 40,000 times in two weeks. STRATA, built with Lawrence Berkeley and Pacific Northwest national laboratories, produces stable 24-hour global atmosphere simulations at about 5 km resolution using about 50 times less energy. NVIDIA also counts at least 288 physical AI papers at the conference that report using its technology.",
+      "headline": "NVIDIA says its internal Perplexity Computer pilot ran more than two million agent sessions",
+      "body": "NVIDIA said on 8 December that Perplexity Computer, Perplexity's agent platform, runs on NVIDIA GPUs in the cloud and, through Portable Computer, locally on DGX Spark, RTX Spark PCs and RTX GPUs. NVIDIA's Nemotron open models, including Nemotron 3.5 Super VL and Nemotron 3 Ultra, are integrated into Perplexity Search, and Nemotron 3.5 Bolt handles local agent orchestration on DGX Spark. Perplexity is also using NVIDIA's OpenShell secure runtime to sandbox Portable Computer on Windows. Inside NVIDIA, an internal pilot ran more than two million sessions averaging 15 agent actions each; NVIDIA says teams cut weekly strategic reporting from over an hour to minutes and raised the accuracy of matching retail product listings from 95% to 99%.",
       "sources": [
         {
-          "label": "NVIDIA: Open models invite researchers to break ground across fields",
-          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+          "label": "NVIDIA: Perplexity Computer runs on NVIDIA accelerated computing",
+          "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
         }
       ]
     },
     {
-      "lab": "Hugging Face",
-      "headline": "Hugging Face publishes a recipe for 'harness adapters', small LoRA weights that teach open models a specific agent tool",
-      "body": "In a post on 7 December, Hugging Face described harness adapters: small LoRA weights trained with reinforcement learning, base weights frozen, so an open-weight model works better inside a particular agent harness. It trained six adapters for Inkling 2 Mini, for Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode and DeepSeek Harness. On Terminal-Bench 2.1, the Pi adapter solved 70.8% of 89 tasks in at least one of three one-hour attempts, against 56.2% for the base model; with a four-hour limit the base model caught up, but the adapter used 38% fewer output tokens and 22% fewer tool calls. The Hermes Agent adapter solved 42 of 50 hard SWE-bench Pro tasks, against 36 for the base model. The training recipes are public, and about 200 runs are already published under the harness-adapter tag on the Hub.",
+      "lab": "Ai2 / Hugging Face",
+      "headline": "Ai2 releases SPECTER3, four open embedding models for searching scientific papers and patents",
+      "body": "Ai2 introduced SPECTER3 on 8 December on the Hugging Face blog: four embedding models from 270 million to 4 billion parameters, released with training data, evaluation code and a new benchmark, SPECTER-Bench. Its predecessor, SPECTER2, has been downloaded more than 12 million times and reads up to 512 tokens of a paper; SPECTER3 reads whole papers of up to 32,000 tokens, follows task instructions and was also trained on patents. SPECTER-Bench has 11 training tasks, 28 development sets and 54 test sets. Across the 54 test sets SPECTER3-base averaged 0.828 nDCG@10 against 0.721 for SPECTER2, and in full retrieval it averaged 82.4% Recall@100 against 67.1%; SPECTER3-large reached 83.8%, the highest of the embedding models Ai2 tested.",
       "sources": [
         {
-          "label": "Hugging Face: Harness Adapters for All, Now!",
-          "url": "https://huggingface.co/blog/harness-adapters-for-all"
+          "label": "Ai2 on Hugging Face: SPECTER3, embeddings for scientific search and patent retrieval",
+          "url": "https://huggingface.co/blog/allenai/specter3"
         }
       ]
     },
     {
-      "lab": "Google",
-      "headline": "Google and Kaggle open registration for a free five-day course on evaluating AI agents, 25–29 January",
-      "body": "Google announced on 7 December a 5-Day AI Evaluation Intensive with Kaggle, running from 25 to 29 January 2027 at no cost. It is aimed at developers and engineers who have already shipped an agent and want to move from informal checks to rigorous, repeatable evaluation. Each day pairs a whitepaper, a companion podcast and a codelab with a case study of a real Kaggle benchmark and a livestream. Google says the course was created by its researchers and engineers with the teams behind public Kaggle benchmarks, and that it is platform neutral, so it applies to any model, framework or stack. More than 2 million learners have joined the earlier 5-Day AI Intensive courses, according to Google.",
+      "lab": "OpenAI",
+      "headline": "Hedge fund Millennium signs a multiyear agreement for wider access to ChatGPT, Codex and OpenAI engineers",
+      "body": "OpenAI said on 8 December that Millennium, a global alternative investment firm, has signed a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. Millennium adopted OpenAI models early, and its investment, technology and operations teams have used them for research, analysis and other complex workflows. Under the agreement, OpenAI's applied AI engineers will keep working with Millennium's technology and business leaders. OpenAI lists JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore and Customers Bank among the other financial institutions it works with.",
       "sources": [
         {
-          "label": "Google: Join Google and Kaggle's new AI Evaluation Intensive",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
-        }
-      ]
-    },
-    {
-      "lab": "NVIDIA and suppliers",
-      "headline": "NVIDIA's suppliers say people, not chips, are the bottleneck for US manufacturing: 67,000 workers short by 2030",
-      "body": "NVIDIA published on 7 December an account of a panel at GTC Washington on 2 December, led by its vice president of physical AI simulation, Rev Lebaredian, with Amkor, Corning, Micron and Rockwell Automation. Micron's Jessica McBroom said the company has announced investments of more than $250 billion to build up to six new memory fabs, creating over 90,000 US jobs, and cited the Semiconductor Industry Association's estimate that the US will be 67,000 workers short by 2030. Amkor's Kevin Kan said a wafer or packaging fab takes two to three years to build, while new power generation and transmission take eight to 10 years. Corning's John McGirr said fewer than 10% of the workforce today is in manufacturing. Lebaredian said \"the super intelligence that we're manufacturing\" would be used to reindustrialise.",
-      "sources": [
-        {
-          "label": "NVIDIA: American manufacturing needs you, NVIDIA's suppliers say",
-          "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/"
+          "label": "OpenAI: Millennium expands access to OpenAI models and expertise",
+          "url": "https://openai.com/index/millennium-expands-openai-access"
         }
       ]
     }
   ],
   "number": {
-    "value": "50x",
-    "label": "less energy for STRATA, NVIDIA's open model that simulates the whole planet's atmosphere for 24 hours at about 5 km resolution, than the supercomputer simulation it imitates",
+    "value": "2M sessions",
+    "label": "run in NVIDIA's internal pilot of Perplexity Computer, averaging 15 agent actions each, before the agent platform went out to teams across the company",
     "source": {
-      "label": "NVIDIA: Open models invite researchers to break ground across fields",
-      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+      "label": "NVIDIA: Perplexity Computer runs on NVIDIA accelerated computing",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
     }
   },
   "scoreboard": {
@@ -160,101 +160,80 @@
         "role": "Professor, Wharton School",
         "where": "Bluesky",
         "kind": "post",
-        "date": "2026-12-06",
-        "quote": "The idea of having little graphical simulations or visualizations to illustrate points is a long-time pedagogical dream, but now it is just a thing the big chatbots do.",
-        "note": "On the inline interactive visuals that ChatGPT, Claude and Gemini now put into their answers.",
-        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3zr3ti6rk2l"
-      },
-      {
-        "who": "Nathan Lambert",
-        "role": "AI researcher; writer, Interconnects",
-        "where": "Bluesky",
-        "kind": "post",
-        "date": "2026-12-07",
-        "quote": "I’ve long believed that so much of the LLM race comes down to intense competition of the labs, especially between their leadership. Today, these human factors driving progress are all but swept under the rug as discussion of RSI comes to the forefront.",
-        "note": "RSI is recursive self-improvement. The post introduces his essay on the subject.",
-        "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n44dtqfbzb25",
+        "date": "2026-12-08",
+        "quote": "After six months of work studying scaffolding to allow AI to make games, AIs got good enough that our work wasn't needed.",
+        "note": "His lab published the work anyway, as its first “Pre-Obsoleted Report” of research overtaken by the models.",
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n46bdfvy522a",
         "more": {
-          "label": "Interconnects: RSI's human factors",
-          "url": "https://www.interconnects.ai/p/rsis-human-factors"
+          "label": "Wharton Generative AI Labs: Pre-Obsoleted Report 1",
+          "url": "https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/"
         }
       },
       {
-        "who": "Epoch AI",
-        "role": "AI research institute",
-        "where": "Bluesky",
-        "kind": "post",
-        "date": "2026-12-07",
-        "quote": "Earlier AI models barely improved with practice on our board game benchmark. Gemini 4 Carbon gains 80% as much as people do.",
-        "note": "After 8 practice games on EBR-bench, Carbon completes 7 more of 21 objectives, Epoch says.",
-        "url": "https://bsky.app/profile/epochai.bsky.social/post/3n44d2ynu5f2w"
-      },
-      {
-        "who": "James Ginns, Lydia Preston and Malcolm Murray",
-        "role": "Opinion authors, Transformer",
-        "where": "Transformer",
-        "kind": "essay",
-        "date": "2026-12-07",
-        "quote": "We’re barrelling toward a future where AI could advance through self-improvement. What we need is a way to ensure that, if that happens, humans don’t lose control.",
-        "note": "An opinion piece on how recursive self-improvement could be overseen.",
-        "url": "https://www.transformernews.ai/p/how-to-govern-self-improving-ai"
-      },
-      {
-        "who": "swyx and Alessio",
-        "role": "Hosts, Latent Space",
-        "where": "Latent Space",
+        "who": "Paul Grubbs",
+        "role": "Cryptography researcher, University of Michigan",
+        "where": "Personal site",
         "kind": "essay",
         "date": "2026-12-08",
-        "quote": "The largest AI conference in the world is in full swing in Sydney, with 30,709 main-track submissions, up 42% from last year.",
-        "note": "Their NeurIPS field report; NVIDIA's papers at the same conference are in today's news above.",
-        "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/"
+        "quote": "The thesis of this essay is simple: although the safety concerns motivating these restrictions are legitimate, the restrictions now being contemplated could be nothing short of a catastrophe for public cryptographic research.",
+        "note": "A response to new limits on using frontier models for cryptography research. It drew 270 points on Hacker News.",
+        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+        "more": {
+          "label": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50813672"
+        }
+      },
+      {
+        "who": "Ai2",
+        "role": "Allen Institute for AI, non-profit research lab",
+        "where": "Bluesky",
+        "kind": "post",
+        "date": "2026-12-08",
+        "quote": "Before a research agent can answer a question, it needs the right evidence.",
+        "note": "Introducing SPECTER3, covered above.",
+        "url": "https://bsky.app/profile/ai2.bsky.social/post/3n46oci2yij23"
       },
       {
         "who": "Tom Warren",
         "role": "Senior editor, The Verge",
         "where": "Bluesky",
         "kind": "post",
-        "date": "2026-12-07",
-        "quote": "Microsoft, Nvidia, and OpenAI are teaming up to connect AI agents. Their \"Interoperable Context\" plan includes adopting existing AI interoperability standards and developing new ones if necessary",
-        "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n43xn6zm2225"
-      }
-    ]
-  },
-  "evening": {
-    "time": "18:10",
-    "items": [
-      {
-        "lab": "Microsoft",
-        "headline": "Microsoft asks Congress to pass AI safety law in the first half of 2027, with mandatory government tests of frontier models",
-        "body": "In a post accompanying a white paper, Microsoft President Brad Smith sets out five steps. They include legal limits on dangerous capabilities such as AI built to break encryption, mandatory government evaluations of frontier models with authority to halt or delay a release, and risk-based Know Your Customer rules for cloud providers. Non-frontier and open-weight models would be excluded. The post also proposes mandatory reporting of critical AI incidents and an international framework modelled on the 1944 Chicago Convention.",
-        "sources": [
-          {
-            "label": "Microsoft: AI safety can't wait",
-            "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
-          }
-        ]
+        "date": "2026-12-08",
+        "quote": "Microsoft says \"humanity has lost control\" of AI, and it’s time to do something about it. The company’s president is hopeful the new Congress will act",
+        "note": "On Brad Smith's call for US AI safety legislation in the first half of 2027.",
+        "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n46huclfp22m",
+        "more": {
+          "label": "The Verge: Microsoft says ‘humanity has lost control’ of AI",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+        }
       },
       {
-        "lab": "Google DeepMind",
-        "headline": "Google DeepMind releases Nano Banana 3, an image model that splits pictures into editable layers",
-        "body": "Nano Banana 3 can isolate an object from a tap, doodle or prompt and edit it while leaving the rest of the scene untouched, and can split a flat image into background, object and text layers. It adds transparent backgrounds, recolouring by hex code, SVG output with editable text, and upscaling to 4K and 8K. It is available from today in the Gemini app, Google Flow, the Gemini API, Search, Adobe and Figma.",
-        "sources": [
-          {
-            "label": "Google DeepMind: Nano Banana 3 brings precise creative control to your images",
-            "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
-          }
-        ]
+        "who": "404 Media",
+        "role": "Independent technology news outlet",
+        "where": "Bluesky",
+        "kind": "post",
+        "date": "2026-12-08",
+        "quote": "404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.”",
+        "note": "Helfand co-founded two organisations that won Nobel peace prizes for nuclear disarmament work.",
+        "url": "https://bsky.app/profile/404media.co/post/3n46nzs4shl2a",
+        "more": {
+          "label": "404 Media: Nobel laureate says AI companies are repeating the mistakes of the Manhattan Project",
+          "url": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/"
+        }
       },
       {
-        "lab": "Hugging Face",
-        "headline": "Hugging Face rotates its SSH host keys tomorrow and adds post-quantum keys",
-        "body": "On 9 December at 09:00 UTC, the SSH host keys of hf.co, ssh.hf.space and ssh.hf.jobs change, and each new set includes a post-quantum ML-DSA-44 key. Users who connect to the Hub over SSH will see a host-key warning and must install the new keys; HTTPS and token access are not affected. The servers already offer the hybrid mlkem768x25519-sha256 key exchange, accept ssh-mldsa44-ed25519 account keys, and will refuse SHA-1 RSA signatures and DSA keys.",
-        "sources": [
-          {
-            "label": "Hugging Face: Post-quantum SSH on the Hub",
-            "url": "https://huggingface.co/blog/ssh-post-quantum"
-          }
-        ]
+        "who": "hiblick",
+        "role": "Writer, Oblomovka",
+        "where": "LessWrong",
+        "kind": "essay",
+        "date": "2026-12-04",
+        "quote": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Programming”.",
+        "note": "A reflection on the lecture; it was the top AI story on Hacker News, with 760 points and 525 comments.",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "more": {
+          "label": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50809071"
+        }
       }
     ]
   }
