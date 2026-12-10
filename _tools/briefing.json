@@ -260,5 +260,43 @@
         }
       }
     ]
+  },
+  "evening": {
+    "time": "18:18",
+    "items": [
+      {
+        "lab": "Google DeepMind",
+        "headline": "Google DeepMind releases AlphaFold Kinome and more than 150 million predictions of which kinase switches which protein site",
+        "body": "Google DeepMind introduced AlphaFold Kinome, a model built on AlphaFold 3 that predicts which signalling enzymes, called kinases, attach phosphate tags to which protein sites, by modelling the kinase, the full-length target protein and cofactors together in 3D. For more than 95% of known phosphate sites, the responsible kinase is still unknown. Tested on unseen human sites against all 372 active human serine and threonine kinases, a known kinase typically appears in the model's top 12 candidates, against the top 33 for wet-lab peptide screens. With EMBL's European Bioinformatics Institute, it is releasing more than 150 million predictions across humans and five model organisms, each with confidence scores.",
+        "sources": [
+          {
+            "label": "Google DeepMind: AlphaFold Kinome – mapping the internal wiring of the cell",
+            "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+          }
+        ]
+      },
+      {
+        "lab": "Google DeepMind",
+        "headline": "Google launches Gemini Transcribe Live 1 and Gemini Transcribe 1 speech-to-text models",
+        "body": "Google DeepMind launched two speech-to-text models: Gemini Transcribe Live 1 for real-time streaming in 88 languages, including 8 kHz phone calls, and Gemini Transcribe 1 for pre-recorded audio up to eight hours long, with word-level timestamps and up to eight speakers on recordings under 15 minutes. Both accept up to 1,000 custom terms for specialised vocabulary. Google reports a 2.6% streaming word error rate for the live model and 2.2% for the batch model, down from 2.6% for its predecessor. Both are available today through Google AI Studio and the Gemini API.",
+        "sources": [
+          {
+            "label": "Google DeepMind: Accurate, robust transcription for real-world audio",
+            "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+          }
+        ]
+      },
+      {
+        "lab": "Google",
+        "headline": "SynthID Detector now also checks C2PA content credentials, with HeyGen joining as a watermark partner",
+        "body": "Google's SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside invisible SynthID watermarks. The watermarks it reads come from Google and partners including OpenAI, NVIDIA, Kakao, Apple and, newly, HeyGen. Google Cloud also made its detection API generally available for images, combining C2PA credentials and broader AI image detection in one call.",
+        "sources": [
+          {
+            "label": "Google: New updates to SynthID Detector",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+          }
+        ]
+      }
+    ]
   }
 }
