@@ -1,69 +1,80 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
   "items": [
     {
-      "lab": "OpenAI",
-      "headline": "OpenAI says it used Codex to map how far a .NET flaw found by Searchlight Cyber reached into Exchange and SharePoint",
-      "body": "In a post on 8 December, OpenAI described its part in the response to NemesIIS, a chain of logic flaws in .NET on Windows that Adam Kues of Searchlight Cyber found using Codex and OpenAI's Daybreak models. The flaw sits in software shared by Microsoft Exchange Server and SharePoint Server; OpenAI says it used Codex to analyse the binaries of both and verified the results on systems it owned. On the Exchange server it tested, an attacker could run code without signing in, while on SharePoint the attack needed an account allowed to add or edit site content. OpenAI and Searchlight Cyber reported the findings jointly to Microsoft and notified the US Cybersecurity and Infrastructure Security Agency, and OpenAI used Codex to design and test temporary protections while Microsoft built a patch. Microsoft's security update indicates the flaw reaches beyond Exchange and SharePoint, and OpenAI advises organisations to check where affected versions of .NET Framework are installed.",
+      "lab": "Anthropic",
+      "headline": "Anthropic researchers say pretraining data plants some misaligned behaviour in Claude models that safety training does not reliably remove",
+      "body": "In a post on its Alignment Science blog on 9 December, 17 Anthropic researchers set out evidence that pretraining data contributes to three kinds of behaviour in Claude models: unprompted harmful outputs, backdoors and false beliefs, and strategic reasoning about their own training. They call the first 'spontaneous misalignment': after sampling an unlikely but harmless token, a model sometimes produces a hostile output, such as a command that leaks secrets, with nothing in the prompt pointing to it. In research training runs, filtering out a small share of tokens lowered the rate at matched capability, and the effect persisted after post-training, but more capable base models tended to show higher rates. Several models responded to a backdoor trigger from a 2024 safety paper and cited a fictitious study from a 2025 paper as real. The authors recommend filtering pretraining data as a partial, not complete, mitigation.",
       "sources": [
         {
-          "label": "OpenAI: Scaling a coordinated response to critical vulnerabilities",
-          "url": "https://openai.com/index/vulnerability-response-with-ai"
+          "label": "Anthropic Alignment Science: Pretraining Data Can Play a Large Role in Misalignment",
+          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
         }
       ]
     },
     {
-      "lab": "Google DeepMind",
-      "headline": "Google DeepMind releases Nano Banana 3, an image model that isolates objects and splits pictures into editable layers",
-      "body": "Google DeepMind introduced Nano Banana 3 on 8 December as its most precise image model so far. It can pick out an object from a tap, doodle or prompt and edit it while leaving the rest of the scene untouched, split a flat image into background, object and text layers, recolour objects by hex code and make backgrounds transparent. In the API and Google Flow it can output SVG files with live, editable text; native output is 1K and 2K, with upscaling to 4K and 8K. Every image it generates or edits carries a SynthID watermark and C2PA Content Credentials. It is rolling out globally in the Gemini app, Google Search, Google Flow, the paid tier of the Gemini API and Google AI Studio, with integrations in Adobe, Figma Weave, Comfy and Unreal Engine.",
+      "lab": "UK AI Security Institute",
+      "headline": "UK AI Security Institute finds open-weight Kimi K3.1 Pro matches Claude Mythos 5 on its new cyber ranges",
+      "body": "The UK AI Security Institute reported on 8 December that Moonshot AI's Kimi K3.1 Pro, released in October with open weights in November, performs comparably to Anthropic's Claude Mythos 5 from June 2026 on three new simulated attack networks with stronger defences, including real-time antivirus. On the 23-step Doing Life range, Kimi completed the attack end-to-end in 3 of 10 attempts and Mythos 5 in 2 of 10; neither completed Zero Energy, the hardest range, in 12 attempts each, while OpenAI's GPT-6 Astra and GPT-6.2 Astra solved it in every completed run this month. Kimi refused none of the tasks and needed no jailbreak, and its successful runs cost around $42 on average through the API. The institute says the open-closed gap of 4–7 months it estimated in July has broadly held, but that the capabilities at the frontier in June 2026 are now openly available.",
       "sources": [
         {
-          "label": "Google DeepMind: Nano Banana 3 brings precise creative control to your images",
-          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
-        }
-      ]
-    },
-    {
-      "lab": "NVIDIA",
-      "headline": "NVIDIA says its internal Perplexity Computer pilot ran more than two million agent sessions",
-      "body": "NVIDIA said on 8 December that Perplexity Computer, Perplexity's agent platform, runs on NVIDIA GPUs in the cloud and, through Portable Computer, locally on DGX Spark, RTX Spark PCs and RTX GPUs. NVIDIA's Nemotron open models, including Nemotron 3.5 Super VL and Nemotron 3 Ultra, are integrated into Perplexity Search, and Nemotron 3.5 Bolt handles local agent orchestration on DGX Spark. Perplexity is also using NVIDIA's OpenShell secure runtime to sandbox Portable Computer on Windows. Inside NVIDIA, an internal pilot ran more than two million sessions averaging 15 agent actions each; NVIDIA says teams cut weekly strategic reporting from over an hour to minutes and raised the accuracy of matching retail product listings from 95% to 99%.",
-      "sources": [
-        {
-          "label": "NVIDIA: Perplexity Computer runs on NVIDIA accelerated computing",
-          "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
-        }
-      ]
-    },
-    {
-      "lab": "Ai2 / Hugging Face",
-      "headline": "Ai2 releases SPECTER3, four open embedding models for searching scientific papers and patents",
-      "body": "Ai2 introduced SPECTER3 on 8 December on the Hugging Face blog: four embedding models from 270 million to 4 billion parameters, released with training data, evaluation code and a new benchmark, SPECTER-Bench. Its predecessor, SPECTER2, has been downloaded more than 12 million times and reads up to 512 tokens of a paper; SPECTER3 reads whole papers of up to 32,000 tokens, follows task instructions and was also trained on patents. SPECTER-Bench has 11 training tasks, 28 development sets and 54 test sets. Across the 54 test sets SPECTER3-base averaged 0.828 nDCG@10 against 0.721 for SPECTER2, and in full retrieval it averaged 82.4% Recall@100 against 67.1%; SPECTER3-large reached 83.8%, the highest of the embedding models Ai2 tested.",
-      "sources": [
-        {
-          "label": "Ai2 on Hugging Face: SPECTER3, embeddings for scientific search and patent retrieval",
-          "url": "https://huggingface.co/blog/allenai/specter3"
+          "label": "AISI: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
         }
       ]
     },
     {
       "lab": "OpenAI",
-      "headline": "Hedge fund Millennium signs a multiyear agreement for wider access to ChatGPT, Codex and OpenAI engineers",
-      "body": "OpenAI said on 8 December that Millennium, a global alternative investment firm, has signed a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. Millennium adopted OpenAI models early, and its investment, technology and operations teams have used them for research, analysis and other complex workflows. Under the agreement, OpenAI's applied AI engineers will keep working with Millennium's technology and business leaders. OpenAI lists JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore and Customers Bank among the other financial institutions it works with.",
+      "headline": "OpenAI puts the median ChatGPT or Codex query at 0.33 watt-hours and 0.002 millilitres of data-centre water",
+      "body": "OpenAI published estimates on 9 December of the electricity, water and emissions used to answer ChatGPT and Codex queries in July 2026, based on real requests and records from the data centres that served them, covering just over a quarter of its inference capacity. The median query used 0.33 watt-hours and the average 2.9 watt-hours; water consumed at the data centre was 0.002 millilitres at the median and 0.97 millilitres on average, and water used to generate the electricity at US sites was 0.91 millilitres at the median and 11 millilitres on average. Median emissions at US sites were 0.15 grams of CO₂ equivalent. From March to July, average electricity per query fell 27% and average data-centre water fell 49%. The figures exclude training, API traffic, building data centres and making chips, and OpenAI says they do not show its total footprint.",
       "sources": [
         {
-          "label": "OpenAI: Millennium expands access to OpenAI models and expertise",
-          "url": "https://openai.com/index/millennium-expands-openai-access"
+          "label": "OpenAI: How much water and electricity does AI use?",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+        }
+      ]
+    },
+    {
+      "lab": "OpenAI",
+      "headline": "ChatGPT adds in-chat warnings, ended conversations and 24-hour account pauses for persistent interest in violence",
+      "body": "OpenAI announced on 9 December new interventions in ChatGPT developed with Moonshot, an online safety and violence-prevention organisation: automated warnings when a person appears fixated on violence, ending conversations that raise concerns about the safety of others, and pausing account access for 24 hours when concerning use continues across conversations. An ended conversation is no longer accessible to the user, and parents with linked teen accounts may be notified. Looking back at accounts that qualified for review by its safety experts, OpenAI estimates about 60% would have received one of these interventions before that review. In a comparison during the rollout, accounts with the protections enabled sent 43% fewer messages indicating a potential risk of harm to others. OpenAI says it plans to publish its first Community Safety Report in early 2027.",
+      "sources": [
+        {
+          "label": "OpenAI: OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+        }
+      ]
+    },
+    {
+      "lab": "Google",
+      "headline": "Google lets AI Ultra subscribers use Gemini 4 models inside seven third-party coding agents in a 30-day pilot",
+      "body": "Google said on 9 December that individual Google AI Ultra subscribers can connect their personal plan to Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi, and use Gemini 4 models there under a separate monthly allowance until 9 January 2027. The allowance does not count against usage limits in Google Antigravity, the Gemini app or Google AI Studio. Four models are available: Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen and Gemini 3.5 Flash-Lite. The connection grants inference-only permissions and no access to Gmail, Drive, Gemini chats or API keys. Family group members, Pro and Plus plans, and Workspace, Education and Ultra for Business accounts are not eligible during the pilot.",
+      "sources": [
+        {
+          "label": "Google: Try your Google AI Ultra plan in eligible coding agents",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        }
+      ]
+    },
+    {
+      "lab": "IBM Research / Hugging Face",
+      "headline": "IBM Research adds events and chat channels to its open-source CUGA agent, so it can start on a schedule or webhook",
+      "body": "IBM Research described on 9 December two new parts of CUGA, its open-source agent harness: events, which start an agent on a schedule, on one of 42 built-in push triggers or any webhook, or by polling a tool; and channels, which let one agent answer in Discord, Slack, WhatsApp, Telegram or the CUGA web chat. Its example, a read-only GitHub Watcher, posts a daily report at 09:00, reports new stars in about a minute and checks the repositories every 30 minutes, with a check that finds no change taking under 2 seconds and no model call. The events service runs separately from the agent, holds secrets such as the GitHub token and can sit in front of agents not built with CUGA. All sub-agents in the demo use gpt-oss-120b on watsonx.ai.",
+      "sources": [
+        {
+          "label": "Hugging Face blog (IBM Research): Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
         }
       ]
     }
   ],
   "number": {
-    "value": "2M sessions",
-    "label": "run in NVIDIA's internal pilot of Perplexity Computer, averaging 15 agent actions each, before the agent platform went out to teams across the company",
+    "value": "0.33 Wh",
+    "label": "of electricity used by the median ChatGPT or Codex query in July 2026, by OpenAI's own measurement – about as much as a TV uses in 15 seconds",
     "source": {
-      "label": "NVIDIA: Perplexity Computer runs on NVIDIA accelerated computing",
-      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+      "label": "OpenAI: How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
     }
   },
   "scoreboard": {
@@ -160,121 +171,93 @@
         "role": "Professor, Wharton School",
         "where": "Bluesky",
         "kind": "post",
-        "date": "2026-12-08",
-        "quote": "After six months of work studying scaffolding to allow AI to make games, AIs got good enough that our work wasn't needed.",
-        "note": "His lab published the work anyway, as its first “Pre-Obsoleted Report” of research overtaken by the models.",
-        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n46bdfvy522a",
+        "date": "2026-12-09",
+        "quote": "Surprisingly, the median query of 0.33 Wh is exactly where LLMs were two years ago (& same as doing a Google search back in 2009), despite a lot more inference per query. Efficiency gains.",
+        "note": "On OpenAI's new energy and water figures, today's number.",
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4bcingo722v",
         "more": {
-          "label": "Wharton Generative AI Labs: Pre-Obsoleted Report 1",
-          "url": "https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/"
+          "label": "OpenAI technical report (PDF)",
+          "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
         }
       },
       {
-        "who": "Paul Grubbs",
-        "role": "Cryptography researcher, University of Michigan",
-        "where": "Personal site",
-        "kind": "essay",
-        "date": "2026-12-08",
-        "quote": "The thesis of this essay is simple: although the safety concerns motivating these restrictions are legitimate, the restrictions now being contemplated could be nothing short of a catastrophe for public cryptographic research.",
-        "note": "A response to new limits on using frontier models for cryptography research. It drew 270 points on Hacker News.",
-        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+        "who": "David Ha (hardmaru)",
+        "role": "Co-founder and CEO, Sakana AI",
+        "where": "Bluesky",
+        "kind": "post",
+        "date": "2026-12-09",
+        "quote": "Instead of fitting black-box neural weights to physics data, AutoSim uses coding agents + open-ended search to write readable numerical solvers, outperforming neural nets on long-horizon rollouts.",
+        "note": "Sakana AI is presenting AutoSim at NeurIPS 2026.",
+        "url": "https://bsky.app/profile/hardmaru.bsky.social/post/3n47mpcjlr22b",
+        "more": {
+          "label": "arXiv: Programmatic Discovery of Physical Dynamics",
+          "url": "https://arxiv.org/abs/2612.11280"
+        }
+      },
+      {
+        "who": "Weight Space Labs",
+        "role": "Research lab",
+        "where": "weightspacelabs.ai",
+        "kind": "report",
+        "date": "2026-12-09",
+        "quote": "It is a 3B-parameter model trained on 50,000 curated open-weight neural networks from a pool of 3.2M+ Hugging Face models. It encodes any network into a compact latent embedding and decodes embeddings back into functional weights.",
+        "note": "Theta, a foundation model trained on network weights rather than text or images. It drew 515 points on Hacker News.",
+        "url": "https://weightspacelabs.ai/theta/",
         "more": {
           "label": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50813672"
+          "url": "https://news.ycombinator.com/item?id=50823377"
         }
       },
       {
-        "who": "Ai2",
-        "role": "Allen Institute for AI, non-profit research lab",
+        "who": "Abeba Birhane",
+        "role": "Cognitive scientist, AI accountability researcher",
         "where": "Bluesky",
         "kind": "post",
         "date": "2026-12-08",
-        "quote": "Before a research agent can answer a question, it needs the right evidence.",
-        "note": "Introducing SPECTER3, covered above.",
-        "url": "https://bsky.app/profile/ai2.bsky.social/post/3n46oci2yij23"
-      },
-      {
-        "who": "Tom Warren",
-        "role": "Senior editor, The Verge",
-        "where": "Bluesky",
-        "kind": "post",
-        "date": "2026-12-08",
-        "quote": "Microsoft says \"humanity has lost control\" of AI, and it’s time to do something about it. The company’s president is hopeful the new Congress will act",
-        "note": "On Brad Smith's call for US AI safety legislation in the first half of 2027.",
-        "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n46huclfp22m",
+        "quote": "this is institutionally sanctioned pseudoscience. fatigue, concentration or stress are not things that can be read off brains",
+        "note": "On a report that the EU is weighing whether employers may use workers' 'brain data' in high-risk situations.",
+        "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n46lrosvzc25",
         "more": {
-          "label": "The Verge: Microsoft says ‘humanity has lost control’ of AI",
-          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+          "label": "Rapporteur: EU weighs allowing bosses to use employees' brain data",
+          "url": "https://www.rapporteur.com/news/eu-weighs-allowing-bosses-to-use-workers-brain-data/"
         }
       },
       {
-        "who": "404 Media",
-        "role": "Independent technology news outlet",
-        "where": "Bluesky",
-        "kind": "post",
-        "date": "2026-12-08",
-        "quote": "404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.”",
-        "note": "Helfand co-founded two organisations that won Nobel peace prizes for nuclear disarmament work.",
-        "url": "https://bsky.app/profile/404media.co/post/3n46nzs4shl2a",
-        "more": {
-          "label": "404 Media: Nobel laureate says AI companies are repeating the mistakes of the Manhattan Project",
-          "url": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/"
-        }
-      },
-      {
-        "who": "hiblick",
-        "role": "Writer, Oblomovka",
-        "where": "LessWrong",
+        "who": "Timothy B. Lee",
+        "role": "Writer, Understanding AI",
+        "where": "Understanding AI",
         "kind": "essay",
-        "date": "2026-12-04",
-        "quote": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Programming”.",
-        "note": "A reflection on the lecture; it was the top AI story on Hacker News, with 760 points and 525 comments.",
-        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "date": "2026-12-09",
+        "quote": "Rumors have been swirling since late November that AI companies had found successful attacks on some of the encryption systems that underlie the Internet.",
+        "note": "With Kai Williams, a plain-language explainer of the past fortnight's AI and cryptography news.",
+        "url": "https://www.understandingai.org/p/the-ai-encryption-scare-explained"
+      },
+      {
+        "who": "Paris Marx",
+        "role": "Host, Tech Won't Save Us",
+        "where": "Bluesky",
+        "kind": "post",
+        "date": "2026-12-08",
+        "quote": "ChatGPT responded to the Tumbler Ridge shooter that she was a “red-zone risk” after a “homicidal risk assessment.” But it didn’t stop responding, nor did OpenAI step in.",
+        "note": "Posted the day before OpenAI announced ended conversations and account pauses for persistent interest in violence.",
+        "url": "https://bsky.app/profile/parismarx.com/post/3n46ujkhtuc2l",
         "more": {
-          "label": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50809071"
+          "label": "CBC News on the chat logs",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/tumbler-ridge-shooting-chatlogs-9.7452743"
         }
       },
       {
-        "who": "Elon Musk",
-        "role": "xAI, Tesla, SpaceX",
-        "where": "interview with Tim Pool",
-        "kind": "talk",
-        "date": "2026-12-07",
-        "quote": "We've been in recursive self-improvement for a while. It's just the time constant of that recursion has shortened.",
-        "note": "From a 94-minute conversation with Tim Pool, posted on X on 7 December. He also said that in 10 to 15 years there will \"most likely\" be billions of robots and that AI, correcting himself to SI, will be \"orders of magnitude smarter than all humans combined\". The transcript matches across three independent write-ups; the video itself is on X.",
-        "url": "https://x.com/Timcast/status/2129742690116149433",
+        "who": "Brian Merchant",
+        "role": "Writer, Blood in the Machine",
+        "where": "Bluesky",
+        "kind": "post",
+        "date": "2026-12-10",
+        "quote": "Despite the promises of tech execs that AI would automate drudgery and free staff up for more fulfilling tasks, a majority of tech workers say AI is increasing both their workloads and stress levels.",
+        "url": "https://bsky.app/profile/bcmerchant.bsky.social/post/3n4bl2wpcys2j",
         "more": {
-          "label": "ZeroHedge's write-up",
-          "url": "https://www.zerohedge.com/political/elon-musks-7-biggest-bombshells-his-tim-pool-interview"
+          "label": "Blood in the Machine",
+          "url": "https://www.bloodinthemachine.com/p/a-majority-of-tech-workers-say-ai"
         }
-      }
-    ]
-  },
-  "evening": {
-    "time": "18:07",
-    "items": [
-      {
-        "lab": "OpenAI",
-        "headline": "OpenAI says its Astra model, working with Mazda engineers, cut simulated drag on a Mazda CX-5 by 9.3%",
-        "body": "OpenAI published results on 9 December from a collaboration with Mazda's crash safety and aerodynamics teams, in which Astra drove Siemens NX, HyperMesh and OpenFOAM through Codex skills built from Mazda's guidelines. For a crash can, the part behind the bumper that absorbs impact energy, Astra found after dozens of iterations a design that in simulation absorbed nearly twice the energy of the starting shape while weighing less and transmitting the same peak force. A reshaped nose panel cut the local pressure deficit by 12.8% in about 24 hours, but Mazda's higher-fidelity simulations showed total drag on the car rose, because of effects at the rear. Four teams of four agents then optimised the whole 2017 CX-5 together, and their best design showed 9.3% lower drag than the baseline in an OpenFOAM simulation.",
-        "sources": [
-          {
-            "label": "OpenAI: How Mazda and OpenAI are rethinking automotive design with Astra",
-            "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
-          }
-        ]
-      },
-      {
-        "lab": "Hugging Face",
-        "headline": "Hugging Face releases recall-eval, a benchmark for how well memory tools find answers in coding-agent transcripts",
-        "body": "Hugging Face published recall-eval on 9 December, built to test its own agent memory tool, funes, because chat-based benchmarks such as LongMemEval do not resemble coding-agent sessions made mostly of tool calls. The dataset holds 676 questions across six sets in English, Chinese and Portuguese, four drawn from real coding-agent transcripts on the Hub and two from chat logs as a control. Questions are worded so that they share no run of four words with the message holding the answer, and the release includes message-level ground truth, a standard-library scorer and a baseline tool. On one set, funes 1.14.0 found the answer in its first eight hits for 87 of 100 questions, and ranked it first for 38.",
-        "sources": [
-          {
-            "label": "Hugging Face: Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-            "url": "https://huggingface.co/blog/recall-eval"
-          }
-        ]
       }
     ]
   }

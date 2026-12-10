@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:06:52Z",
+ "generated": "2026-12-10T05:06:33Z",
  "labs": [
   {
    "id": "anthropic",
@@ -37,14 +37,6 @@
      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
      "date": "2026-11-18",
      "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock."
-    },
-    {
-     "source": "anthropic",
-     "source_name": "Anthropic",
-     "title": "Anthropic launches roadshow for proposed initial public offering",
-     "url": "https://www.anthropic.com/news/roadshow-launch",
-     "date": "2026-11-10",
-     "summary": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock."
     }
    ]
   },
@@ -56,10 +48,26 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
+     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+     "date": "2026-12-09",
+     "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
      "date": "2026-12-09",
      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "How much water and electricity does AI use?",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+     "date": "2026-12-09",
+     "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
     },
     {
      "source": "openai",
@@ -76,22 +84,6 @@
      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
      "date": "2026-12-08",
      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "Millennium expands access to OpenAI models and expertise",
-     "url": "https://openai.com/index/millennium-expands-openai-access",
-     "date": "2026-12-08",
-     "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-     "date": "2026-12-05",
-     "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
     }
    ]
   },
@@ -150,6 +142,14 @@
     {
      "source": "google",
      "source_name": "Google",
+     "title": "Try your Google AI Ultra plan in eligible coding agents",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+     "date": "2026-12-09",
+     "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode…"
+    },
+    {
+     "source": "google",
+     "source_name": "Google",
      "title": "We’re co-designing an AI research assistant for policymakers.",
      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
      "date": "2026-12-09",
@@ -178,14 +178,6 @@
      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
      "date": "2026-12-07",
      "summary": "Abstract intersecting boxes"
-    },
-    {
-     "source": "google",
-     "source_name": "Google",
-     "title": "Introducing mid-conversation instructions in the Gemini API",
-     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-     "date": "2026-12-03",
-     "summary": "Mid-conversation instruction and tool changes preview"
     }
    ]
   },
@@ -212,6 +204,14 @@
     {
      "source": "microsoft",
      "source_name": "Microsoft",
+     "title": "What a Minecraft farm can teach kids about AI",
+     "url": "https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week/",
+     "date": "2026-12-08",
+     "summary": ""
+    },
+    {
+     "source": "microsoft",
+     "source_name": "Microsoft",
      "title": "AI safety can’t wait — We need bold action now to protect the public",
      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
      "date": "2026-12-08",
@@ -220,33 +220,25 @@
     {
      "source": "microsoft",
      "source_name": "Microsoft",
-     "title": "The quantum entanglement story hidden in AI’s recent breakthroughs",
-     "url": "https://quantum.microsoft.com/en-us/insights/blogs/quantum-entanglement-story-hidden-in-recent-ai-breakthroughs",
+     "title": "MAI Transcribe 2.5: Microsoft’s new AI model turns speech into text in seconds",
+     "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
      "date": "2026-12-04",
      "summary": ""
     },
     {
      "source": "microsoft",
      "source_name": "Microsoft",
-     "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
-     "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
-     "date": "2026-12-03",
+     "title": "4 ways schools can put AI to work while protecting student data",
+     "url": "https://www.microsoft.com/en-us/education/blog/2026/12/expanding-the-impact-of-ai-in-k12-education/",
+     "date": "2026-12-04",
      "summary": ""
     },
     {
      "source": "microsoft",
      "source_name": "Microsoft",
-     "title": "Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey",
-     "url": "https://news.microsoft.com/source/asia/2026/12/02/modernizing-finance-for-the-ai-era-four-lessons-from-microsofts-transformation-journey/",
-     "date": "2026-12-03",
-     "summary": ""
-    },
-    {
-     "source": "microsoft",
-     "source_name": "Microsoft",
-     "title": "7 legal aid groups test whether AI can help them serve more people",
-     "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/",
-     "date": "2026-12-03",
+     "title": "The quantum entanglement story hidden in AI’s recent breakthroughs",
+     "url": "https://quantum.microsoft.com/en-us/insights/blogs/quantum-entanglement-story-hidden-in-recent-ai-breakthroughs",
+     "date": "2026-12-04",
      "summary": ""
     }
    ]
@@ -353,6 +345,14 @@
     {
      "source": "huggingface",
      "source_name": "Hugging Face",
+     "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+     "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+     "date": "2026-12-09",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
      "date": "2026-12-09",
@@ -380,14 +380,6 @@
      "title": "Post-quantum SSH on the Hub",
      "url": "https://huggingface.co/blog/ssh-post-quantum",
      "date": "2026-12-08",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "Harness Adapters for All, Now!",
-     "url": "https://huggingface.co/blog/harness-adapters-for-all",
-     "date": "2026-12-07",
      "summary": ""
     }
    ]
