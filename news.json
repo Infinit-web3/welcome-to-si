@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T05:06:43Z",
+ "generated": "2026-12-11T17:06:48Z",
  "labs": [
   {
    "id": "anthropic",
@@ -103,6 +103,14 @@
     {
      "source": "deepmind",
      "source_name": "Google DeepMind",
+     "title": "Easing power grid congestion",
+     "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+     "date": "2026-12-11",
+     "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+    },
+    {
+     "source": "deepmind",
+     "source_name": "Google DeepMind",
      "title": "Accurate, robust transcription for real-world audio",
      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
      "date": "2026-12-10",
@@ -131,14 +139,6 @@
      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
      "date": "2026-12-01",
      "summary": ""
-    },
-    {
-     "source": "deepmind",
-     "source_name": "Google DeepMind",
-     "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-     "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-     "date": "2026-12-01",
-     "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
     }
    ]
   },
@@ -353,6 +353,22 @@
     {
      "source": "huggingface",
      "source_name": "Hugging Face",
+     "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+     "url": "https://huggingface.co/blog/training-swarms-part-2",
+     "date": "2026-12-11",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
+     "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+     "url": "https://huggingface.co/blog/hf-s3ream",
+     "date": "2026-12-11",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
      "title": "The Open Data Behind Nemotron Models",
      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
      "date": "2026-12-10",
@@ -371,22 +387,6 @@
      "source_name": "Hugging Face",
      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-     "date": "2026-12-10",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "Phonon TTS now speaks 15 languages",
-     "url": "https://huggingface.co/blog/phonon-15-languages",
-     "date": "2026-12-10",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "Accelerating Color’s beta development with open models",
-     "url": "https://huggingface.co/blog/color-speech",
      "date": "2026-12-10",
      "summary": ""
     }

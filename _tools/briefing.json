@@ -242,5 +242,32 @@
     }
    }
   ]
+ },
+ "evening": {
+  "time": "18:07",
+  "items": [
+   {
+    "lab": "Google DeepMind",
+    "headline": "Google DeepMind introduces CANOS-PST and CANOS-Switch, models that find ways to relieve power grid congestion in milliseconds",
+    "body": "Google DeepMind published two machine learning models that suggest settings for phase-shifting transformers and substation switches, so grid operators can route power around overloaded lines instead of changing generator output. Each pairs a graph neural network with a built-in differentiable power flow solver. On a synthetic network with more than a thousand substations and 29 phase-shifting transformers, CANOS-PST cut total line overloads by 31%, matching a traditional optimiser while running two to three orders of magnitude faster; on a network with 15 switches, CANOS-Switch cut overloads by 21%, against 20% for a slower accurate optimiser. DeepMind cites US congestion costs of more than $17 billion in 2025.",
+    "sources": [
+     {
+      "label": "Google DeepMind: Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+     }
+    ]
+   },
+   {
+    "lab": "Hugging Face",
+    "headline": "Hugging Face releases hf-s3ream, an open-source tool that copied more than 1,000 TiB from Amazon S3 in under six hours",
+    "body": "Hugging Face released hf-s3ream, an open-source tool that copies data from an Amazon S3 bucket into a Hugging Face Storage Bucket using many parallel HF Jobs, so the data never passes through the user's own machine. It can be started from the hf command line or from a web Space, shows an estimated time and cost before it runs, and writes through Xet storage so chunks already stored are not uploaded again. In Hugging Face's largest test it copied more than 1,000 TiB across 11.7 million files in less than six hours, for less than $1 of Jobs per TiB.",
+    "sources": [
+     {
+      "label": "Hugging Face: Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream"
+     }
+    ]
+   }
+  ]
  }
 }
