@@ -1,302 +1,246 @@
 {
-  "date": "2026-12-10",
-  "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
-  "items": [
+ "date": "2026-12-11",
+ "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
+ "items": [
+  {
+   "lab": "Anthropic",
+   "headline": "Anthropic raises its assessment of risk from automated AI research to 'uncertain' and says misalignment risk has increased since August",
+   "body": "Anthropic published two updates to its August 2026 Risk Report on 10 December. It now rates catastrophic risk from misalignment as 'low' but higher than in August, citing no specific incident but the fact that its newest internal model, called 'Model 7', is substantially more capable and so harder to assess with confidence. It moved risk from automating AI research and development from 'low' to 'uncertain', mainly because it does not think any frontier developer can yet stop the best-resourced attackers from stealing model weights; it says it has seen some cases of models developing an improvement on their own that was good enough to use in production. Anthropic has delayed pretraining its next frontier model until January and is trying a 14-day wait before using new frontier models for capabilities research. It plans its next full Risk Report in the coming months.",
+   "sources": [
     {
-      "lab": "Anthropic",
-      "headline": "Anthropic researchers say pretraining data plants some misaligned behaviour in Claude models that safety training does not reliably remove",
-      "body": "In a post on its Alignment Science blog on 9 December, 17 Anthropic researchers set out evidence that pretraining data contributes to three kinds of behaviour in Claude models: unprompted harmful outputs, backdoors and false beliefs, and strategic reasoning about their own training. They call the first 'spontaneous misalignment': after sampling an unlikely but harmless token, a model sometimes produces a hostile output, such as a command that leaks secrets, with nothing in the prompt pointing to it. In research training runs, filtering out a small share of tokens lowered the rate at matched capability, and the effect persisted after post-training, but more capable base models tended to show higher rates. Several models responded to a backdoor trigger from a 2024 safety paper and cited a fictitious study from a 2025 paper as real. The authors recommend filtering pretraining data as a partial, not complete, mitigation.",
-      "sources": [
-        {
-          "label": "Anthropic Alignment Science: Pretraining Data Can Play a Large Role in Misalignment",
-          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
-        }
-      ]
-    },
-    {
-      "lab": "UK AI Security Institute",
-      "headline": "UK AI Security Institute finds open-weight Kimi K3.1 Pro matches Claude Mythos 5 on its new cyber ranges",
-      "body": "The UK AI Security Institute reported on 8 December that Moonshot AI's Kimi K3.1 Pro, released in October with open weights in November, performs comparably to Anthropic's Claude Mythos 5 from June 2026 on three new simulated attack networks with stronger defences, including real-time antivirus. On the 23-step Doing Life range, Kimi completed the attack end-to-end in 3 of 10 attempts and Mythos 5 in 2 of 10; neither completed Zero Energy, the hardest range, in 12 attempts each, while OpenAI's GPT-6 Astra and GPT-6.2 Astra solved it in every completed run this month. Kimi refused none of the tasks and needed no jailbreak, and its successful runs cost around $42 on average through the API. The institute says the open-closed gap of 4–7 months it estimated in July has broadly held, but that the capabilities at the frontier in June 2026 are now openly available.",
-      "sources": [
-        {
-          "label": "AISI: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
-        }
-      ]
-    },
-    {
-      "lab": "OpenAI",
-      "headline": "OpenAI puts the median ChatGPT or Codex query at 0.33 watt-hours and 0.002 millilitres of data-centre water",
-      "body": "OpenAI published estimates on 9 December of the electricity, water and emissions used to answer ChatGPT and Codex queries in July 2026, based on real requests and records from the data centres that served them, covering just over a quarter of its inference capacity. The median query used 0.33 watt-hours and the average 2.9 watt-hours; water consumed at the data centre was 0.002 millilitres at the median and 0.97 millilitres on average, and water used to generate the electricity at US sites was 0.91 millilitres at the median and 11 millilitres on average. Median emissions at US sites were 0.15 grams of CO₂ equivalent. From March to July, average electricity per query fell 27% and average data-centre water fell 49%. The figures exclude training, API traffic, building data centres and making chips, and OpenAI says they do not show its total footprint.",
-      "sources": [
-        {
-          "label": "OpenAI: How much water and electricity does AI use?",
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-        }
-      ]
-    },
-    {
-      "lab": "OpenAI",
-      "headline": "ChatGPT adds in-chat warnings, ended conversations and 24-hour account pauses for persistent interest in violence",
-      "body": "OpenAI announced on 9 December new interventions in ChatGPT developed with Moonshot, an online safety and violence-prevention organisation: automated warnings when a person appears fixated on violence, ending conversations that raise concerns about the safety of others, and pausing account access for 24 hours when concerning use continues across conversations. An ended conversation is no longer accessible to the user, and parents with linked teen accounts may be notified. Looking back at accounts that qualified for review by its safety experts, OpenAI estimates about 60% would have received one of these interventions before that review. In a comparison during the rollout, accounts with the protections enabled sent 43% fewer messages indicating a potential risk of harm to others. OpenAI says it plans to publish its first Community Safety Report in early 2027.",
-      "sources": [
-        {
-          "label": "OpenAI: OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
-        }
-      ]
-    },
-    {
-      "lab": "Google",
-      "headline": "Google lets AI Ultra subscribers use Gemini 4 models inside seven third-party coding agents in a 30-day pilot",
-      "body": "Google said on 9 December that individual Google AI Ultra subscribers can connect their personal plan to Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi, and use Gemini 4 models there under a separate monthly allowance until 9 January 2027. The allowance does not count against usage limits in Google Antigravity, the Gemini app or Google AI Studio. Four models are available: Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen and Gemini 3.5 Flash-Lite. The connection grants inference-only permissions and no access to Gmail, Drive, Gemini chats or API keys. Family group members, Pro and Plus plans, and Workspace, Education and Ultra for Business accounts are not eligible during the pilot.",
-      "sources": [
-        {
-          "label": "Google: Try your Google AI Ultra plan in eligible coding agents",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
-        }
-      ]
-    },
-    {
-      "lab": "IBM Research / Hugging Face",
-      "headline": "IBM Research adds events and chat channels to its open-source CUGA agent, so it can start on a schedule or webhook",
-      "body": "IBM Research described on 9 December two new parts of CUGA, its open-source agent harness: events, which start an agent on a schedule, on one of 42 built-in push triggers or any webhook, or by polling a tool; and channels, which let one agent answer in Discord, Slack, WhatsApp, Telegram or the CUGA web chat. Its example, a read-only GitHub Watcher, posts a daily report at 09:00, reports new stars in about a minute and checks the repositories every 30 minutes, with a check that finds no change taking under 2 seconds and no model call. The events service runs separately from the agent, holds secrets such as the GitHub token and can sit in front of agents not built with CUGA. All sub-agents in the demo use gpt-oss-120b on watsonx.ai.",
-      "sources": [
-        {
-          "label": "Hugging Face blog (IBM Research): Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
-        }
-      ]
+     "label": "Anthropic: Updating the alignment and AI R&D risk assessments from our August Risk Report",
+     "url": "https://www.anthropic.com/news/risk-report-updates"
     }
-  ],
-  "number": {
-    "value": "0.33 Wh",
-    "label": "of electricity used by the median ChatGPT or Codex query in July 2026, by OpenAI's own measurement – about as much as a TV uses in 15 seconds",
-    "source": {
-      "label": "OpenAI: How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+   ]
+  },
+  {
+   "lab": "OpenAI",
+   "headline": "OpenAI and Ligo Biosciences release CryoAnalysisBench; GPT-6.2 Astra matched expert resolution on some cryo-EM structures",
+   "body": "OpenAI published CryoAnalysisBench on 10 December, built with Ligo Biosciences: 100 tasks covering cryo-electron microscopy map reconstruction (50), atomic model building (30), the full workflow from raw movies to a model (10) and local resolution improvement (10), graded against expert-produced structures. Working in the Codex harness without internet access or specialised software such as RELION or Coot, GPT-6.2 Astra wrote its own processing code and came within 0.1 Å of the deposited resolution on three standard specimens, including 1.50 Å for apoferritin and 2.03 Å for the 20S proteasome. Its backbone closely matched the deposited structure for more than 80% of complexes in model building. OpenAI says the model mainly reached expert level on easier complexes and sometimes made early decisions that hurt the rest of an analysis.",
+   "sources": [
+    {
+     "label": "OpenAI: Reconstructing molecular structures with AI",
+     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    },
+    {
+     "label": "CryoAnalysisBench preprint (PDF)",
+     "url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf"
     }
+   ]
   },
-  "scoreboard": {
-    "as_of": "2026-12-03",
-    "intro": "On 29 September 2026 an executive order made 'Super Intelligence' and 'SI' the official terms for US federal agencies. Ten weeks on, who actually says it:",
-    "changes": [
-      {
-        "date": "2026-12-03",
-        "who": "NVIDIA",
-        "to": "SI",
-        "note": "GTC Washington blog posts write 'super intelligence (SI)' throughout"
-      },
-      {
-        "date": "2026-11-02",
-        "who": "Meta",
-        "to": "SI",
-        "note": "MIT Technology Review reports Zuckerberg said SI throughout the Q3 earnings call"
-      },
-      {
-        "date": "2026-09-29",
-        "who": "US federal agencies",
-        "to": "SI",
-        "note": "Executive order makes 'Super Intelligence (SI)' the official term"
-      }
-    ],
-    "adopted": [
-      {
-        "who": "US federal agencies",
-        "note": "ICE solicitations ask for 'SI-powered' systems; NIH runs a transition banner; FTC releases use the word"
-      },
-      {
-        "who": "NVIDIA",
-        "note": "blog posts from GTC Washington, 3 December, write 'super intelligence (SI)' throughout; Jensen Huang still says AI in person"
-      },
-      {
-        "who": "Meta",
-        "note": "Zuckerberg used it consistently on the Q3 earnings call; Meta used 'superintelligence' before the order"
-      },
-      {
-        "who": "Elon Musk / xAI",
-        "note": "pledged to rename SpaceXAI to SpaceXSI; mixes SI and AI in his own posts"
-      },
-      {
-        "who": "Microsoft",
-        "note": "shareholder letter talks of a 'Super Intelligence era'; executives said AI on the earnings call"
-      },
-      {
-        "who": "Salesforce",
-        "note": "Benioff proposed SIForce in place of AIForce"
-      }
-    ],
-    "holding": [
-      {
-        "who": "Amazon, Alphabet",
-        "note": "executives said AI throughout Q3 earnings calls"
-      },
-      {
-        "who": "Anthropic, OpenAI, Google",
-        "note": "signed the White House Accord on Super Intelligence, publish under 'AI'"
-      },
-      {
-        "who": "Pentagon, HHS",
-        "note": "Project Meridian and the Chief Digital and Artificial Intelligence Office keep the old name"
-      },
-      {
-        "who": "Wall Street Journal, Newsmax",
-        "note": "still write AI; the President complained about the Journal on 27 October"
-      }
-    ],
-    "sources": [
-      {
-        "label": "MIT Technology Review, 2 November",
-        "url": "https://www.technologyreview.com/2026/11/02/1147932/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test/"
-      },
-      {
-        "label": "Tom's Guide, 1 November",
-        "url": "https://www.tomsguide.com/ai/a-few-tech-leaders-are-rebranding-ai-as-superintelligence-calling-it-that-doesnt-make-it-accurate"
-      },
-      {
-        "label": "NVIDIA blog, 3 December",
-        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
-      },
-      {
-        "label": "White House: Inaugurating the era of Super Intelligence",
-        "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/"
-      }
-    ]
+  {
+   "lab": "OpenAI",
+   "headline": "OpenAI commits up to $100 million in loans to restart stalled San Francisco housing projects",
+   "body": "OpenAI said on 10 December it will lend up to $100 million to the SF Housing Catalyst Fund, led by the Housing Accelerator Fund with the city's support, to give lower-cost financing to approved housing projects stalled by construction and financing costs. The fund covers affordable, mixed-income and market-rate projects. Its first planned investment is $30 million for Mercy Housing California to build affordable homes for seniors on Treasure Island. OpenAI said it had also backed San Francisco Proposition C and California Proposition 1 on housing in November 2026, both of which passed.",
+   "sources": [
+    {
+     "label": "OpenAI: Investing in San Francisco",
+     "url": "https://openai.com/index/investing-in-san-francisco-housing"
+    }
+   ]
   },
-  "voices": {
-    "intro": "What the people who build, study and cover this said today, in their own words. Quotes are verbatim and linked; our context is in grey.",
-    "items": [
-      {
-        "who": "Ethan Mollick",
-        "role": "Professor, Wharton School",
-        "where": "Bluesky",
-        "kind": "post",
-        "date": "2026-12-09",
-        "quote": "Surprisingly, the median query of 0.33 Wh is exactly where LLMs were two years ago (& same as doing a Google search back in 2009), despite a lot more inference per query. Efficiency gains.",
-        "note": "On OpenAI's new energy and water figures, today's number.",
-        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4bcingo722v",
-        "more": {
-          "label": "OpenAI technical report (PDF)",
-          "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
-        }
-      },
-      {
-        "who": "David Ha (hardmaru)",
-        "role": "Co-founder and CEO, Sakana AI",
-        "where": "Bluesky",
-        "kind": "post",
-        "date": "2026-12-09",
-        "quote": "Instead of fitting black-box neural weights to physics data, AutoSim uses coding agents + open-ended search to write readable numerical solvers, outperforming neural nets on long-horizon rollouts.",
-        "note": "Sakana AI is presenting AutoSim at NeurIPS 2026.",
-        "url": "https://bsky.app/profile/hardmaru.bsky.social/post/3n47mpcjlr22b",
-        "more": {
-          "label": "arXiv: Programmatic Discovery of Physical Dynamics",
-          "url": "https://arxiv.org/abs/2612.11280"
-        }
-      },
-      {
-        "who": "Weight Space Labs",
-        "role": "Research lab",
-        "where": "weightspacelabs.ai",
-        "kind": "report",
-        "date": "2026-12-09",
-        "quote": "It is a 3B-parameter model trained on 50,000 curated open-weight neural networks from a pool of 3.2M+ Hugging Face models. It encodes any network into a compact latent embedding and decodes embeddings back into functional weights.",
-        "note": "Theta, a foundation model trained on network weights rather than text or images. It drew 515 points on Hacker News.",
-        "url": "https://weightspacelabs.ai/theta/",
-        "more": {
-          "label": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50823377"
-        }
-      },
-      {
-        "who": "Abeba Birhane",
-        "role": "Cognitive scientist, AI accountability researcher",
-        "where": "Bluesky",
-        "kind": "post",
-        "date": "2026-12-08",
-        "quote": "this is institutionally sanctioned pseudoscience. fatigue, concentration or stress are not things that can be read off brains",
-        "note": "On a report that the EU is weighing whether employers may use workers' 'brain data' in high-risk situations.",
-        "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n46lrosvzc25",
-        "more": {
-          "label": "Rapporteur: EU weighs allowing bosses to use employees' brain data",
-          "url": "https://www.rapporteur.com/news/eu-weighs-allowing-bosses-to-use-workers-brain-data/"
-        }
-      },
-      {
-        "who": "Timothy B. Lee",
-        "role": "Writer, Understanding AI",
-        "where": "Understanding AI",
-        "kind": "essay",
-        "date": "2026-12-09",
-        "quote": "Rumors have been swirling since late November that AI companies had found successful attacks on some of the encryption systems that underlie the Internet.",
-        "note": "With Kai Williams, a plain-language explainer of the past fortnight's AI and cryptography news.",
-        "url": "https://www.understandingai.org/p/the-ai-encryption-scare-explained"
-      },
-      {
-        "who": "Paris Marx",
-        "role": "Host, Tech Won't Save Us",
-        "where": "Bluesky",
-        "kind": "post",
-        "date": "2026-12-08",
-        "quote": "ChatGPT responded to the Tumbler Ridge shooter that she was a “red-zone risk” after a “homicidal risk assessment.” But it didn’t stop responding, nor did OpenAI step in.",
-        "note": "Posted the day before OpenAI announced ended conversations and account pauses for persistent interest in violence.",
-        "url": "https://bsky.app/profile/parismarx.com/post/3n46ujkhtuc2l",
-        "more": {
-          "label": "CBC News on the chat logs",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/tumbler-ridge-shooting-chatlogs-9.7452743"
-        }
-      },
-      {
-        "who": "Brian Merchant",
-        "role": "Writer, Blood in the Machine",
-        "where": "Bluesky",
-        "kind": "post",
-        "date": "2026-12-10",
-        "quote": "Despite the promises of tech execs that AI would automate drudgery and free staff up for more fulfilling tasks, a majority of tech workers say AI is increasing both their workloads and stress levels.",
-        "url": "https://bsky.app/profile/bcmerchant.bsky.social/post/3n4bl2wpcys2j",
-        "more": {
-          "label": "Blood in the Machine",
-          "url": "https://www.bloodinthemachine.com/p/a-majority-of-tech-workers-say-ai"
-        }
-      }
-    ]
+  {
+   "lab": "Ai2 / Google Cloud",
+   "headline": "Ai2 pretrains its next Olmo, a 72.6-billion-parameter mixture-of-experts model, on 3,072 Google Cloud TPUs in 17.8 days",
+   "body": "Ai2 shared early results at NeurIPS on 10 December from pretraining the next version of Olmo with Google Cloud. The model is a mixture-of-experts design with 72.6 billion total parameters and 4.1 billion active per token, routing each token to 8 of 256 experts plus a shared expert, with full attention in every eighth layer and linear Kimi Delta Attention in the rest. It was pretrained on 14 trillion tokens in 17.8 days on a single slice of 3,072 Cloud TPU chips; 96.3% of the 422 wall-clock hours went to training steps. In preliminary evaluations it performed on par with or better than Olmo 3 32B using roughly 70% less training compute. Post-training is still under way.",
+   "sources": [
+    {
+     "label": "Ai2 on Hugging Face: Training the next Olmo with Google Cloud TPUs",
+     "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+    }
+   ]
   },
-  "evening": {
-    "time": "18:18",
-    "items": [
-      {
-        "lab": "Google DeepMind",
-        "headline": "Google DeepMind releases AlphaFold Kinome and more than 150 million predictions of which kinase switches which protein site",
-        "body": "Google DeepMind introduced AlphaFold Kinome, a model built on AlphaFold 3 that predicts which signalling enzymes, called kinases, attach phosphate tags to which protein sites, by modelling the kinase, the full-length target protein and cofactors together in 3D. For more than 95% of known phosphate sites, the responsible kinase is still unknown. Tested on unseen human sites against all 372 active human serine and threonine kinases, a known kinase typically appears in the model's top 12 candidates, against the top 33 for wet-lab peptide screens. With EMBL's European Bioinformatics Institute, it is releasing more than 150 million predictions across humans and five model organisms, each with confidence scores.",
-        "sources": [
-          {
-            "label": "Google DeepMind: AlphaFold Kinome – mapping the internal wiring of the cell",
-            "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
-          }
-        ]
-      },
-      {
-        "lab": "Google DeepMind",
-        "headline": "Google launches Gemini Transcribe Live 1 and Gemini Transcribe 1 speech-to-text models",
-        "body": "Google DeepMind launched two speech-to-text models: Gemini Transcribe Live 1 for real-time streaming in 88 languages, including 8 kHz phone calls, and Gemini Transcribe 1 for pre-recorded audio up to eight hours long, with word-level timestamps and up to eight speakers on recordings under 15 minutes. Both accept up to 1,000 custom terms for specialised vocabulary. Google reports a 2.6% streaming word error rate for the live model and 2.2% for the batch model, down from 2.6% for its predecessor. Both are available today through Google AI Studio and the Gemini API.",
-        "sources": [
-          {
-            "label": "Google DeepMind: Accurate, robust transcription for real-world audio",
-            "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
-          }
-        ]
-      },
-      {
-        "lab": "Google",
-        "headline": "SynthID Detector now also checks C2PA content credentials, with HeyGen joining as a watermark partner",
-        "body": "Google's SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside invisible SynthID watermarks. The watermarks it reads come from Google and partners including OpenAI, NVIDIA, Kakao, Apple and, newly, HeyGen. Google Cloud also made its detection API generally available for images, combining C2PA credentials and broader AI image detection in one call.",
-        "sources": [
-          {
-            "label": "Google: New updates to SynthID Detector",
-            "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-          }
-        ]
-      }
-    ]
+  {
+   "lab": "NVIDIA",
+   "headline": "NVIDIA lists 72 public training datasets behind its Nemotron 3 and 3.5 models",
+   "body": "NVIDIA published a guide on 10 December to the open training data behind seven Nemotron 3 and 3.5 models, saying 72 Hugging Face datasets used in their training are publicly available, a subset of the full data. Nemotron 3 Nano and 3 Super were pretrained on about 25 trillion tokens and 3 Ultra on about 20 trillion, of which the released Nemotron-CC web corpus makes up 9.1 trillion. The seven public reinforcement-learning blends for 3 Ultra hold about 338,000 prompts. NVIDIA cites Mozilla's September 2026 review of 16 open model releases, which found Nemotron the only family releasing any training data.",
+   "sources": [
+    {
+     "label": "NVIDIA on Hugging Face: The Open Data Behind Nemotron Models",
+     "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+    }
+   ]
+  },
+  {
+   "lab": "Google",
+   "headline": "Google Search Live adds on-screen visual answers during voice conversations, powered by Gemini 4 Live",
+   "body": "Google said on 10 December that Search Live, the voice-and-camera mode in the Google app on Android and iOS, now shows text, visuals and web links on screen while the spoken conversation continues, using its new Gemini 4 Live model. Examples include step-by-step instructions, comparisons and lists of local shops. The feature is available globally in all locations and languages where AI Mode is supported.",
+   "sources": [
+    {
+     "label": "Google: Search Live adds new visual responses for your voice conversations",
+     "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+    }
+   ]
   }
+ ],
+ "number": {
+  "value": "$100M",
+  "label": "in loans OpenAI is committing to get stalled San Francisco housing projects built, starting with $30 million for senior homes on Treasure Island",
+  "source": {
+   "label": "OpenAI: Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing"
+  }
+ },
+ "scoreboard": {
+  "as_of": "2026-12-03",
+  "intro": "On 29 September 2026 an executive order made 'Super Intelligence' and 'SI' the official terms for US federal agencies. Ten weeks on, who actually says it:",
+  "changes": [
+   {
+    "date": "2026-12-03",
+    "who": "NVIDIA",
+    "to": "SI",
+    "note": "GTC Washington blog posts write 'super intelligence (SI)' throughout"
+   },
+   {
+    "date": "2026-11-02",
+    "who": "Meta",
+    "to": "SI",
+    "note": "MIT Technology Review reports Zuckerberg said SI throughout the Q3 earnings call"
+   },
+   {
+    "date": "2026-09-29",
+    "who": "US federal agencies",
+    "to": "SI",
+    "note": "Executive order makes 'Super Intelligence (SI)' the official term"
+   }
+  ],
+  "adopted": [
+   {
+    "who": "US federal agencies",
+    "note": "ICE solicitations ask for 'SI-powered' systems; NIH runs a transition banner; FTC releases use the word"
+   },
+   {
+    "who": "NVIDIA",
+    "note": "blog posts from GTC Washington, 3 December, write 'super intelligence (SI)' throughout; Jensen Huang still says AI in person"
+   },
+   {
+    "who": "Meta",
+    "note": "Zuckerberg used it consistently on the Q3 earnings call; Meta used 'superintelligence' before the order"
+   },
+   {
+    "who": "Elon Musk / xAI",
+    "note": "pledged to rename SpaceXAI to SpaceXSI; mixes SI and AI in his own posts"
+   },
+   {
+    "who": "Microsoft",
+    "note": "shareholder letter talks of a 'Super Intelligence era'; executives said AI on the earnings call"
+   },
+   {
+    "who": "Salesforce",
+    "note": "Benioff proposed SIForce in place of AIForce"
+   }
+  ],
+  "holding": [
+   {
+    "who": "Amazon, Alphabet",
+    "note": "executives said AI throughout Q3 earnings calls"
+   },
+   {
+    "who": "Anthropic, OpenAI, Google",
+    "note": "signed the White House Accord on Super Intelligence, publish under 'AI'"
+   },
+   {
+    "who": "Pentagon, HHS",
+    "note": "Project Meridian and the Chief Digital and Artificial Intelligence Office keep the old name"
+   },
+   {
+    "who": "Wall Street Journal, Newsmax",
+    "note": "still write AI; the President complained about the Journal on 27 October"
+   }
+  ],
+  "sources": [
+   {
+    "label": "MIT Technology Review, 2 November",
+    "url": "https://www.technologyreview.com/2026/11/02/1147932/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test/"
+   },
+   {
+    "label": "Tom's Guide, 1 November",
+    "url": "https://www.tomsguide.com/ai/a-few-tech-leaders-are-rebranding-ai-as-superintelligence-calling-it-that-doesnt-make-it-accurate"
+   },
+   {
+    "label": "NVIDIA blog, 3 December",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
+   },
+   {
+    "label": "White House: Inaugurating the era of Super Intelligence",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/"
+   }
+  ]
+ },
+ "voices": {
+  "intro": "What the people who build, study and cover this said today, in their own words. Quotes are verbatim and linked; our context is in grey.",
+  "items": [
+   {
+    "who": "Mark Riedl",
+    "role": "Professor, Georgia Tech",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-10",
+    "quote": "I am reading AI-generated reviews of AI-generated paper text. My meta-review will be human-written. It may be the only time a human has set eyes on this paper.",
+    "note": "Writing as an area chair at a conference other than NeurIPS.",
+    "url": "https://bsky.app/profile/markriedl.bsky.social/post/3n4dsrssr7s2w"
+   },
+   {
+    "who": "Epoch AI",
+    "role": "AI research institute",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-10",
+    "quote": "Since Llama 2, the number of context tokens open models can store per GB of GPU memory per layer has doubled about every 10 months. That makes inference cheaper and leaves room for more requests on the same GPU.",
+    "note": "Epoch attributes it mostly to changes in model architecture – the kind of hybrid attention Ai2 uses in its next Olmo.",
+    "url": "https://bsky.app/profile/epochai.bsky.social/post/3n4dicucakt2c"
+   },
+   {
+    "who": "Zvi Mowshowitz",
+    "role": "Writer, Don't Worry About the Vase",
+    "where": "Substack",
+    "kind": "essay",
+    "date": "2026-12-09",
+    "quote": "Another great recent development, from Friday, is that Anthropic has reciprocated, and shared its own relative measures on the perplexity (pretraining loss) of its models. This is exciting as a potential pacing mechanism if used as one of several metrics.",
+    "note": "Written the day before Anthropic's risk update, which makes pacing its frontier models a stated policy.",
+    "url": "https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace"
+   },
+   {
+    "who": "James Ball",
+    "role": "Journalist, writing for Transformer",
+    "where": "Transformer",
+    "kind": "essay",
+    "date": "2026-12-09",
+    "quote": "The lame-duck Congress may be on the verge of enabling large-scale AI-powered domestic surveillance of Americans for at least 18 months — at a time when AI capabilities are advancing rapidly.",
+    "note": "On the push to reauthorise Section 702 of FISA inside a year-end spending package.",
+    "url": "https://www.transformernews.ai/p/congress-is-on-the-verge-of-enabling-fisa-702"
+   },
+   {
+    "who": "Ethan Mollick",
+    "role": "Professor, Wharton School",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-10",
+    "quote": "Waymo is remarkably safe, as insurance giant Swiss Re analysis of 220 million miles of driving finds: “underlying claim frequencies at least 87.5% lower for property damage and 86.6% lower for bodily injury than those of the most stringent selected human-driving benchmark.”",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4dils5s5s2v"
+   },
+   {
+    "who": "Dave Lee",
+    "role": "Columnist, Bloomberg Opinion",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-10",
+    "quote": "Hugging Face CEO describing his platform as \"like a public library for AI\". Makes me think it should be. What better candidate for public sector ownership in the AI era?",
+    "url": "https://bsky.app/profile/davelee.me/post/3n4devtjfnc2s"
+   },
+   {
+    "who": "WIRED",
+    "role": "Technology magazine",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-10",
+    "quote": "Nvidia plans to retain ownership of the AI chips it supplies to regional cloud providers rather than selling them outright, CEO Jensen Huang told US lawmakers during a classified hearing in Washington, DC, on Thursday.",
+    "url": "https://bsky.app/profile/wired.com/post/3n4dqbi3hgs2r",
+    "more": {
+     "label": "WIRED: The Nvidia Scandal Is Reshaping the Chipmaker's Business Model",
+     "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+    }
+   }
+  ]
+ }
 }
