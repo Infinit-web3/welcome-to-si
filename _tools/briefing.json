@@ -1,273 +1,236 @@
 {
- "date": "2026-12-11",
- "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
- "items": [
-  {
-   "lab": "Anthropic",
-   "headline": "Anthropic raises its assessment of risk from automated AI research to 'uncertain' and says misalignment risk has increased since August",
-   "body": "Anthropic published two updates to its August 2026 Risk Report on 10 December. It now rates catastrophic risk from misalignment as 'low' but higher than in August, citing no specific incident but the fact that its newest internal model, called 'Model 7', is substantially more capable and so harder to assess with confidence. It moved risk from automating AI research and development from 'low' to 'uncertain', mainly because it does not think any frontier developer can yet stop the best-resourced attackers from stealing model weights; it says it has seen some cases of models developing an improvement on their own that was good enough to use in production. Anthropic has delayed pretraining its next frontier model until January and is trying a 14-day wait before using new frontier models for capabilities research. It plans its next full Risk Report in the coming months.",
-   "sources": [
+  "date": "2026-12-12",
+  "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
+  "items": [
     {
-     "label": "Anthropic: Updating the alignment and AI R&D risk assessments from our August Risk Report",
-     "url": "https://www.anthropic.com/news/risk-report-updates"
-    }
-   ]
-  },
-  {
-   "lab": "OpenAI",
-   "headline": "OpenAI and Ligo Biosciences release CryoAnalysisBench; GPT-6.2 Astra matched expert resolution on some cryo-EM structures",
-   "body": "OpenAI published CryoAnalysisBench on 10 December, built with Ligo Biosciences: 100 tasks covering cryo-electron microscopy map reconstruction (50), atomic model building (30), the full workflow from raw movies to a model (10) and local resolution improvement (10), graded against expert-produced structures. Working in the Codex harness without internet access or specialised software such as RELION or Coot, GPT-6.2 Astra wrote its own processing code and came within 0.1 Å of the deposited resolution on three standard specimens, including 1.50 Å for apoferritin and 2.03 Å for the 20S proteasome. Its backbone closely matched the deposited structure for more than 80% of complexes in model building. OpenAI says the model mainly reached expert level on easier complexes and sometimes made early decisions that hurt the rest of an analysis.",
-   "sources": [
-    {
-     "label": "OpenAI: Reconstructing molecular structures with AI",
-     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+      "lab": "OpenAI",
+      "headline": "OpenAI releases GPT-6.3 Astra, which takes audio and video directly and adds a 'persistent mode' that can work on one task for more than a day",
+      "body": "OpenAI released GPT-6.3 Astra on 11 December in ChatGPT, Codex and the API, with API prices unchanged from GPT-6.2 Astra at $8 per million input tokens and $40 per million output tokens. In OpenAI's own table it scores 67.3% on Terminal-Bench 4.1 at $4.40 per task, against 65.8% at $49.98 for Claude Fable 5.2, and a record 89.6% on the Vals AI Code Migration benchmark. It is the first Astra model to process sound as tokens and to encode video frames together, rather than relying on transcripts and still frames. A new persistent mode in Codex and the Responses API lets it work for hours on a single request; given up to 24 hours per problem, it solved 78.5% of a set of hard, originally open maths research problems, up from 67.3% at max effort. OpenAI is also tripling Astra usage limits for ChatGPT Plus, Pro and Business users and serving it 25% faster in the API.",
+      "sources": [
+        {
+          "label": "OpenAI: Introducing GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        }
+      ]
     },
     {
-     "label": "CryoAnalysisBench preprint (PDF)",
-     "url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf"
-    }
-   ]
-  },
-  {
-   "lab": "OpenAI",
-   "headline": "OpenAI commits up to $100 million in loans to restart stalled San Francisco housing projects",
-   "body": "OpenAI said on 10 December it will lend up to $100 million to the SF Housing Catalyst Fund, led by the Housing Accelerator Fund with the city's support, to give lower-cost financing to approved housing projects stalled by construction and financing costs. The fund covers affordable, mixed-income and market-rate projects. Its first planned investment is $30 million for Mercy Housing California to build affordable homes for seniors on Treasure Island. OpenAI said it had also backed San Francisco Proposition C and California Proposition 1 on housing in November 2026, both of which passed.",
-   "sources": [
+      "lab": "OpenAI / Mozilla",
+      "headline": "Mozilla found 146 Firefox bugs, 17 of them high-severity, in about three weeks with an agent pipeline built on GPT-6 Cyber",
+      "body": "In a case study published on 11 December, OpenAI describes how Mozilla built an agentic workflow around GPT-6 Cyber and a thin Python wrapper over the Codex SDK to inspect current Firefox code. Each target goes to an agent in its own virtual machine with Mozilla's fuzzing tools; a finding must pass a deterministic check, such as a test case that crashes Firefox, and then a second agent's review before a browser engineer writes and another engineer reviews the final patch. In about three weeks the pipeline found 146 bugs, 17 of them high-severity. A separate variant scan built from 198 high-severity bugs fixed in 2023 found 14 new bugs, three of them high-severity. Mozilla's Brian Grinstead says the security programme is finding, and fixing, roughly eight times as many bugs as in 2025.",
+      "sources": [
+        {
+          "label": "OpenAI: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+        }
+      ]
+    },
     {
-     "label": "OpenAI: Investing in San Francisco",
-     "url": "https://openai.com/index/investing-in-san-francisco-housing"
-    }
-   ]
-  },
-  {
-   "lab": "Ai2 / Google Cloud",
-   "headline": "Ai2 pretrains its next Olmo, a 72.6-billion-parameter mixture-of-experts model, on 3,072 Google Cloud TPUs in 17.8 days",
-   "body": "Ai2 shared early results at NeurIPS on 10 December from pretraining the next version of Olmo with Google Cloud. The model is a mixture-of-experts design with 72.6 billion total parameters and 4.1 billion active per token, routing each token to 8 of 256 experts plus a shared expert, with full attention in every eighth layer and linear Kimi Delta Attention in the rest. It was pretrained on 14 trillion tokens in 17.8 days on a single slice of 3,072 Cloud TPU chips; 96.3% of the 422 wall-clock hours went to training steps. In preliminary evaluations it performed on par with or better than Olmo 3 32B using roughly 70% less training compute. Post-training is still under way.",
-   "sources": [
+      "lab": "Google DeepMind",
+      "headline": "Google DeepMind releases AlphaFold Kinome and more than 150 million predictions of which kinase switches which protein on or off",
+      "body": "Google DeepMind introduced AlphaFold Kinome on 10 December, a model built on AlphaFold 3 that predicts which kinases attach phosphate tags to which sites on full-length proteins. DeepMind says that for more than 95% of known phosphate sites, scientists do not know which kinase is responsible. Tested against all 372 active human serine and threonine kinases, the model typically ranks a known kinase in its top 12 candidates, against the top 33 for wet-lab peptide screens, and it flags low-confidence sites rather than guessing. Trained only on human and mouse data, it placed the true kinase at a median rank of 4 among 109 kinases in fission yeast, and Sir Paul Nurse's lab at the Francis Crick Institute confirmed some new predictions in live cells. With EMBL-EBI, DeepMind is putting more than 150 million predictions across six species into the AlphaFold Database.",
+      "sources": [
+        {
+          "label": "Google DeepMind: AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+        }
+      ]
+    },
     {
-     "label": "Ai2 on Hugging Face: Training the next Olmo with Google Cloud TPUs",
-     "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
-    }
-   ]
-  },
-  {
-   "lab": "NVIDIA",
-   "headline": "NVIDIA lists 72 public training datasets behind its Nemotron 3 and 3.5 models",
-   "body": "NVIDIA published a guide on 10 December to the open training data behind seven Nemotron 3 and 3.5 models, saying 72 Hugging Face datasets used in their training are publicly available, a subset of the full data. Nemotron 3 Nano and 3 Super were pretrained on about 25 trillion tokens and 3 Ultra on about 20 trillion, of which the released Nemotron-CC web corpus makes up 9.1 trillion. The seven public reinforcement-learning blends for 3 Ultra hold about 338,000 prompts. NVIDIA cites Mozilla's September 2026 review of 16 open model releases, which found Nemotron the only family releasing any training data.",
-   "sources": [
+      "lab": "Google",
+      "headline": "Google launches Gemini Transcribe Live 1 and Gemini Transcribe 1, speech-to-text models for phone calls and recordings up to eight hours long",
+      "body": "Google released two speech-to-text models on 10 December, available in Google AI Studio and the Gemini API. Gemini Transcribe Live 1 streams in 88 languages and is built for voice agents and noisy 8 kHz phone lines; Gemini Transcribe 1 handles pre-recorded audio of up to eight hours in 93 languages, with word-level timestamps and separation of up to eight speakers on recordings under 15 minutes. Both accept up to 1,000 custom terms, such as drug names or ticker symbols. Google reports a 2.6% streaming word error rate for the live model on Artificial Analysis and 2.2% for the batch model, down from 2.6% for its predecessor, which it also beats by about 30% on speed. The models are rolling out in the Gemini app and on YouTube.",
+      "sources": [
+        {
+          "label": "Google: Accurate, robust transcription for real-world audio",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+        }
+      ]
+    },
     {
-     "label": "NVIDIA on Hugging Face: The Open Data Behind Nemotron Models",
-     "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
-    }
-   ]
-  },
-  {
-   "lab": "Google",
-   "headline": "Google Search Live adds on-screen visual answers during voice conversations, powered by Gemini 4 Live",
-   "body": "Google said on 10 December that Search Live, the voice-and-camera mode in the Google app on Android and iOS, now shows text, visuals and web links on screen while the spoken conversation continues, using its new Gemini 4 Live model. Examples include step-by-step instructions, comparisons and lists of local shops. The feature is available globally in all locations and languages where AI Mode is supported.",
-   "sources": [
+      "lab": "Google",
+      "headline": "Google's SynthID Detector now also reads C2PA Content Credentials, and Google Cloud makes its Verify AI API generally available for images",
+      "body": "Google said on 10 December that SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials as well as for its imperceptible SynthID watermarks. The watermarks it can detect come from Google and from partners including OpenAI, NVIDIA, Kakao, Apple and HeyGen, which Google names as a new partner. On the same day Google Cloud made the Verify AI API generally available for images, combining C2PA credentials and broader AI image detection in one API.",
+      "sources": [
+        {
+          "label": "Google: New updates to SynthID Detector",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        }
+      ]
+    },
     {
-     "label": "Google: Search Live adds new visual responses for your voice conversations",
-     "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+      "lab": "Hugging Face",
+      "headline": "Hugging Face tests when it pays to let AI agents talk: a shared message board beat majority voting by 10 of 60 questions at the same token budget",
+      "body": "In the second part of a series on building agent swarms, published on 11 December, Hugging Face's Ben Burtenshaw and Kashif Rasul ran four copies of a 4-billion-parameter Qwen3 model on a laptop against 60 HiddenBench questions. They compared one agent with the whole token budget, a majority vote of four independent agents, and a team of four that could post facts to a shared board before voting. When the clues were split between agents, the board beat the vote by 10 questions, 16.7 percentage points, with a 95% interval of +3.3 to +30.0. Even when every agent had all the clues, the team solved 29 questions against 18 for the vote. All 7,200 model calls completed; the authors next want to test whether training on successful team conversations improves coordination.",
+      "sources": [
+        {
+          "label": "Hugging Face: Swarms, Solos, Messageboards, and Artifactory",
+          "url": "https://huggingface.co/blog/training-swarms-part-2"
+        }
+      ]
     }
-   ]
-  }
- ],
- "number": {
-  "value": "$100M",
-  "label": "in loans OpenAI is committing to get stalled San Francisco housing projects built, starting with $30 million for senior homes on Treasure Island",
-  "source": {
-   "label": "OpenAI: Investing in San Francisco",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing"
-  }
- },
- "scoreboard": {
-  "as_of": "2026-12-03",
-  "intro": "On 29 September 2026 an executive order made 'Super Intelligence' and 'SI' the official terms for US federal agencies. Ten weeks on, who actually says it:",
-  "changes": [
-   {
-    "date": "2026-12-03",
-    "who": "NVIDIA",
-    "to": "SI",
-    "note": "GTC Washington blog posts write 'super intelligence (SI)' throughout"
-   },
-   {
-    "date": "2026-11-02",
-    "who": "Meta",
-    "to": "SI",
-    "note": "MIT Technology Review reports Zuckerberg said SI throughout the Q3 earnings call"
-   },
-   {
-    "date": "2026-09-29",
-    "who": "US federal agencies",
-    "to": "SI",
-    "note": "Executive order makes 'Super Intelligence (SI)' the official term"
-   }
   ],
-  "adopted": [
-   {
-    "who": "US federal agencies",
-    "note": "ICE solicitations ask for 'SI-powered' systems; NIH runs a transition banner; FTC releases use the word"
-   },
-   {
-    "who": "NVIDIA",
-    "note": "blog posts from GTC Washington, 3 December, write 'super intelligence (SI)' throughout; Jensen Huang still says AI in person"
-   },
-   {
-    "who": "Meta",
-    "note": "Zuckerberg used it consistently on the Q3 earnings call; Meta used 'superintelligence' before the order"
-   },
-   {
-    "who": "Elon Musk / xAI",
-    "note": "pledged to rename SpaceXAI to SpaceXSI; mixes SI and AI in his own posts"
-   },
-   {
-    "who": "Microsoft",
-    "note": "shareholder letter talks of a 'Super Intelligence era'; executives said AI on the earnings call"
-   },
-   {
-    "who": "Salesforce",
-    "note": "Benioff proposed SIForce in place of AIForce"
-   }
-  ],
-  "holding": [
-   {
-    "who": "Amazon, Alphabet",
-    "note": "executives said AI throughout Q3 earnings calls"
-   },
-   {
-    "who": "Anthropic, OpenAI, Google",
-    "note": "signed the White House Accord on Super Intelligence, publish under 'AI'"
-   },
-   {
-    "who": "Pentagon, HHS",
-    "note": "Project Meridian and the Chief Digital and Artificial Intelligence Office keep the old name"
-   },
-   {
-    "who": "Wall Street Journal, Newsmax",
-    "note": "still write AI; the President complained about the Journal on 27 October"
-   }
-  ],
-  "sources": [
-   {
-    "label": "MIT Technology Review, 2 November",
-    "url": "https://www.technologyreview.com/2026/11/02/1147932/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test/"
-   },
-   {
-    "label": "Tom's Guide, 1 November",
-    "url": "https://www.tomsguide.com/ai/a-few-tech-leaders-are-rebranding-ai-as-superintelligence-calling-it-that-doesnt-make-it-accurate"
-   },
-   {
-    "label": "NVIDIA blog, 3 December",
-    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
-   },
-   {
-    "label": "White House: Inaugurating the era of Super Intelligence",
-    "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/"
-   }
-  ]
- },
- "voices": {
-  "intro": "What the people who build, study and cover this said today, in their own words. Quotes are verbatim and linked; our context is in grey.",
-  "items": [
-   {
-    "who": "Mark Riedl",
-    "role": "Professor, Georgia Tech",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-10",
-    "quote": "I am reading AI-generated reviews of AI-generated paper text. My meta-review will be human-written. It may be the only time a human has set eyes on this paper.",
-    "note": "Writing as an area chair at a conference other than NeurIPS.",
-    "url": "https://bsky.app/profile/markriedl.bsky.social/post/3n4dsrssr7s2w"
-   },
-   {
-    "who": "Epoch AI",
-    "role": "AI research institute",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-10",
-    "quote": "Since Llama 2, the number of context tokens open models can store per GB of GPU memory per layer has doubled about every 10 months. That makes inference cheaper and leaves room for more requests on the same GPU.",
-    "note": "Epoch attributes it mostly to changes in model architecture – the kind of hybrid attention Ai2 uses in its next Olmo.",
-    "url": "https://bsky.app/profile/epochai.bsky.social/post/3n4dicucakt2c"
-   },
-   {
-    "who": "Zvi Mowshowitz",
-    "role": "Writer, Don't Worry About the Vase",
-    "where": "Substack",
-    "kind": "essay",
-    "date": "2026-12-09",
-    "quote": "Another great recent development, from Friday, is that Anthropic has reciprocated, and shared its own relative measures on the perplexity (pretraining loss) of its models. This is exciting as a potential pacing mechanism if used as one of several metrics.",
-    "note": "Written the day before Anthropic's risk update, which makes pacing its frontier models a stated policy.",
-    "url": "https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace"
-   },
-   {
-    "who": "James Ball",
-    "role": "Journalist, writing for Transformer",
-    "where": "Transformer",
-    "kind": "essay",
-    "date": "2026-12-09",
-    "quote": "The lame-duck Congress may be on the verge of enabling large-scale AI-powered domestic surveillance of Americans for at least 18 months — at a time when AI capabilities are advancing rapidly.",
-    "note": "On the push to reauthorise Section 702 of FISA inside a year-end spending package.",
-    "url": "https://www.transformernews.ai/p/congress-is-on-the-verge-of-enabling-fisa-702"
-   },
-   {
-    "who": "Ethan Mollick",
-    "role": "Professor, Wharton School",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-10",
-    "quote": "Waymo is remarkably safe, as insurance giant Swiss Re analysis of 220 million miles of driving finds: “underlying claim frequencies at least 87.5% lower for property damage and 86.6% lower for bodily injury than those of the most stringent selected human-driving benchmark.”",
-    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4dils5s5s2v"
-   },
-   {
-    "who": "Dave Lee",
-    "role": "Columnist, Bloomberg Opinion",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-10",
-    "quote": "Hugging Face CEO describing his platform as \"like a public library for AI\". Makes me think it should be. What better candidate for public sector ownership in the AI era?",
-    "url": "https://bsky.app/profile/davelee.me/post/3n4devtjfnc2s"
-   },
-   {
-    "who": "WIRED",
-    "role": "Technology magazine",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-10",
-    "quote": "Nvidia plans to retain ownership of the AI chips it supplies to regional cloud providers rather than selling them outright, CEO Jensen Huang told US lawmakers during a classified hearing in Washington, DC, on Thursday.",
-    "url": "https://bsky.app/profile/wired.com/post/3n4dqbi3hgs2r",
-    "more": {
-     "label": "WIRED: The Nvidia Scandal Is Reshaping the Chipmaker's Business Model",
-     "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+  "number": {
+    "value": "146 bugs",
+    "label": "found in Firefox in about three weeks by Mozilla's agent pipeline built on OpenAI's GPT-6 Cyber, 17 of them high-severity",
+    "source": {
+      "label": "OpenAI: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
     }
-   }
-  ]
- },
- "evening": {
-  "time": "18:07",
-  "items": [
-   {
-    "lab": "Google DeepMind",
-    "headline": "Google DeepMind introduces CANOS-PST and CANOS-Switch, models that find ways to relieve power grid congestion in milliseconds",
-    "body": "Google DeepMind published two machine learning models that suggest settings for phase-shifting transformers and substation switches, so grid operators can route power around overloaded lines instead of changing generator output. Each pairs a graph neural network with a built-in differentiable power flow solver. On a synthetic network with more than a thousand substations and 29 phase-shifting transformers, CANOS-PST cut total line overloads by 31%, matching a traditional optimiser while running two to three orders of magnitude faster; on a network with 15 switches, CANOS-Switch cut overloads by 21%, against 20% for a slower accurate optimiser. DeepMind cites US congestion costs of more than $17 billion in 2025.",
+  },
+  "scoreboard": {
+    "as_of": "2026-12-03",
+    "intro": "On 29 September 2026 an executive order made 'Super Intelligence' and 'SI' the official terms for US federal agencies. Ten weeks on, who actually says it:",
+    "changes": [
+      {
+        "date": "2026-12-03",
+        "who": "NVIDIA",
+        "to": "SI",
+        "note": "GTC Washington blog posts write 'super intelligence (SI)' throughout"
+      },
+      {
+        "date": "2026-11-02",
+        "who": "Meta",
+        "to": "SI",
+        "note": "MIT Technology Review reports Zuckerberg said SI throughout the Q3 earnings call"
+      },
+      {
+        "date": "2026-09-29",
+        "who": "US federal agencies",
+        "to": "SI",
+        "note": "Executive order makes 'Super Intelligence (SI)' the official term"
+      }
+    ],
+    "adopted": [
+      {
+        "who": "US federal agencies",
+        "note": "ICE solicitations ask for 'SI-powered' systems; NIH runs a transition banner; FTC releases use the word"
+      },
+      {
+        "who": "NVIDIA",
+        "note": "blog posts from GTC Washington, 3 December, write 'super intelligence (SI)' throughout; Jensen Huang still says AI in person"
+      },
+      {
+        "who": "Meta",
+        "note": "Zuckerberg used it consistently on the Q3 earnings call; Meta used 'superintelligence' before the order"
+      },
+      {
+        "who": "Elon Musk / xAI",
+        "note": "pledged to rename SpaceXAI to SpaceXSI; mixes SI and AI in his own posts"
+      },
+      {
+        "who": "Microsoft",
+        "note": "shareholder letter talks of a 'Super Intelligence era'; executives said AI on the earnings call"
+      },
+      {
+        "who": "Salesforce",
+        "note": "Benioff proposed SIForce in place of AIForce"
+      }
+    ],
+    "holding": [
+      {
+        "who": "Amazon, Alphabet",
+        "note": "executives said AI throughout Q3 earnings calls"
+      },
+      {
+        "who": "Anthropic, OpenAI, Google",
+        "note": "signed the White House Accord on Super Intelligence, publish under 'AI'"
+      },
+      {
+        "who": "Pentagon, HHS",
+        "note": "Project Meridian and the Chief Digital and Artificial Intelligence Office keep the old name"
+      },
+      {
+        "who": "Wall Street Journal, Newsmax",
+        "note": "still write AI; the President complained about the Journal on 27 October"
+      }
+    ],
     "sources": [
-     {
-      "label": "Google DeepMind: Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
-     }
+      {
+        "label": "MIT Technology Review, 2 November",
+        "url": "https://www.technologyreview.com/2026/11/02/1147932/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test/"
+      },
+      {
+        "label": "Tom's Guide, 1 November",
+        "url": "https://www.tomsguide.com/ai/a-few-tech-leaders-are-rebranding-ai-as-superintelligence-calling-it-that-doesnt-make-it-accurate"
+      },
+      {
+        "label": "NVIDIA blog, 3 December",
+        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
+      },
+      {
+        "label": "White House: Inaugurating the era of Super Intelligence",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/"
+      }
     ]
-   },
-   {
-    "lab": "Hugging Face",
-    "headline": "Hugging Face releases hf-s3ream, an open-source tool that copied more than 1,000 TiB from Amazon S3 in under six hours",
-    "body": "Hugging Face released hf-s3ream, an open-source tool that copies data from an Amazon S3 bucket into a Hugging Face Storage Bucket using many parallel HF Jobs, so the data never passes through the user's own machine. It can be started from the hf command line or from a web Space, shows an estimated time and cost before it runs, and writes through Xet storage so chunks already stored are not uploaded again. In Hugging Face's largest test it copied more than 1,000 TiB across 11.7 million files in less than six hours, for less than $1 of Jobs per TiB.",
-    "sources": [
-     {
-      "label": "Hugging Face: Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream"
-     }
+  },
+  "voices": {
+    "intro": "What the people who build, study and cover this said today, in their own words. Quotes are verbatim and linked; our context is in grey.",
+    "items": [
+      {
+        "who": "Ethan Mollick",
+        "role": "Professor, Wharton School",
+        "where": "Bluesky",
+        "kind": "post",
+        "date": "2026-12-12",
+        "quote": "There is already a degree of \"soft nationalization\" occurring, since the only active regulatory power right now for controlling AI is the national security apparatus.",
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4h4mzhbt22n"
+      },
+      {
+        "who": "Nathan Lambert",
+        "role": "Researcher, Ai2; author of Interconnects",
+        "where": "Bluesky",
+        "kind": "post",
+        "date": "2026-12-11",
+        "quote": "Feels like I’m going to have to spend a lot of energy on policy and time in dc in 2027. Will be worth it. The path forward for open models is about innovation, safety, power diffusion, and many more very American ideals.",
+        "note": "Posted as open-model developers argue over the TRACE Act, a bill introduced in the US House on 9 December.",
+        "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4gepto56s2e"
+      },
+      {
+        "who": "Abeba Birhane",
+        "role": "Cognitive scientist, AI accountability researcher",
+        "where": "Bluesky",
+        "kind": "post",
+        "date": "2026-12-11",
+        "quote": "framing genai refusal as incurious and anti-intellectual is disingenuous, tired, and intellectually lazy",
+        "note": "Part of a Bluesky argument over whether refusing to use generative AI is anti-intellectual.",
+        "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n4frmnhhzc2b"
+      },
+      {
+        "who": "Epoch AI",
+        "role": "AI research institute",
+        "where": "Bluesky",
+        "kind": "post",
+        "date": "2026-12-11",
+        "quote": "Could OpenAI and Anthropic reach $1 trillion in annualized revenue by the end of 2027? Since early 2024, their combined revenue has grown ~10% per month outside two surges of faster growth, each after new capabilities unlocked new use cases.",
+        "url": "https://bsky.app/profile/epochai.bsky.social/post/3n4fw6j4upe2g"
+      },
+      {
+        "who": "Shakeel Hashim, Veronica Irwin and Celia Ford",
+        "role": "Transformer",
+        "where": "Transformer",
+        "kind": "essay",
+        "date": "2026-12-11",
+        "quote": "A flurry of new bills in California this week shows how serious the state is about regulating AI. It also shows why getting a federal deal on AI is going to be so hard.",
+        "url": "https://www.transformernews.ai/p/california-state-ai-bills-have-federal-sb-27-antrhopic-risk-update-lutnick-bessent-bonta"
+      },
+      {
+        "who": "Nature",
+        "role": "Science journal, on reporting by Elizabeth Gibney",
+        "where": "Bluesky",
+        "kind": "post",
+        "date": "2026-12-11",
+        "quote": "At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on the most powerful forms of the technology they helped to create, says reporter Elizabeth Gibney",
+        "url": "https://bsky.app/profile/nature.com/post/3n4f2kv4wo52b"
+      },
+      {
+        "who": "Dave Lee",
+        "role": "Columnist, Bloomberg Opinion",
+        "where": "Bluesky",
+        "kind": "post",
+        "date": "2026-12-11",
+        "quote": "I was just sent a press release direct from a Claude agent. The PR couldn't even be bothered to copy, paste and hit send. Wonder if the client knows the value for money it's getting.",
+        "url": "https://bsky.app/profile/davelee.me/post/3n4fosrvzgc2s"
+      }
     ]
-   }
-  ]
- }
+  }
 }

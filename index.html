@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Welcome to SI</title>
-<meta name="description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Friday, 11 December 2026: Anthropic raises its assessment of risk from automated AI research to &#x27;uncertain&#x27; and says misalignment risk has increased since August; OpenAI and Ligo Biosciences release CryoAnalysisBench; GPT-6.2 Astra matched expert resolution on some cryo-EM structures.">
+<meta name="description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Saturday, 12 December 2026: OpenAI releases GPT-6.3 Astra, which takes audio and video directly and adds a &#x27;persistent mode&#x27; that can work on one task for more than a day; Mozilla found 146 Firefox bugs, 17 of them high-severity, in about three weeks with an agent pipeline built on GPT-6 Cyber.">
 <link rel="canonical" href="https://welcome-to.si/">
 <link rel="alternate" type="application/rss+xml" title="Welcome to SI" href="https://welcome-to.si/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Welcome to SI">
 <meta property="og:title" content="Welcome to SI">
-<meta property="og:description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Friday, 11 December 2026: Anthropic raises its assessment of risk from automated AI research to &#x27;uncertain&#x27; and says misalignment risk has increased since August; OpenAI and Ligo Biosciences release CryoAnalysisBench; GPT-6.2 Astra matched expert resolution on some cryo-EM structures.">
+<meta property="og:description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Saturday, 12 December 2026: OpenAI releases GPT-6.3 Astra, which takes audio and video directly and adds a &#x27;persistent mode&#x27; that can work on one task for more than a day; Mozilla found 146 Firefox bugs, 17 of them high-severity, in about three weeks with an agent pipeline built on GPT-6 Cyber.">
 <meta property="og:url" content="https://welcome-to.si/">
-<meta property="og:image" content="https://welcome-to.si/social/2026-12-11/wide.png">
+<meta property="og:image" content="https://welcome-to.si/social/2026-12-12/wide.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1420'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='30' fill='%23ffd400'%3ESI%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#0e1420">
@@ -193,9 +193,9 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 </header>
 <div class="wrap hero"><div class="num">
       <span class="kicker">Number of the day</span>
-      <div class="value">$100M</div>
-      <p class="label">in loans OpenAI is committing to get stalled San Francisco housing projects built, starting with $30 million for senior homes on Treasure Island</p>
-      <p class="src muted">Source: <a href="https://openai.com/index/investing-in-san-francisco-housing" rel="noopener">OpenAI: Investing in San Francisco</a></p>
+      <div class="value">146 bugs</div>
+      <p class="label">found in Firefox in about three weeks by Mozilla&#x27;s agent pipeline built on OpenAI&#x27;s GPT-6 Cyber, 17 of them high-severity</p>
+      <p class="src muted">Source: <a href="https://openai.com/business/customer-stories/mozilla-firefox-security" rel="noopener">OpenAI: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</a></p>
     </div>
 <div class="meter">
       <span class="kicker">SI-o-meter · who says "SI"</span>
@@ -209,74 +209,56 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
   <section id="today">
     <div class="sec-head">
       <div class="dateline">
-        <span class="stamp">Friday, 11 December 2026</span>
-        <span>Updated <strong>11 Dec 2026, 18:06 CET</strong></span>
+        <span class="stamp">Saturday, 12 December 2026</span>
+        <span>Updated <strong>12 Dec 2026, 06:06 CET</strong></span>
         <span>Sources: 9 labs, 41 posts, 7 voices</span>
-        <a href="https://welcome-to.si/editions/2026-12-11/">Permanent link</a>
+        <a href="https://welcome-to.si/editions/2026-12-12/">Permanent link</a>
       </div>
       <h2>Today in SI</h2>
       <p class="muted">Written from the primary sources linked below. Nothing here is a rewrite of someone else&#x27;s rewrite.</p>
     </div>
     <div class="briefing">
       <article class="item">
-        <span class="chip">Anthropic</span>
-        <h3>Anthropic raises its assessment of risk from automated AI research to &#x27;uncertain&#x27; and says misalignment risk has increased since August</h3>
-        <p>Anthropic published two updates to its August 2026 Risk Report on 10 December. It now rates catastrophic risk from misalignment as &#x27;low&#x27; but higher than in August, citing no specific incident but the fact that its newest internal model, called &#x27;Model 7&#x27;, is substantially more capable and so harder to assess with confidence. It moved risk from automating AI research and development from &#x27;low&#x27; to &#x27;uncertain&#x27;, mainly because it does not think any frontier developer can yet stop the best-resourced attackers from stealing model weights; it says it has seen some cases of models developing an improvement on their own that was good enough to use in production. Anthropic has delayed pretraining its next frontier model until January and is trying a 14-day wait before using new frontier models for capabilities research. It plans its next full Risk Report in the coming months.</p>
-        <p class="src"><a href="https://www.anthropic.com/news/risk-report-updates" rel="noopener">Anthropic: Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</a></p>
-      </article>
-
-      <article class="item">
         <span class="chip">OpenAI</span>
-        <h3>OpenAI and Ligo Biosciences release CryoAnalysisBench; GPT-6.2 Astra matched expert resolution on some cryo-EM structures</h3>
-        <p>OpenAI published CryoAnalysisBench on 10 December, built with Ligo Biosciences: 100 tasks covering cryo-electron microscopy map reconstruction (50), atomic model building (30), the full workflow from raw movies to a model (10) and local resolution improvement (10), graded against expert-produced structures. Working in the Codex harness without internet access or specialised software such as RELION or Coot, GPT-6.2 Astra wrote its own processing code and came within 0.1 Å of the deposited resolution on three standard specimens, including 1.50 Å for apoferritin and 2.03 Å for the 20S proteasome. Its backbone closely matched the deposited structure for more than 80% of complexes in model building. OpenAI says the model mainly reached expert level on easier complexes and sometimes made early decisions that hurt the rest of an analysis.</p>
-        <p class="src"><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai" rel="noopener">OpenAI: Reconstructing molecular structures with AI</a> <a href="https://cdn.openai.com/pdf/cryoanalysisbench.pdf" rel="noopener">CryoAnalysisBench preprint (PDF)</a></p>
+        <h3>OpenAI releases GPT-6.3 Astra, which takes audio and video directly and adds a &#x27;persistent mode&#x27; that can work on one task for more than a day</h3>
+        <p>OpenAI released GPT-6.3 Astra on 11 December in ChatGPT, Codex and the API, with API prices unchanged from GPT-6.2 Astra at $8 per million input tokens and $40 per million output tokens. In OpenAI&#x27;s own table it scores 67.3% on Terminal-Bench 4.1 at $4.40 per task, against 65.8% at $49.98 for Claude Fable 5.2, and a record 89.6% on the Vals AI Code Migration benchmark. It is the first Astra model to process sound as tokens and to encode video frames together, rather than relying on transcripts and still frames. A new persistent mode in Codex and the Responses API lets it work for hours on a single request; given up to 24 hours per problem, it solved 78.5% of a set of hard, originally open maths research problems, up from 67.3% at max effort. OpenAI is also tripling Astra usage limits for ChatGPT Plus, Pro and Business users and serving it 25% faster in the API.</p>
+        <p class="src"><a href="https://openai.com/index/introducing-gpt-6-3-astra" rel="noopener">OpenAI: Introducing GPT-6.3 Astra</a></p>
       </article>
 
       <article class="item">
-        <span class="chip">OpenAI</span>
-        <h3>OpenAI commits up to $100 million in loans to restart stalled San Francisco housing projects</h3>
-        <p>OpenAI said on 10 December it will lend up to $100 million to the SF Housing Catalyst Fund, led by the Housing Accelerator Fund with the city&#x27;s support, to give lower-cost financing to approved housing projects stalled by construction and financing costs. The fund covers affordable, mixed-income and market-rate projects. Its first planned investment is $30 million for Mercy Housing California to build affordable homes for seniors on Treasure Island. OpenAI said it had also backed San Francisco Proposition C and California Proposition 1 on housing in November 2026, both of which passed.</p>
-        <p class="src"><a href="https://openai.com/index/investing-in-san-francisco-housing" rel="noopener">OpenAI: Investing in San Francisco</a></p>
+        <span class="chip">OpenAI / Mozilla</span>
+        <h3>Mozilla found 146 Firefox bugs, 17 of them high-severity, in about three weeks with an agent pipeline built on GPT-6 Cyber</h3>
+        <p>In a case study published on 11 December, OpenAI describes how Mozilla built an agentic workflow around GPT-6 Cyber and a thin Python wrapper over the Codex SDK to inspect current Firefox code. Each target goes to an agent in its own virtual machine with Mozilla&#x27;s fuzzing tools; a finding must pass a deterministic check, such as a test case that crashes Firefox, and then a second agent&#x27;s review before a browser engineer writes and another engineer reviews the final patch. In about three weeks the pipeline found 146 bugs, 17 of them high-severity. A separate variant scan built from 198 high-severity bugs fixed in 2023 found 14 new bugs, three of them high-severity. Mozilla&#x27;s Brian Grinstead says the security programme is finding, and fixing, roughly eight times as many bugs as in 2025.</p>
+        <p class="src"><a href="https://openai.com/business/customer-stories/mozilla-firefox-security" rel="noopener">OpenAI: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</a></p>
       </article>
 
       <article class="item">
-        <span class="chip">Ai2 / Google Cloud</span>
-        <h3>Ai2 pretrains its next Olmo, a 72.6-billion-parameter mixture-of-experts model, on 3,072 Google Cloud TPUs in 17.8 days</h3>
-        <p>Ai2 shared early results at NeurIPS on 10 December from pretraining the next version of Olmo with Google Cloud. The model is a mixture-of-experts design with 72.6 billion total parameters and 4.1 billion active per token, routing each token to 8 of 256 experts plus a shared expert, with full attention in every eighth layer and linear Kimi Delta Attention in the rest. It was pretrained on 14 trillion tokens in 17.8 days on a single slice of 3,072 Cloud TPU chips; 96.3% of the 422 wall-clock hours went to training steps. In preliminary evaluations it performed on par with or better than Olmo 3 32B using roughly 70% less training compute. Post-training is still under way.</p>
-        <p class="src"><a href="https://huggingface.co/blog/allenai/google-cloud-neurips" rel="noopener">Ai2 on Hugging Face: Training the next Olmo with Google Cloud TPUs</a></p>
-      </article>
-
-      <article class="item">
-        <span class="chip">NVIDIA</span>
-        <h3>NVIDIA lists 72 public training datasets behind its Nemotron 3 and 3.5 models</h3>
-        <p>NVIDIA published a guide on 10 December to the open training data behind seven Nemotron 3 and 3.5 models, saying 72 Hugging Face datasets used in their training are publicly available, a subset of the full data. Nemotron 3 Nano and 3 Super were pretrained on about 25 trillion tokens and 3 Ultra on about 20 trillion, of which the released Nemotron-CC web corpus makes up 9.1 trillion. The seven public reinforcement-learning blends for 3 Ultra hold about 338,000 prompts. NVIDIA cites Mozilla&#x27;s September 2026 review of 16 open model releases, which found Nemotron the only family releasing any training data.</p>
-        <p class="src"><a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models" rel="noopener">NVIDIA on Hugging Face: The Open Data Behind Nemotron Models</a></p>
+        <span class="chip">Google DeepMind</span>
+        <h3>Google DeepMind releases AlphaFold Kinome and more than 150 million predictions of which kinase switches which protein on or off</h3>
+        <p>Google DeepMind introduced AlphaFold Kinome on 10 December, a model built on AlphaFold 3 that predicts which kinases attach phosphate tags to which sites on full-length proteins. DeepMind says that for more than 95% of known phosphate sites, scientists do not know which kinase is responsible. Tested against all 372 active human serine and threonine kinases, the model typically ranks a known kinase in its top 12 candidates, against the top 33 for wet-lab peptide screens, and it flags low-confidence sites rather than guessing. Trained only on human and mouse data, it placed the true kinase at a median rank of 4 among 109 kinases in fission yeast, and Sir Paul Nurse&#x27;s lab at the Francis Crick Institute confirmed some new predictions in live cells. With EMBL-EBI, DeepMind is putting more than 150 million predictions across six species into the AlphaFold Database.</p>
+        <p class="src"><a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" rel="noopener">Google DeepMind: AlphaFold Kinome: Mapping the internal wiring of the cell</a></p>
       </article>
 
       <article class="item">
         <span class="chip">Google</span>
-        <h3>Google Search Live adds on-screen visual answers during voice conversations, powered by Gemini 4 Live</h3>
-        <p>Google said on 10 December that Search Live, the voice-and-camera mode in the Google app on Android and iOS, now shows text, visuals and web links on screen while the spoken conversation continues, using its new Gemini 4 Live model. Examples include step-by-step instructions, comparisons and lists of local shops. The feature is available globally in all locations and languages where AI Mode is supported.</p>
-        <p class="src"><a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/" rel="noopener">Google: Search Live adds new visual responses for your voice conversations</a></p>
+        <h3>Google launches Gemini Transcribe Live 1 and Gemini Transcribe 1, speech-to-text models for phone calls and recordings up to eight hours long</h3>
+        <p>Google released two speech-to-text models on 10 December, available in Google AI Studio and the Gemini API. Gemini Transcribe Live 1 streams in 88 languages and is built for voice agents and noisy 8 kHz phone lines; Gemini Transcribe 1 handles pre-recorded audio of up to eight hours in 93 languages, with word-level timestamps and separation of up to eight speakers on recordings under 15 minutes. Both accept up to 1,000 custom terms, such as drug names or ticker symbols. Google reports a 2.6% streaming word error rate for the live model on Artificial Analysis and 2.2% for the batch model, down from 2.6% for its predecessor, which it also beats by about 30% on speed. The models are rolling out in the Gemini app and on YouTube.</p>
+        <p class="src"><a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/" rel="noopener">Google: Accurate, robust transcription for real-world audio</a></p>
       </article>
-    </div>
-    <div class="evening" id="evening">
-      <div class="evening-head"><span class="stamp">Evening update</span><span class="t">Added 18:07 CET · 2 more from the labs</span></div>
-      <div class="briefing">
+
       <article class="item">
-        <span class="chip">Google DeepMind</span>
-        <h3>Google DeepMind introduces CANOS-PST and CANOS-Switch, models that find ways to relieve power grid congestion in milliseconds</h3>
-        <p>Google DeepMind published two machine learning models that suggest settings for phase-shifting transformers and substation switches, so grid operators can route power around overloaded lines instead of changing generator output. Each pairs a graph neural network with a built-in differentiable power flow solver. On a synthetic network with more than a thousand substations and 29 phase-shifting transformers, CANOS-PST cut total line overloads by 31%, matching a traditional optimiser while running two to three orders of magnitude faster; on a network with 15 switches, CANOS-Switch cut overloads by 21%, against 20% for a slower accurate optimiser. DeepMind cites US congestion costs of more than $17 billion in 2025.</p>
-        <p class="src"><a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/" rel="noopener">Google DeepMind: Easing power grid congestion</a></p>
+        <span class="chip">Google</span>
+        <h3>Google&#x27;s SynthID Detector now also reads C2PA Content Credentials, and Google Cloud makes its Verify AI API generally available for images</h3>
+        <p>Google said on 10 December that SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials as well as for its imperceptible SynthID watermarks. The watermarks it can detect come from Google and from partners including OpenAI, NVIDIA, Kakao, Apple and HeyGen, which Google names as a new partner. On the same day Google Cloud made the Verify AI API generally available for images, combining C2PA credentials and broader AI image detection in one API.</p>
+        <p class="src"><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" rel="noopener">Google: New updates to SynthID Detector</a></p>
       </article>
 
       <article class="item">
         <span class="chip">Hugging Face</span>
-        <h3>Hugging Face releases hf-s3ream, an open-source tool that copied more than 1,000 TiB from Amazon S3 in under six hours</h3>
-        <p>Hugging Face released hf-s3ream, an open-source tool that copies data from an Amazon S3 bucket into a Hugging Face Storage Bucket using many parallel HF Jobs, so the data never passes through the user&#x27;s own machine. It can be started from the hf command line or from a web Space, shows an estimated time and cost before it runs, and writes through Xet storage so chunks already stored are not uploaded again. In Hugging Face&#x27;s largest test it copied more than 1,000 TiB across 11.7 million files in less than six hours, for less than $1 of Jobs per TiB.</p>
-        <p class="src"><a href="https://huggingface.co/blog/hf-s3ream" rel="noopener">Hugging Face: Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</a></p>
+        <h3>Hugging Face tests when it pays to let AI agents talk: a shared message board beat majority voting by 10 of 60 questions at the same token budget</h3>
+        <p>In the second part of a series on building agent swarms, published on 11 December, Hugging Face&#x27;s Ben Burtenshaw and Kashif Rasul ran four copies of a 4-billion-parameter Qwen3 model on a laptop against 60 HiddenBench questions. They compared one agent with the whole token budget, a majority vote of four independent agents, and a team of four that could post facts to a shared board before voting. When the clues were split between agents, the board beat the vote by 10 questions, 16.7 percentage points, with a 95% interval of +3.3 to +30.0. Even when every agent had all the clues, the team solved 29 questions against 18 for the vote. All 7,200 model calls completed; the authors next want to test whether training on successful team conversations improves coordination.</p>
+        <p class="src"><a href="https://huggingface.co/blog/training-swarms-part-2" rel="noopener">Hugging Face: Swarms, Solos, Messageboards, and Artifactory</a></p>
       </article>
-      </div>
     </div>
   </section>
 
@@ -287,38 +269,38 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
     </div>
     <div class="voices">
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/markriedl.bsky.social/post/3n4dsrssr7s2w"><p>“I am reading AI-generated reviews of AI-generated paper text. My meta-review will be human-written. It may be the only time a human has set eyes on this paper.”</p></blockquote>
-        <figcaption><strong>Mark Riedl</strong><span>Professor, Georgia Tech</span><span class="kind">post</span><a href="https://bsky.app/profile/markriedl.bsky.social/post/3n4dsrssr7s2w" rel="noopener">Bluesky · 10 Dec →</a></figcaption>
-        <p class="note">Writing as an area chair at a conference other than NeurIPS.</p>
-      </figure>
-      <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/epochai.bsky.social/post/3n4dicucakt2c"><p>“Since Llama 2, the number of context tokens open models can store per GB of GPU memory per layer has doubled about every 10 months. That makes inference cheaper and leaves room for more requests on the same GPU.”</p></blockquote>
-        <figcaption><strong>Epoch AI</strong><span>AI research institute</span><span class="kind">post</span><a href="https://bsky.app/profile/epochai.bsky.social/post/3n4dicucakt2c" rel="noopener">Bluesky · 10 Dec →</a></figcaption>
-        <p class="note">Epoch attributes it mostly to changes in model architecture – the kind of hybrid attention Ai2 uses in its next Olmo.</p>
-      </figure>
-      <figure class="voice">
-        <blockquote cite="https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace"><p>“Another great recent development, from Friday, is that Anthropic has reciprocated, and shared its own relative measures on the perplexity (pretraining loss) of its models. This is exciting as a potential pacing mechanism if used as one of several metrics.”</p></blockquote>
-        <figcaption><strong>Zvi Mowshowitz</strong><span>Writer, Don&#x27;t Worry About the Vase</span><span class="kind">essay</span><a href="https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace" rel="noopener">Substack · 9 Dec →</a></figcaption>
-        <p class="note">Written the day before Anthropic&#x27;s risk update, which makes pacing its frontier models a stated policy.</p>
-      </figure>
-      <figure class="voice">
-        <blockquote cite="https://www.transformernews.ai/p/congress-is-on-the-verge-of-enabling-fisa-702"><p>“The lame-duck Congress may be on the verge of enabling large-scale AI-powered domestic surveillance of Americans for at least 18 months — at a time when AI capabilities are advancing rapidly.”</p></blockquote>
-        <figcaption><strong>James Ball</strong><span>Journalist, writing for Transformer</span><span class="kind">essay</span><a href="https://www.transformernews.ai/p/congress-is-on-the-verge-of-enabling-fisa-702" rel="noopener">Transformer · 9 Dec →</a></figcaption>
-        <p class="note">On the push to reauthorise Section 702 of FISA inside a year-end spending package.</p>
-      </figure>
-      <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/emollick.bsky.social/post/3n4dils5s5s2v"><p>“Waymo is remarkably safe, as insurance giant Swiss Re analysis of 220 million miles of driving finds: “underlying claim frequencies at least 87.5% lower for property damage and 86.6% lower for bodily injury than those of the most stringent selected human-driving benchmark.””</p></blockquote>
-        <figcaption><strong>Ethan Mollick</strong><span>Professor, Wharton School</span><span class="kind">post</span><a href="https://bsky.app/profile/emollick.bsky.social/post/3n4dils5s5s2v" rel="noopener">Bluesky · 10 Dec →</a></figcaption>
+        <blockquote cite="https://bsky.app/profile/emollick.bsky.social/post/3n4h4mzhbt22n"><p>“There is already a degree of &quot;soft nationalization&quot; occurring, since the only active regulatory power right now for controlling AI is the national security apparatus.”</p></blockquote>
+        <figcaption><strong>Ethan Mollick</strong><span>Professor, Wharton School</span><span class="kind">post</span><a href="https://bsky.app/profile/emollick.bsky.social/post/3n4h4mzhbt22n" rel="noopener">Bluesky · 12 Dec →</a></figcaption>
         
       </figure>
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/davelee.me/post/3n4devtjfnc2s"><p>“Hugging Face CEO describing his platform as &quot;like a public library for AI&quot;. Makes me think it should be. What better candidate for public sector ownership in the AI era?”</p></blockquote>
-        <figcaption><strong>Dave Lee</strong><span>Columnist, Bloomberg Opinion</span><span class="kind">post</span><a href="https://bsky.app/profile/davelee.me/post/3n4devtjfnc2s" rel="noopener">Bluesky · 10 Dec →</a></figcaption>
+        <blockquote cite="https://bsky.app/profile/natolambert.bsky.social/post/3n4gepto56s2e"><p>“Feels like I’m going to have to spend a lot of energy on policy and time in dc in 2027. Will be worth it. The path forward for open models is about innovation, safety, power diffusion, and many more very American ideals.”</p></blockquote>
+        <figcaption><strong>Nathan Lambert</strong><span>Researcher, Ai2; author of Interconnects</span><span class="kind">post</span><a href="https://bsky.app/profile/natolambert.bsky.social/post/3n4gepto56s2e" rel="noopener">Bluesky · 11 Dec →</a></figcaption>
+        <p class="note">Posted as open-model developers argue over the TRACE Act, a bill introduced in the US House on 9 December.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://bsky.app/profile/abeba.blacksky.app/post/3n4frmnhhzc2b"><p>“framing genai refusal as incurious and anti-intellectual is disingenuous, tired, and intellectually lazy”</p></blockquote>
+        <figcaption><strong>Abeba Birhane</strong><span>Cognitive scientist, AI accountability researcher</span><span class="kind">post</span><a href="https://bsky.app/profile/abeba.blacksky.app/post/3n4frmnhhzc2b" rel="noopener">Bluesky · 11 Dec →</a></figcaption>
+        <p class="note">Part of a Bluesky argument over whether refusing to use generative AI is anti-intellectual.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://bsky.app/profile/epochai.bsky.social/post/3n4fw6j4upe2g"><p>“Could OpenAI and Anthropic reach $1 trillion in annualized revenue by the end of 2027? Since early 2024, their combined revenue has grown ~10% per month outside two surges of faster growth, each after new capabilities unlocked new use cases.”</p></blockquote>
+        <figcaption><strong>Epoch AI</strong><span>AI research institute</span><span class="kind">post</span><a href="https://bsky.app/profile/epochai.bsky.social/post/3n4fw6j4upe2g" rel="noopener">Bluesky · 11 Dec →</a></figcaption>
         
       </figure>
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/wired.com/post/3n4dqbi3hgs2r"><p>“Nvidia plans to retain ownership of the AI chips it supplies to regional cloud providers rather than selling them outright, CEO Jensen Huang told US lawmakers during a classified hearing in Washington, DC, on Thursday.”</p></blockquote>
-        <figcaption><strong>WIRED</strong><span>Technology magazine</span><span class="kind">post</span><a href="https://bsky.app/profile/wired.com/post/3n4dqbi3hgs2r" rel="noopener">Bluesky · 10 Dec →</a> <a href="https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/" rel="noopener">WIRED: The Nvidia Scandal Is Reshaping the Chipmaker&#x27;s Business Model →</a></figcaption>
+        <blockquote cite="https://www.transformernews.ai/p/california-state-ai-bills-have-federal-sb-27-antrhopic-risk-update-lutnick-bessent-bonta"><p>“A flurry of new bills in California this week shows how serious the state is about regulating AI. It also shows why getting a federal deal on AI is going to be so hard.”</p></blockquote>
+        <figcaption><strong>Shakeel Hashim, Veronica Irwin and Celia Ford</strong><span>Transformer</span><span class="kind">essay</span><a href="https://www.transformernews.ai/p/california-state-ai-bills-have-federal-sb-27-antrhopic-risk-update-lutnick-bessent-bonta" rel="noopener">Transformer · 11 Dec →</a></figcaption>
+        
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://bsky.app/profile/nature.com/post/3n4f2kv4wo52b"><p>“At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on the most powerful forms of the technology they helped to create, says reporter Elizabeth Gibney”</p></blockquote>
+        <figcaption><strong>Nature</strong><span>Science journal, on reporting by Elizabeth Gibney</span><span class="kind">post</span><a href="https://bsky.app/profile/nature.com/post/3n4f2kv4wo52b" rel="noopener">Bluesky · 11 Dec →</a></figcaption>
+        
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://bsky.app/profile/davelee.me/post/3n4fosrvzgc2s"><p>“I was just sent a press release direct from a Claude agent. The PR couldn&#x27;t even be bothered to copy, paste and hit send. Wonder if the client knows the value for money it&#x27;s getting.”</p></blockquote>
+        <figcaption><strong>Dave Lee</strong><span>Columnist, Bloomberg Opinion</span><span class="kind">post</span><a href="https://bsky.app/profile/davelee.me/post/3n4fosrvzgc2s" rel="noopener">Bluesky · 11 Dec →</a></figcaption>
         
       </figure>
     </div>
@@ -327,15 +309,15 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 
   <section id="share">
     <div class="share">
-      <a href="/social/2026-12-11/feed.png"><img src="/social/2026-12-11/feed.png" alt="Today in SI card, 11 December 2026" width="1080" height="1350" loading="lazy"></a>
+      <a href="/social/2026-12-12/feed.png"><img src="/social/2026-12-12/feed.png" alt="Today in SI card, 12 December 2026" width="1080" height="1350" loading="lazy"></a>
       <div>
         <h2>Share today's briefing</h2>
         <p class="muted">Each edition has its own link and card. Pass it on; the card is free to reuse with a link back.</p>
         <div class="btns">
-          <a class="btn si" href="https://twitter.com/intent/tweet?text=Today%20in%20SI%2C%2011%20December%202026%3A%20Anthropic%20raises%20its%20assessment%20of%20risk%20from%20automated%20AI%20research%20to%20%27uncertain%27%20and%20says%20misalignment%20risk%20has%20increased%20since%20August%3B%20OpenAI%20and%20Ligo%20Biosciences%20release%20CryoAnalysisBench%3B%20GPT-6.2%20Astra%20matched%20expert%20resolution%20on%20some%20cryo-EM%20structures%20%E2%80%94%20every%20line%20sourced.&amp;url=https%3A//welcome-to.si/editions/2026-12-11/" rel="noopener">Post on X</a>
-          <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//welcome-to.si/editions/2026-12-11/" rel="noopener">LinkedIn</a>
-          <a class="btn" href="https://wa.me/?text=Today%20in%20SI%2C%2011%20December%202026%3A%20Anthropic%20raises%20its%20assessment%20of%20risk%20from%20automated%20AI%20research%20to%20%27uncertain%27%20and%20says%20misalignment%20risk%20has%20increased%20since%20August%3B%20OpenAI%20and%20Ligo%20Biosciences%20release%20CryoAnalysisBench%3B%20GPT-6.2%20Astra%20matched%20expert%20resolution%20on%20some%20cryo-EM%20structures%20%E2%80%94%20every%20line%20sourced.%20https%3A//welcome-to.si/editions/2026-12-11/" rel="noopener">WhatsApp</a>
-          <button class="btn" type="button" data-copy="Today in SI, 11 December 2026: Anthropic raises its assessment of risk from automated AI research to &#x27;uncertain&#x27; and says misalignment risk has increased since August; OpenAI and Ligo Biosciences release CryoAnalysisBench; GPT-6.2 Astra matched expert resolution on some cryo-EM structures — every line sourced. https://welcome-to.si/editions/2026-12-11/">Copy text</button>
+          <a class="btn si" href="https://twitter.com/intent/tweet?text=Today%20in%20SI%2C%2012%20December%202026%3A%20OpenAI%20releases%20GPT-6.3%20Astra%2C%20which%20takes%20audio%20and%20video%20directly%20and%20adds%20a%20%27persistent%20mode%27%20that%20can%20work%20on%20one%20task%20for%20more%20than%20a%20day%3B%20Mozilla%20found%20146%20Firefox%20bugs%2C%2017%20of%20them%20high-severity%2C%20in%20about%20three%20weeks%20with%20an%20agent%20pipeline%20built%20on%20GPT-6%20Cyber%20%E2%80%94%20every%20line%20sourced.&amp;url=https%3A//welcome-to.si/editions/2026-12-12/" rel="noopener">Post on X</a>
+          <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//welcome-to.si/editions/2026-12-12/" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://wa.me/?text=Today%20in%20SI%2C%2012%20December%202026%3A%20OpenAI%20releases%20GPT-6.3%20Astra%2C%20which%20takes%20audio%20and%20video%20directly%20and%20adds%20a%20%27persistent%20mode%27%20that%20can%20work%20on%20one%20task%20for%20more%20than%20a%20day%3B%20Mozilla%20found%20146%20Firefox%20bugs%2C%2017%20of%20them%20high-severity%2C%20in%20about%20three%20weeks%20with%20an%20agent%20pipeline%20built%20on%20GPT-6%20Cyber%20%E2%80%94%20every%20line%20sourced.%20https%3A//welcome-to.si/editions/2026-12-12/" rel="noopener">WhatsApp</a>
+          <button class="btn" type="button" data-copy="Today in SI, 12 December 2026: OpenAI releases GPT-6.3 Astra, which takes audio and video directly and adds a &#x27;persistent mode&#x27; that can work on one task for more than a day; Mozilla found 146 Firefox bugs, 17 of them high-severity, in about three weeks with an agent pipeline built on GPT-6 Cyber — every line sourced. https://welcome-to.si/editions/2026-12-12/">Copy text</button>
         </div>
       </div>
     </div>
@@ -373,11 +355,11 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 <li><time datetime="2026-12-02">2 Dec</time><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" rel="noopener">Joint statement on transition to post-quantum cryptography</a></li>
 <li><time datetime="2026-11-20">20 Nov</time><a href="https://www.anthropic.com/news/ipo-close" rel="noopener">Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement</a></li>
 <li><time datetime="2026-11-18">18 Nov</time><a href="https://www.anthropic.com/news/anthropic-prices-initial-public-offering" rel="noopener">Anthropic prices initial public offering</a></li></ul></div>
-<div class="lab"><h3><a href="https://openai.com/news" rel="noopener">OpenAI</a></h3><ul><li><time datetime="2026-12-10">10 Dec</time><a href="https://openai.com/index/investing-in-san-francisco-housing" rel="noopener">Investing in San Francisco</a></li>
+<div class="lab"><h3><a href="https://openai.com/news" rel="noopener">OpenAI</a></h3><ul><li><time datetime="2026-12-11">11 Dec</time><a href="https://openai.com/index/introducing-gpt-6-3-astra" rel="noopener">Introducing GPT‑6.3 Astra</a></li>
+<li><time datetime="2026-12-11">11 Dec</time><a href="https://openai.com/business/customer-stories/mozilla-firefox-security" rel="noopener">How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</a></li>
+<li><time datetime="2026-12-10">10 Dec</time><a href="https://openai.com/index/investing-in-san-francisco-housing" rel="noopener">Investing in San Francisco</a></li>
 <li><time datetime="2026-12-10">10 Dec</time><a href="https://openai.com/index/honoring-human-rights-defenders" rel="noopener">Honoring human rights defenders</a></li>
-<li><time datetime="2026-12-10">10 Dec</time><a href="https://openai.com/policies/au-privacy-information" rel="noopener">Additional privacy information for Australian users</a></li>
-<li><time datetime="2026-12-10">10 Dec</time><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai" rel="noopener">Reconstructing molecular structures with AI</a></li>
-<li><time datetime="2026-12-09">9 Dec</time><a href="https://openai.com/index/violence-interventions-in-chatgpt" rel="noopener">OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</a></li></ul></div>
+<li><time datetime="2026-12-10">10 Dec</time><a href="https://openai.com/policies/au-privacy-information" rel="noopener">Additional privacy information for Australian users</a></li></ul></div>
 <div class="lab"><h3><a href="https://deepmind.google/blog" rel="noopener">Google DeepMind</a></h3><ul><li><time datetime="2026-12-11">11 Dec</time><a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/" rel="noopener">Easing power grid congestion</a></li>
 <li><time datetime="2026-12-10">10 Dec</time><a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/" rel="noopener">Accurate, robust transcription for real-world audio</a></li>
 <li><time datetime="2026-12-10">10 Dec</time><a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" rel="noopener">AlphaFold Kinome: Mapping the internal wiring of the cell</a></li>

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T17:06:48Z",
+ "generated": "2026-12-12T05:06:49Z",
  "labs": [
   {
    "id": "anthropic",
@@ -56,6 +56,22 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
+     "title": "Introducing GPT‑6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "date": "2026-12-11",
+     "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+     "date": "2026-12-11",
+     "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
      "title": "Investing in San Francisco",
      "url": "https://openai.com/index/investing-in-san-francisco-housing",
      "date": "2026-12-10",
@@ -76,22 +92,6 @@
      "url": "https://openai.com/policies/au-privacy-information",
      "date": "2026-12-10",
      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "Reconstructing molecular structures with AI",
-     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-     "date": "2026-12-10",
-     "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-     "date": "2026-12-09",
-     "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
     }
    ]
   },
