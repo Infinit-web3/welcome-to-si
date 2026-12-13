@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Welcome to SI</title>
-<meta name="description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Saturday, 12 December 2026: OpenAI releases GPT-6.3 Astra, which takes audio and video directly and adds a &#x27;persistent mode&#x27; that can work on one task for more than a day; Mozilla found 146 Firefox bugs, 17 of them high-severity, in about three weeks with an agent pipeline built on GPT-6 Cyber.">
+<meta name="description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Sunday, 13 December 2026: Google DeepMind&#x27;s CANOS-PST and CANOS-Switch models find ways to route power around grid bottlenecks in milliseconds, in simulation; Hugging Face releases hf-s3ream, an open-source tool that copied more than 1,000 TiB from Amazon S3 in under six hours.">
 <link rel="canonical" href="https://welcome-to.si/">
 <link rel="alternate" type="application/rss+xml" title="Welcome to SI" href="https://welcome-to.si/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Welcome to SI">
 <meta property="og:title" content="Welcome to SI">
-<meta property="og:description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Saturday, 12 December 2026: OpenAI releases GPT-6.3 Astra, which takes audio and video directly and adds a &#x27;persistent mode&#x27; that can work on one task for more than a day; Mozilla found 146 Firefox bugs, 17 of them high-severity, in about three weeks with an agent pipeline built on GPT-6 Cyber.">
+<meta property="og:description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Sunday, 13 December 2026: Google DeepMind&#x27;s CANOS-PST and CANOS-Switch models find ways to route power around grid bottlenecks in milliseconds, in simulation; Hugging Face releases hf-s3ream, an open-source tool that copied more than 1,000 TiB from Amazon S3 in under six hours.">
 <meta property="og:url" content="https://welcome-to.si/">
-<meta property="og:image" content="https://welcome-to.si/social/2026-12-12/wide.png">
+<meta property="og:image" content="https://welcome-to.si/social/2026-12-13/wide.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1420'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='30' fill='%23ffd400'%3ESI%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#0e1420">
@@ -193,9 +193,9 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 </header>
 <div class="wrap hero"><div class="num">
       <span class="kicker">Number of the day</span>
-      <div class="value">146 bugs</div>
-      <p class="label">found in Firefox in about three weeks by Mozilla&#x27;s agent pipeline built on OpenAI&#x27;s GPT-6 Cyber, 17 of them high-severity</p>
-      <p class="src muted">Source: <a href="https://openai.com/business/customer-stories/mozilla-firefox-security" rel="noopener">OpenAI: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</a></p>
+      <div class="value">1,000 TiB</div>
+      <p class="label">copied from Amazon S3 to Hugging Face in under six hours by the new open-source hf-s3ream tool in its largest test, across 11.7 million files, for less than $1 of Jobs per TiB</p>
+      <p class="src muted">Source: <a href="https://huggingface.co/blog/hf-s3ream" rel="noopener">Hugging Face: Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</a></p>
     </div>
 <div class="meter">
       <span class="kicker">SI-o-meter · who says "SI"</span>
@@ -209,55 +209,55 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
   <section id="today">
     <div class="sec-head">
       <div class="dateline">
-        <span class="stamp">Saturday, 12 December 2026</span>
-        <span>Updated <strong>12 Dec 2026, 06:06 CET</strong></span>
+        <span class="stamp">Sunday, 13 December 2026</span>
+        <span>Updated <strong>13 Dec 2026, 06:07 CET</strong></span>
         <span>Sources: 9 labs, 41 posts, 7 voices</span>
-        <a href="https://welcome-to.si/editions/2026-12-12/">Permanent link</a>
+        <a href="https://welcome-to.si/editions/2026-12-13/">Permanent link</a>
       </div>
       <h2>Today in SI</h2>
       <p class="muted">Written from the primary sources linked below. Nothing here is a rewrite of someone else&#x27;s rewrite.</p>
     </div>
     <div class="briefing">
       <article class="item">
-        <span class="chip">OpenAI</span>
-        <h3>OpenAI releases GPT-6.3 Astra, which takes audio and video directly and adds a &#x27;persistent mode&#x27; that can work on one task for more than a day</h3>
-        <p>OpenAI released GPT-6.3 Astra on 11 December in ChatGPT, Codex and the API, with API prices unchanged from GPT-6.2 Astra at $8 per million input tokens and $40 per million output tokens. In OpenAI&#x27;s own table it scores 67.3% on Terminal-Bench 4.1 at $4.40 per task, against 65.8% at $49.98 for Claude Fable 5.2, and a record 89.6% on the Vals AI Code Migration benchmark. It is the first Astra model to process sound as tokens and to encode video frames together, rather than relying on transcripts and still frames. A new persistent mode in Codex and the Responses API lets it work for hours on a single request; given up to 24 hours per problem, it solved 78.5% of a set of hard, originally open maths research problems, up from 67.3% at max effort. OpenAI is also tripling Astra usage limits for ChatGPT Plus, Pro and Business users and serving it 25% faster in the API.</p>
-        <p class="src"><a href="https://openai.com/index/introducing-gpt-6-3-astra" rel="noopener">OpenAI: Introducing GPT-6.3 Astra</a></p>
-      </article>
-
-      <article class="item">
-        <span class="chip">OpenAI / Mozilla</span>
-        <h3>Mozilla found 146 Firefox bugs, 17 of them high-severity, in about three weeks with an agent pipeline built on GPT-6 Cyber</h3>
-        <p>In a case study published on 11 December, OpenAI describes how Mozilla built an agentic workflow around GPT-6 Cyber and a thin Python wrapper over the Codex SDK to inspect current Firefox code. Each target goes to an agent in its own virtual machine with Mozilla&#x27;s fuzzing tools; a finding must pass a deterministic check, such as a test case that crashes Firefox, and then a second agent&#x27;s review before a browser engineer writes and another engineer reviews the final patch. In about three weeks the pipeline found 146 bugs, 17 of them high-severity. A separate variant scan built from 198 high-severity bugs fixed in 2023 found 14 new bugs, three of them high-severity. Mozilla&#x27;s Brian Grinstead says the security programme is finding, and fixing, roughly eight times as many bugs as in 2025.</p>
-        <p class="src"><a href="https://openai.com/business/customer-stories/mozilla-firefox-security" rel="noopener">OpenAI: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</a></p>
-      </article>
-
-      <article class="item">
         <span class="chip">Google DeepMind</span>
-        <h3>Google DeepMind releases AlphaFold Kinome and more than 150 million predictions of which kinase switches which protein on or off</h3>
-        <p>Google DeepMind introduced AlphaFold Kinome on 10 December, a model built on AlphaFold 3 that predicts which kinases attach phosphate tags to which sites on full-length proteins. DeepMind says that for more than 95% of known phosphate sites, scientists do not know which kinase is responsible. Tested against all 372 active human serine and threonine kinases, the model typically ranks a known kinase in its top 12 candidates, against the top 33 for wet-lab peptide screens, and it flags low-confidence sites rather than guessing. Trained only on human and mouse data, it placed the true kinase at a median rank of 4 among 109 kinases in fission yeast, and Sir Paul Nurse&#x27;s lab at the Francis Crick Institute confirmed some new predictions in live cells. With EMBL-EBI, DeepMind is putting more than 150 million predictions across six species into the AlphaFold Database.</p>
-        <p class="src"><a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" rel="noopener">Google DeepMind: AlphaFold Kinome: Mapping the internal wiring of the cell</a></p>
-      </article>
-
-      <article class="item">
-        <span class="chip">Google</span>
-        <h3>Google launches Gemini Transcribe Live 1 and Gemini Transcribe 1, speech-to-text models for phone calls and recordings up to eight hours long</h3>
-        <p>Google released two speech-to-text models on 10 December, available in Google AI Studio and the Gemini API. Gemini Transcribe Live 1 streams in 88 languages and is built for voice agents and noisy 8 kHz phone lines; Gemini Transcribe 1 handles pre-recorded audio of up to eight hours in 93 languages, with word-level timestamps and separation of up to eight speakers on recordings under 15 minutes. Both accept up to 1,000 custom terms, such as drug names or ticker symbols. Google reports a 2.6% streaming word error rate for the live model on Artificial Analysis and 2.2% for the batch model, down from 2.6% for its predecessor, which it also beats by about 30% on speed. The models are rolling out in the Gemini app and on YouTube.</p>
-        <p class="src"><a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/" rel="noopener">Google: Accurate, robust transcription for real-world audio</a></p>
-      </article>
-
-      <article class="item">
-        <span class="chip">Google</span>
-        <h3>Google&#x27;s SynthID Detector now also reads C2PA Content Credentials, and Google Cloud makes its Verify AI API generally available for images</h3>
-        <p>Google said on 10 December that SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials as well as for its imperceptible SynthID watermarks. The watermarks it can detect come from Google and from partners including OpenAI, NVIDIA, Kakao, Apple and HeyGen, which Google names as a new partner. On the same day Google Cloud made the Verify AI API generally available for images, combining C2PA credentials and broader AI image detection in one API.</p>
-        <p class="src"><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" rel="noopener">Google: New updates to SynthID Detector</a></p>
+        <h3>Google DeepMind&#x27;s CANOS-PST and CANOS-Switch models find ways to route power around grid bottlenecks in milliseconds, in simulation</h3>
+        <p>Google DeepMind introduced two machine learning models on 11 December, CANOS-PST and CANOS-Switch, that suggest settings for phase-shifting transformers and substation switches to move power off overloaded lines instead of adjusting power plant output. Both pair a graph neural network with an embedded differentiable power flow solver and were tested on synthetic networks modelled on US transmission grids and data from the ARPA-E Grid Optimization Competition. On a network with more than a thousand substations and 29 phase-shifting transformers, CANOS-PST cut total line overloads by 31%, matching a traditional optimiser but 2–3 orders of magnitude faster; CANOS-Switch cut overloads by 21% on a network with 15 switches, against 10% for a fast approximate solver and 20% for a slower accurate one. DeepMind cites US congestion costs above $17 billion in 2025 and European congestion management at an estimated €8.9 billion in 2024. It says neither model is ready for control rooms and both still need rigorous offline testing by domain experts.</p>
+        <p class="src"><a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/" rel="noopener">Google DeepMind: Easing power grid congestion</a></p>
       </article>
 
       <article class="item">
         <span class="chip">Hugging Face</span>
-        <h3>Hugging Face tests when it pays to let AI agents talk: a shared message board beat majority voting by 10 of 60 questions at the same token budget</h3>
-        <p>In the second part of a series on building agent swarms, published on 11 December, Hugging Face&#x27;s Ben Burtenshaw and Kashif Rasul ran four copies of a 4-billion-parameter Qwen3 model on a laptop against 60 HiddenBench questions. They compared one agent with the whole token budget, a majority vote of four independent agents, and a team of four that could post facts to a shared board before voting. When the clues were split between agents, the board beat the vote by 10 questions, 16.7 percentage points, with a 95% interval of +3.3 to +30.0. Even when every agent had all the clues, the team solved 29 questions against 18 for the vote. All 7,200 model calls completed; the authors next want to test whether training on successful team conversations improves coordination.</p>
-        <p class="src"><a href="https://huggingface.co/blog/training-swarms-part-2" rel="noopener">Hugging Face: Swarms, Solos, Messageboards, and Artifactory</a></p>
+        <h3>Hugging Face releases hf-s3ream, an open-source tool that copied more than 1,000 TiB from Amazon S3 in under six hours</h3>
+        <p>Hugging Face released hf-s3ream on 11 December, an open-source tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket using many parallel HF Jobs, billed by the minute, so the data never passes through the user&#x27;s own machine or network. It can be started from the hf command-line tool (version 2.4 or later) as an extension, or from a web page on a Hugging Face Space that shows a live graph of progress and cost. Before copying, a dry-run job estimates time and cost; afterwards a planner job compares file counts, bytes, names and sizes against the plan, though not file contents. Writes go through Xet, the Hub&#x27;s storage system, which uploads only chunks it does not already hold, so restarted copies do not resend data. In Hugging Face&#x27;s largest test it copied more than 1,000 TiB across 11.7 million files in under six hours, for less than $1 of Jobs per TiB.</p>
+        <p class="src"><a href="https://huggingface.co/blog/hf-s3ream" rel="noopener">Hugging Face: Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</a></p>
+      </article>
+
+      <article class="item">
+        <span class="chip">NVIDIA</span>
+        <h3>NVIDIA shows developers building Omniverse and Isaac Sim simulations with frontier-model agents in days, for $20–40 of rented GPU time</h3>
+        <p>In a 10 December post, NVIDIA described developers directing AI agents built on frontier models to assemble simulations with its Omniverse libraries. Software developer Sparsha Srinath built &#x27;Quack Café&#x27;, a chain-reaction contraption in a virtual kitchen, using GPT-6 Astra through Codex in about five days, spending roughly $40 for 22 hours on an NVIDIA L40S GPU through NVIDIA Brev. Michael LaFleche of PTC&#x27;s Onshape team had an agent generate CAD for a robot-arm amusement ride carrying two riders, with Claude-generated scripts setting up physics; simulation checks in MuJoCo and Isaac Sim led him to cut peak rider acceleration from about 2g to 1g, in about three days and for about $20 of rented compute. Falkor, a KONGSBERG company, uses GPT-6 Astra with Omniverse libraries on RTX PRO 6000 GPUs on Microsoft Azure to turn engineering data into facility-scale digital twins.</p>
+        <p class="src"><a href="https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/" rel="noopener">NVIDIA: How Developers Turn Ideas Into Simulations With Frontier AI Agents</a></p>
+      </article>
+
+      <article class="item">
+        <span class="chip">OpenAI</span>
+        <h3>OpenAI publishes safety resources for human rights defenders and says it is building a channel for them to report problems</h3>
+        <p>On Human Rights Day, 10 December, OpenAI published a page of resources for human rights defenders who choose to use its tools, covering available data protections, choices about data and ways to raise a concern. It says it is developing a pathway for defenders to bring forward issues specific to their work, and is convening regional roundtables with defenders and practitioners, explicitly including critics of AI and of OpenAI. The page points to its Trusted Access for Cyber programme, which gives approved teams advanced capabilities for defensive work such as finding vulnerabilities, with restrictions on use. OpenAI notes its threat reports document misuse of its models against critics, including a case reported in June of accounts generating content to harass Chinese dissidents. It cites Reclamo AI, built with the New York Legal Assistance Group, which helps immigrant workers understand wage theft in their own language.</p>
+        <p class="src"><a href="https://openai.com/index/honoring-human-rights-defenders" rel="noopener">OpenAI: Honoring human rights defenders</a></p>
+      </article>
+
+      <article class="item">
+        <span class="chip">Google</span>
+        <h3>Google signs a multi-year partnership with the American Farm Bureau Federation, with up to $200,000 in Cloud credits per startup finalist</h3>
+        <p>Google announced a multi-year partnership with the American Farm Bureau Federation on 10 December, working with its state and county farm bureaus on four initiatives. Finalists of the AFBF Ag Innovation Challenge, a national competition for rural startups, will get funding, engineering mentorship and up to $200,000 each in Google Cloud credits. AFBF staff and member families get no-cost access to the Google AI Professional Certificate, and Google says it is setting up dedicated internal resources to take feedback from farm bureaus about its local operations and technology. The post cites smart-irrigation work with Arable and N-Drip that it says will save more than 500 million gallons of water a year, and month-ahead planting forecasts delivered to 38 million farmers.</p>
+        <p class="src"><a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/" rel="noopener">Google: Our work with the Farm Bureau to support U.S. farmers</a></p>
+      </article>
+
+      <article class="item">
+        <span class="chip">Google</span>
+        <h3>Google&#x27;s Playground, which turns a text description into a browser game, expands from the US to more than 30 countries</h3>
+        <p>Google said on 10 December that Playground, launched in the US in October, is expanding to more than 30 new countries, including India, Canada, Argentina, Chile, Switzerland and South Africa, with support for more than 40 languages. Users describe a game in plain language and Playground builds it without any code being written by the user. Finished games can be shared by link, ranked on leaderboards or published to a community feed called Explore. It runs entirely in the browser, on mobile and desktop.</p>
+        <p class="src"><a href="https://blog.google/innovation-and-ai/technology/ai/playground-expansion/" rel="noopener">Google: Playground is expanding to more countries and languages</a></p>
       </article>
     </div>
   </section>
@@ -269,38 +269,38 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
     </div>
     <div class="voices">
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/emollick.bsky.social/post/3n4h4mzhbt22n"><p>“There is already a degree of &quot;soft nationalization&quot; occurring, since the only active regulatory power right now for controlling AI is the national security apparatus.”</p></blockquote>
-        <figcaption><strong>Ethan Mollick</strong><span>Professor, Wharton School</span><span class="kind">post</span><a href="https://bsky.app/profile/emollick.bsky.social/post/3n4h4mzhbt22n" rel="noopener">Bluesky · 12 Dec →</a></figcaption>
+        <blockquote cite="https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n"><p>“So the Overhang between what the current models can do as of today &amp; how long it will be until that full capability is actually exploited in the economy has to be over a decade right now”</p></blockquote>
+        <figcaption><strong>Ethan Mollick</strong><span>Professor, Wharton School</span><span class="kind">post</span><a href="https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n" rel="noopener">Bluesky · 12 Dec →</a></figcaption>
         
       </figure>
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/natolambert.bsky.social/post/3n4gepto56s2e"><p>“Feels like I’m going to have to spend a lot of energy on policy and time in dc in 2027. Will be worth it. The path forward for open models is about innovation, safety, power diffusion, and many more very American ideals.”</p></blockquote>
-        <figcaption><strong>Nathan Lambert</strong><span>Researcher, Ai2; author of Interconnects</span><span class="kind">post</span><a href="https://bsky.app/profile/natolambert.bsky.social/post/3n4gepto56s2e" rel="noopener">Bluesky · 11 Dec →</a></figcaption>
-        <p class="note">Posted as open-model developers argue over the TRACE Act, a bill introduced in the US House on 9 December.</p>
+        <blockquote cite="https://bsky.app/profile/alexhanna.bsky.social/post/3n4iyh53rj222"><p>“That depends if the technology is actually creating value and is not a accruing to only the AI labs and industry. And the evidence of that is scant. Productivity gains outside of the tech industry have been effectively flat.”</p></blockquote>
+        <figcaption><strong>Alex Hanna</strong><span>Director of Research, DAIR</span><span class="kind">post</span><a href="https://bsky.app/profile/alexhanna.bsky.social/post/3n4iyh53rj222" rel="noopener">Bluesky · 12 Dec →</a></figcaption>
+        <p class="note">Posted in a thread on how the value created by AI will be divided between labs, companies and workers.</p>
       </figure>
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/abeba.blacksky.app/post/3n4frmnhhzc2b"><p>“framing genai refusal as incurious and anti-intellectual is disingenuous, tired, and intellectually lazy”</p></blockquote>
-        <figcaption><strong>Abeba Birhane</strong><span>Cognitive scientist, AI accountability researcher</span><span class="kind">post</span><a href="https://bsky.app/profile/abeba.blacksky.app/post/3n4frmnhhzc2b" rel="noopener">Bluesky · 11 Dec →</a></figcaption>
-        <p class="note">Part of a Bluesky argument over whether refusing to use generative AI is anti-intellectual.</p>
-      </figure>
-      <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/epochai.bsky.social/post/3n4fw6j4upe2g"><p>“Could OpenAI and Anthropic reach $1 trillion in annualized revenue by the end of 2027? Since early 2024, their combined revenue has grown ~10% per month outside two surges of faster growth, each after new capabilities unlocked new use cases.”</p></blockquote>
-        <figcaption><strong>Epoch AI</strong><span>AI research institute</span><span class="kind">post</span><a href="https://bsky.app/profile/epochai.bsky.social/post/3n4fw6j4upe2g" rel="noopener">Bluesky · 11 Dec →</a></figcaption>
+        <blockquote cite="https://bsky.app/profile/epochai.bsky.social/post/3n4gistvk542l"><p>“Anthropic’s open roles across biosecurity, healthcare, and life sciences rose from 10 in March to 37 in early December, surpassing OpenAI’s count in July. Life sciences drove most of the increase, growing from 4 postings to 25.”</p></blockquote>
+        <figcaption><strong>Epoch AI</strong><span>AI research institute</span><span class="kind">post</span><a href="https://bsky.app/profile/epochai.bsky.social/post/3n4gistvk542l" rel="noopener">Bluesky · 11 Dec →</a></figcaption>
         
       </figure>
       <figure class="voice">
-        <blockquote cite="https://www.transformernews.ai/p/california-state-ai-bills-have-federal-sb-27-antrhopic-risk-update-lutnick-bessent-bonta"><p>“A flurry of new bills in California this week shows how serious the state is about regulating AI. It also shows why getting a federal deal on AI is going to be so hard.”</p></blockquote>
-        <figcaption><strong>Shakeel Hashim, Veronica Irwin and Celia Ford</strong><span>Transformer</span><span class="kind">essay</span><a href="https://www.transformernews.ai/p/california-state-ai-bills-have-federal-sb-27-antrhopic-risk-update-lutnick-bessent-bonta" rel="noopener">Transformer · 11 Dec →</a></figcaption>
+        <blockquote cite="https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"><p>“The post-midterms political landscape and the state of the capital markets have led us to slightly revisit our forecast for the next few years, but 2027 is still the year datacenter construction activity inflects.”</p></blockquote>
+        <figcaption><strong>Dylan Patel</strong><span>Founder, SemiAnalysis</span><span class="kind">essay</span><a href="https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to" rel="noopener">SemiAnalysis · 12 Dec →</a></figcaption>
+        <p class="note">From &#x27;Is the US Running Out of People to Build Datacenters?&#x27;, written with Nicolas Bontigui and Jeremie Eliahou Ontiveros; it puts US critical IT capacity at 39 GW at the end of 2025, rising to 269 GW by 2030.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://bsky.app/profile/404media.co/post/3n4jialepbl2i"><p>“A number of AI video generators, mostly released by Chinese companies, lack the most basic guardrails that prevent people from generating nonconsensual nudity and pornography, and are already widely used for that exact purpose.”</p></blockquote>
+        <figcaption><strong>404 Media</strong><span>Independent tech newsroom</span><span class="kind">report</span><a href="https://bsky.app/profile/404media.co/post/3n4jialepbl2i" rel="noopener">Bluesky · 13 Dec →</a> <a href="https://www.404media.co/chinese-ai-video-generators-unleash-a-flood-of-new-nonconsensual-porn-3/" rel="noopener">404 Media: Chinese AI Video Generators Unleash a Flood of New Nonconsensual Porn →</a></figcaption>
         
       </figure>
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/nature.com/post/3n4f2kv4wo52b"><p>“At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on the most powerful forms of the technology they helped to create, says reporter Elizabeth Gibney”</p></blockquote>
-        <figcaption><strong>Nature</strong><span>Science journal, on reporting by Elizabeth Gibney</span><span class="kind">post</span><a href="https://bsky.app/profile/nature.com/post/3n4f2kv4wo52b" rel="noopener">Bluesky · 11 Dec →</a></figcaption>
-        
+        <blockquote cite="https://bsky.app/profile/theverge.com/post/3n4igz3jl3i2x"><p>“The company says a single ChatGPT query uses a drop of water, but this per-prompt math is hiding the real strain on communities.”</p></blockquote>
+        <figcaption><strong>The Verge</strong><span>Technology news site</span><span class="kind">report</span><a href="https://bsky.app/profile/theverge.com/post/3n4igz3jl3i2x" rel="noopener">Bluesky · 12 Dec →</a> <a href="https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures" rel="noopener">The Verge: OpenAI’s new water and power numbers are missing the big picture →</a></figcaption>
+        <p class="note">On the water and electricity figures OpenAI published earlier this week.</p>
       </figure>
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/davelee.me/post/3n4fosrvzgc2s"><p>“I was just sent a press release direct from a Claude agent. The PR couldn&#x27;t even be bothered to copy, paste and hit send. Wonder if the client knows the value for money it&#x27;s getting.”</p></blockquote>
-        <figcaption><strong>Dave Lee</strong><span>Columnist, Bloomberg Opinion</span><span class="kind">post</span><a href="https://bsky.app/profile/davelee.me/post/3n4fosrvzgc2s" rel="noopener">Bluesky · 11 Dec →</a></figcaption>
+        <blockquote cite="https://bsky.app/profile/garrisonlovely.bsky.social/post/3n4g2ooo4ur2d"><p>“I was despondent about the chances of a mass movement to be enough to actually stop the AI arms race. But then I learned about the Nuclear Freeze, a grassroots movement that ended the last arms race.”</p></blockquote>
+        <figcaption><strong>Garrison Lovely</strong><span>Journalist and author</span><span class="kind">post</span><a href="https://bsky.app/profile/garrisonlovely.bsky.social/post/3n4g2ooo4ur2d" rel="noopener">Bluesky · 11 Dec →</a> <a href="https://www.obsolete.pub/p/nuclear-freeze-movement-ai" rel="noopener">Obsolete: the Nuclear Freeze movement and AI →</a></figcaption>
         
       </figure>
     </div>
@@ -309,15 +309,15 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 
   <section id="share">
     <div class="share">
-      <a href="/social/2026-12-12/feed.png"><img src="/social/2026-12-12/feed.png" alt="Today in SI card, 12 December 2026" width="1080" height="1350" loading="lazy"></a>
+      <a href="/social/2026-12-13/feed.png"><img src="/social/2026-12-13/feed.png" alt="Today in SI card, 13 December 2026" width="1080" height="1350" loading="lazy"></a>
       <div>
         <h2>Share today's briefing</h2>
         <p class="muted">Each edition has its own link and card. Pass it on; the card is free to reuse with a link back.</p>
         <div class="btns">
-          <a class="btn si" href="https://twitter.com/intent/tweet?text=Today%20in%20SI%2C%2012%20December%202026%3A%20OpenAI%20releases%20GPT-6.3%20Astra%2C%20which%20takes%20audio%20and%20video%20directly%20and%20adds%20a%20%27persistent%20mode%27%20that%20can%20work%20on%20one%20task%20for%20more%20than%20a%20day%3B%20Mozilla%20found%20146%20Firefox%20bugs%2C%2017%20of%20them%20high-severity%2C%20in%20about%20three%20weeks%20with%20an%20agent%20pipeline%20built%20on%20GPT-6%20Cyber%20%E2%80%94%20every%20line%20sourced.&amp;url=https%3A//welcome-to.si/editions/2026-12-12/" rel="noopener">Post on X</a>
-          <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//welcome-to.si/editions/2026-12-12/" rel="noopener">LinkedIn</a>
-          <a class="btn" href="https://wa.me/?text=Today%20in%20SI%2C%2012%20December%202026%3A%20OpenAI%20releases%20GPT-6.3%20Astra%2C%20which%20takes%20audio%20and%20video%20directly%20and%20adds%20a%20%27persistent%20mode%27%20that%20can%20work%20on%20one%20task%20for%20more%20than%20a%20day%3B%20Mozilla%20found%20146%20Firefox%20bugs%2C%2017%20of%20them%20high-severity%2C%20in%20about%20three%20weeks%20with%20an%20agent%20pipeline%20built%20on%20GPT-6%20Cyber%20%E2%80%94%20every%20line%20sourced.%20https%3A//welcome-to.si/editions/2026-12-12/" rel="noopener">WhatsApp</a>
-          <button class="btn" type="button" data-copy="Today in SI, 12 December 2026: OpenAI releases GPT-6.3 Astra, which takes audio and video directly and adds a &#x27;persistent mode&#x27; that can work on one task for more than a day; Mozilla found 146 Firefox bugs, 17 of them high-severity, in about three weeks with an agent pipeline built on GPT-6 Cyber — every line sourced. https://welcome-to.si/editions/2026-12-12/">Copy text</button>
+          <a class="btn si" href="https://twitter.com/intent/tweet?text=Today%20in%20SI%2C%2013%20December%202026%3A%20Google%20DeepMind%27s%20CANOS-PST%20and%20CANOS-Switch%20models%20find%20ways%20to%20route%20power%20around%20grid%20bottlenecks%20in%20milliseconds%2C%20in%20simulation%3B%20Hugging%20Face%20releases%20hf-s3ream%2C%20an%20open-source%20tool%20that%20copied%20more%20than%201%2C000%20TiB%20from%20Amazon%20S3%20in%20under%20six%20hours%20%E2%80%94%20every%20line%20sourced.&amp;url=https%3A//welcome-to.si/editions/2026-12-13/" rel="noopener">Post on X</a>
+          <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//welcome-to.si/editions/2026-12-13/" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://wa.me/?text=Today%20in%20SI%2C%2013%20December%202026%3A%20Google%20DeepMind%27s%20CANOS-PST%20and%20CANOS-Switch%20models%20find%20ways%20to%20route%20power%20around%20grid%20bottlenecks%20in%20milliseconds%2C%20in%20simulation%3B%20Hugging%20Face%20releases%20hf-s3ream%2C%20an%20open-source%20tool%20that%20copied%20more%20than%201%2C000%20TiB%20from%20Amazon%20S3%20in%20under%20six%20hours%20%E2%80%94%20every%20line%20sourced.%20https%3A//welcome-to.si/editions/2026-12-13/" rel="noopener">WhatsApp</a>
+          <button class="btn" type="button" data-copy="Today in SI, 13 December 2026: Google DeepMind&#x27;s CANOS-PST and CANOS-Switch models find ways to route power around grid bottlenecks in milliseconds, in simulation; Hugging Face releases hf-s3ream, an open-source tool that copied more than 1,000 TiB from Amazon S3 in under six hours — every line sourced. https://welcome-to.si/editions/2026-12-13/">Copy text</button>
         </div>
       </div>
     </div>

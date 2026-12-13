@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-13",
+  "title": "Today in SI, Sunday, 13 December 2026",
+  "summary": "Google DeepMind's CANOS-PST and CANOS-Switch models find ways to route power around grid bottlenecks in milliseconds, in simulation; Hugging Face releases hf-s3ream, an open-source tool that copied more than 1,000 TiB from Amazon S3 in under six hours; NVIDIA shows developers building Omniverse and Isaac Sim simulations with frontier-model agents in days, for $20–40 of rented GPU time",
+  "url": "https://welcome-to.si/editions/2026-12-13/",
+  "description": "Today in SI, Sunday, 13 December 2026.\n\n• Google DeepMind: Google DeepMind's CANOS-PST and CANOS-Switch models find ways to route power around grid bottlenecks in milliseconds, in simulation\n• Hugging Face: Hugging Face releases hf-s3ream, an open-source tool that copied more than 1,000 TiB from Amazon S3 in under six hours\n• NVIDIA: NVIDIA shows developers building Omniverse and Isaac Sim simulations with frontier-model agents in days, for $20–40 of rented GPU time\n• OpenAI: OpenAI publishes safety resources for human rights defenders and says it is building a channel for them to report problems\n• Google: Google signs a multi-year partnership with the American Farm Bureau Federation, with up to $200,000 in Cloud credits per startup finalist\n• Google: Google's Playground, which turns a text description into a browser game, expands from the US to more than 30 countries\n\nNumber of the day: 1,000 TiB – copied from Amazon S3 to Hugging Face in under six hours by the new open-source hf-s3ream tool in its largest test, across 11.7 million files, for less than $1 of Jobs per TiB\n\nSix items a day, every line linked to the organisation that said it. Scoreboard of who actually says \"SI\": https://welcome-to.si/editions/2026-12-13/",
+  "image": "https://welcome-to.si/social/2026-12-13/wide.png"
+ },
+ {
   "date": "2026-12-12",
   "title": "Today in SI, Saturday, 12 December 2026",
   "summary": "OpenAI releases GPT-6.3 Astra, which takes audio and video directly and adds a 'persistent mode' that can work on one task for more than a day; Mozilla found 146 Firefox bugs, 17 of them high-severity, in about three weeks with an agent pipeline built on GPT-6 Cyber; Google DeepMind releases AlphaFold Kinome and more than 150 million predictions of which kinase switches which protein on or off",
