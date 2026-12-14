@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-14",
+  "title": "Today in SI, Monday, 14 December 2026",
+  "summary": "Microsoft's Brad Smith asks Congress for comprehensive AI safety law in the first half of 2027, including government tests that could halt a frontier model's release; OpenAI and Mazda use GPT-6 Astra agents to redesign car parts in simulation; agent teams cut estimated CX-5 drag by 9.3%; Run logs from the EU AI Office's harmful manipulation tests on GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash are now open on Hugging Face",
+  "url": "https://welcome-to.si/editions/2026-12-14/",
+  "description": "Today in SI, Monday, 14 December 2026.\n\n• Microsoft: Microsoft's Brad Smith asks Congress for comprehensive AI safety law in the first half of 2027, including government tests that could halt a frontier model's release\n• OpenAI: OpenAI and Mazda use GPT-6 Astra agents to redesign car parts in simulation; agent teams cut estimated CX-5 drag by 9.3%\n• Hugging Face: Run logs from the EU AI Office's harmful manipulation tests on GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash are now open on Hugging Face\n• Google: Google Research and South Africa's Presidency start a two-year project to build Policy Compass, an AI research assistant for policymakers\n• Hugging Face: Hugging Face moves Git, Spaces and Jobs SSH to post-quantum keys, citing the Anthropic–OpenAI cryptography warning\n\nNumber of the day: 9.3% – lower estimated drag for a 2017 Mazda CX-5 redesigned by four teams of four AI agents working together in simulation, according to OpenAI\n\nSix items a day, every line linked to the organisation that said it. Scoreboard of who actually says \"SI\": https://welcome-to.si/editions/2026-12-14/",
+  "image": "https://welcome-to.si/social/2026-12-14/wide.png"
+ },
+ {
   "date": "2026-12-13",
   "title": "Today in SI, Sunday, 13 December 2026",
   "summary": "Google DeepMind's CANOS-PST and CANOS-Switch models find ways to route power around grid bottlenecks in milliseconds, in simulation; Hugging Face releases hf-s3ream, an open-source tool that copied more than 1,000 TiB from Amazon S3 in under six hours; NVIDIA shows developers building Omniverse and Isaac Sim simulations with frontier-model agents in days, for $20–40 of rented GPU time",

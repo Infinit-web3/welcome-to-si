@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Welcome to SI</title>
-<meta name="description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Sunday, 13 December 2026: Google DeepMind&#x27;s CANOS-PST and CANOS-Switch models find ways to route power around grid bottlenecks in milliseconds, in simulation; Hugging Face releases hf-s3ream, an open-source tool that copied more than 1,000 TiB from Amazon S3 in under six hours.">
+<meta name="description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Monday, 14 December 2026: Microsoft&#x27;s Brad Smith asks Congress for comprehensive AI safety law in the first half of 2027, including government tests that could halt a frontier model&#x27;s release; OpenAI and Mazda use GPT-6 Astra agents to redesign car parts in simulation; agent teams cut estimated CX-5 drag by 9.3%.">
 <link rel="canonical" href="https://welcome-to.si/">
 <link rel="alternate" type="application/rss+xml" title="Welcome to SI" href="https://welcome-to.si/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Welcome to SI">
 <meta property="og:title" content="Welcome to SI">
-<meta property="og:description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Sunday, 13 December 2026: Google DeepMind&#x27;s CANOS-PST and CANOS-Switch models find ways to route power around grid bottlenecks in milliseconds, in simulation; Hugging Face releases hf-s3ream, an open-source tool that copied more than 1,000 TiB from Amazon S3 in under six hours.">
+<meta property="og:description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Monday, 14 December 2026: Microsoft&#x27;s Brad Smith asks Congress for comprehensive AI safety law in the first half of 2027, including government tests that could halt a frontier model&#x27;s release; OpenAI and Mazda use GPT-6 Astra agents to redesign car parts in simulation; agent teams cut estimated CX-5 drag by 9.3%.">
 <meta property="og:url" content="https://welcome-to.si/">
-<meta property="og:image" content="https://welcome-to.si/social/2026-12-13/wide.png">
+<meta property="og:image" content="https://welcome-to.si/social/2026-12-14/wide.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1420'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='30' fill='%23ffd400'%3ESI%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#0e1420">
@@ -193,9 +193,9 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 </header>
 <div class="wrap hero"><div class="num">
       <span class="kicker">Number of the day</span>
-      <div class="value">1,000 TiB</div>
-      <p class="label">copied from Amazon S3 to Hugging Face in under six hours by the new open-source hf-s3ream tool in its largest test, across 11.7 million files, for less than $1 of Jobs per TiB</p>
-      <p class="src muted">Source: <a href="https://huggingface.co/blog/hf-s3ream" rel="noopener">Hugging Face: Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</a></p>
+      <div class="value">9.3%</div>
+      <p class="label">lower estimated drag for a 2017 Mazda CX-5 redesigned by four teams of four AI agents working together in simulation, according to OpenAI</p>
+      <p class="src muted">Source: <a href="https://openai.com/index/mazda-openai-automotive-design-astra" rel="noopener">OpenAI: How Mazda and OpenAI are rethinking automotive design with Astra</a></p>
     </div>
 <div class="meter">
       <span class="kicker">SI-o-meter · who says "SI"</span>
@@ -209,55 +209,48 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
   <section id="today">
     <div class="sec-head">
       <div class="dateline">
-        <span class="stamp">Sunday, 13 December 2026</span>
-        <span>Updated <strong>13 Dec 2026, 06:07 CET</strong></span>
+        <span class="stamp">Monday, 14 December 2026</span>
+        <span>Updated <strong>14 Dec 2026, 06:06 CET</strong></span>
         <span>Sources: 9 labs, 41 posts, 7 voices</span>
-        <a href="https://welcome-to.si/editions/2026-12-13/">Permanent link</a>
+        <a href="https://welcome-to.si/editions/2026-12-14/">Permanent link</a>
       </div>
       <h2>Today in SI</h2>
       <p class="muted">Written from the primary sources linked below. Nothing here is a rewrite of someone else&#x27;s rewrite.</p>
     </div>
     <div class="briefing">
       <article class="item">
-        <span class="chip">Google DeepMind</span>
-        <h3>Google DeepMind&#x27;s CANOS-PST and CANOS-Switch models find ways to route power around grid bottlenecks in milliseconds, in simulation</h3>
-        <p>Google DeepMind introduced two machine learning models on 11 December, CANOS-PST and CANOS-Switch, that suggest settings for phase-shifting transformers and substation switches to move power off overloaded lines instead of adjusting power plant output. Both pair a graph neural network with an embedded differentiable power flow solver and were tested on synthetic networks modelled on US transmission grids and data from the ARPA-E Grid Optimization Competition. On a network with more than a thousand substations and 29 phase-shifting transformers, CANOS-PST cut total line overloads by 31%, matching a traditional optimiser but 2–3 orders of magnitude faster; CANOS-Switch cut overloads by 21% on a network with 15 switches, against 10% for a fast approximate solver and 20% for a slower accurate one. DeepMind cites US congestion costs above $17 billion in 2025 and European congestion management at an estimated €8.9 billion in 2024. It says neither model is ready for control rooms and both still need rigorous offline testing by domain experts.</p>
-        <p class="src"><a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/" rel="noopener">Google DeepMind: Easing power grid congestion</a></p>
-      </article>
-
-      <article class="item">
-        <span class="chip">Hugging Face</span>
-        <h3>Hugging Face releases hf-s3ream, an open-source tool that copied more than 1,000 TiB from Amazon S3 in under six hours</h3>
-        <p>Hugging Face released hf-s3ream on 11 December, an open-source tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket using many parallel HF Jobs, billed by the minute, so the data never passes through the user&#x27;s own machine or network. It can be started from the hf command-line tool (version 2.4 or later) as an extension, or from a web page on a Hugging Face Space that shows a live graph of progress and cost. Before copying, a dry-run job estimates time and cost; afterwards a planner job compares file counts, bytes, names and sizes against the plan, though not file contents. Writes go through Xet, the Hub&#x27;s storage system, which uploads only chunks it does not already hold, so restarted copies do not resend data. In Hugging Face&#x27;s largest test it copied more than 1,000 TiB across 11.7 million files in under six hours, for less than $1 of Jobs per TiB.</p>
-        <p class="src"><a href="https://huggingface.co/blog/hf-s3ream" rel="noopener">Hugging Face: Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</a></p>
-      </article>
-
-      <article class="item">
-        <span class="chip">NVIDIA</span>
-        <h3>NVIDIA shows developers building Omniverse and Isaac Sim simulations with frontier-model agents in days, for $20–40 of rented GPU time</h3>
-        <p>In a 10 December post, NVIDIA described developers directing AI agents built on frontier models to assemble simulations with its Omniverse libraries. Software developer Sparsha Srinath built &#x27;Quack Café&#x27;, a chain-reaction contraption in a virtual kitchen, using GPT-6 Astra through Codex in about five days, spending roughly $40 for 22 hours on an NVIDIA L40S GPU through NVIDIA Brev. Michael LaFleche of PTC&#x27;s Onshape team had an agent generate CAD for a robot-arm amusement ride carrying two riders, with Claude-generated scripts setting up physics; simulation checks in MuJoCo and Isaac Sim led him to cut peak rider acceleration from about 2g to 1g, in about three days and for about $20 of rented compute. Falkor, a KONGSBERG company, uses GPT-6 Astra with Omniverse libraries on RTX PRO 6000 GPUs on Microsoft Azure to turn engineering data into facility-scale digital twins.</p>
-        <p class="src"><a href="https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/" rel="noopener">NVIDIA: How Developers Turn Ideas Into Simulations With Frontier AI Agents</a></p>
+        <span class="chip">Microsoft</span>
+        <h3>Microsoft&#x27;s Brad Smith asks Congress for comprehensive AI safety law in the first half of 2027, including government tests that could halt a frontier model&#x27;s release</h3>
+        <p>In a post on 8 December, Microsoft President and Vice Chair Brad Smith published a white paper and convened leaders in Washington, D.C., asking Congress to pass comprehensive AI safety legislation on a bipartisan basis in the first half of 2027. Microsoft proposes five steps: legal limits on the most dangerous AI capabilities, safety regulation with government evaluations of advanced frontier models, a requirement that cloud providers know the customers accessing AI models, resilience and response capabilities for AI incidents, and stronger international collaboration. It wants explicit legal authority for the government to halt or delay the release of a model judged too dangerous, applied only at the &#x27;true frontier&#x27; and not to open-weight models. It says private parties should be barred from deploying AI applications designed to break encryption, and that autonomous recursive self-improvement without meaningful human oversight should be put off limits. The cloud know-your-customer proposal is modelled on the rules banks adopted against terrorist financing after the September 11 attacks.</p>
+        <p class="src"><a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" rel="noopener">Microsoft: AI safety can&#x27;t wait</a></p>
       </article>
 
       <article class="item">
         <span class="chip">OpenAI</span>
-        <h3>OpenAI publishes safety resources for human rights defenders and says it is building a channel for them to report problems</h3>
-        <p>On Human Rights Day, 10 December, OpenAI published a page of resources for human rights defenders who choose to use its tools, covering available data protections, choices about data and ways to raise a concern. It says it is developing a pathway for defenders to bring forward issues specific to their work, and is convening regional roundtables with defenders and practitioners, explicitly including critics of AI and of OpenAI. The page points to its Trusted Access for Cyber programme, which gives approved teams advanced capabilities for defensive work such as finding vulnerabilities, with restrictions on use. OpenAI notes its threat reports document misuse of its models against critics, including a case reported in June of accounts generating content to harass Chinese dissidents. It cites Reclamo AI, built with the New York Legal Assistance Group, which helps immigrant workers understand wage theft in their own language.</p>
-        <p class="src"><a href="https://openai.com/index/honoring-human-rights-defenders" rel="noopener">OpenAI: Honoring human rights defenders</a></p>
+        <h3>OpenAI and Mazda use GPT-6 Astra agents to redesign car parts in simulation; agent teams cut estimated CX-5 drag by 9.3%</h3>
+        <p>OpenAI described on 9 December how its forward deployed engineers worked with Mazda&#x27;s crash safety and aerodynamics teams, with GPT-6 Astra running Siemens NX, HyperMesh and crash simulations through Codex skills. After dozens of iterations, Astra found a crash can design that in simulation absorbed nearly twice as much energy as the rectangular starting blank while weighing less and passing on the same peak force. In about 24 hours it tested dozens of shapes for the panel between grille and bonnet and found one with a 12.8% lower local pressure deficit, though Mazda&#x27;s whole-car simulations showed total drag rose because of effects at the rear. Four teams of four agents, running an internal OpenAI model, then reshaped a 2017 Mazda CX-5 together and reached a design with an estimated 9.3% lower drag in an OpenFOAM simulation. On the open DrivAerML dataset, a surrogate model Astra built from 400 cars predicted drag with 0.95% average error.</p>
+        <p class="src"><a href="https://openai.com/index/mazda-openai-automotive-design-astra" rel="noopener">OpenAI: How Mazda and OpenAI are rethinking automotive design with Astra</a></p>
+      </article>
+
+      <article class="item">
+        <span class="chip">Hugging Face</span>
+        <h3>Run logs from the EU AI Office&#x27;s harmful manipulation tests on GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash are now open on Hugging Face</h3>
+        <p>The European Commission published &#x27;Evaluating AI Models for Harmful Manipulation&#x27; on 9 December, a study commissioned by the European AI Office and carried out with CeSIA, Apart Research, Transluce, Equistamp, Prolific, FAR.AI and Princeton University. A Hugging Face post on 10 December says the results and run details for an initial 16 of the report&#x27;s evaluations are now shared in the Every Eval Ever schema and viewable on Evaluation Cards. The report uses 19 benchmarks across ten scenarios, from emotional dependency on AI systems and electoral misinformation to sponsored-product steering and manipulation of evaluators. The authors mainly tested GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash through developer APIs, with settings matched to free-tier defaults and, in most evaluations, no web search or memory. Run traces are on the Hub so outside researchers can check how individual responses produced a score.</p>
+        <p class="src"><a href="https://huggingface.co/blog/evaleval-eu-ai-office" rel="noopener">Hugging Face: Open, Standardized Reporting for the EU AI Office&#x27;s Harmful Manipulation Evaluations</a></p>
       </article>
 
       <article class="item">
         <span class="chip">Google</span>
-        <h3>Google signs a multi-year partnership with the American Farm Bureau Federation, with up to $200,000 in Cloud credits per startup finalist</h3>
-        <p>Google announced a multi-year partnership with the American Farm Bureau Federation on 10 December, working with its state and county farm bureaus on four initiatives. Finalists of the AFBF Ag Innovation Challenge, a national competition for rural startups, will get funding, engineering mentorship and up to $200,000 each in Google Cloud credits. AFBF staff and member families get no-cost access to the Google AI Professional Certificate, and Google says it is setting up dedicated internal resources to take feedback from farm bureaus about its local operations and technology. The post cites smart-irrigation work with Arable and N-Drip that it says will save more than 500 million gallons of water a year, and month-ahead planting forecasts delivered to 38 million farmers.</p>
-        <p class="src"><a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/" rel="noopener">Google: Our work with the Farm Bureau to support U.S. farmers</a></p>
+        <h3>Google Research and South Africa&#x27;s Presidency start a two-year project to build Policy Compass, an AI research assistant for policymakers</h3>
+        <p>Google Research said on 9 December it is partnering with South Africa&#x27;s Presidency and Stellenbosch University&#x27;s Policy Innovation Lab to co-design Policy Compass, an early-stage AI research assistant for policymakers. The two-year research partnership runs as a living lab in Pretoria, where the teams work with Presidency officials on real policy cases. The aim is to let policymakers test draft policies against real-world public data and assess their possible economic impact before they reach decision-makers. Google is also testing whether its Google Earth AI geospatial models can pick up what government data misses, such as activity in the informal economy. Google says the guardrails are public data only, traceable sources for every finding, and decisions left with people.</p>
+        <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/" rel="noopener">Google: We&#x27;re co-designing an AI research assistant for policymakers</a></p>
       </article>
 
       <article class="item">
-        <span class="chip">Google</span>
-        <h3>Google&#x27;s Playground, which turns a text description into a browser game, expands from the US to more than 30 countries</h3>
-        <p>Google said on 10 December that Playground, launched in the US in October, is expanding to more than 30 new countries, including India, Canada, Argentina, Chile, Switzerland and South Africa, with support for more than 40 languages. Users describe a game in plain language and Playground builds it without any code being written by the user. Finished games can be shared by link, ranked on leaderboards or published to a community feed called Explore. It runs entirely in the browser, on mobile and desktop.</p>
-        <p class="src"><a href="https://blog.google/innovation-and-ai/technology/ai/playground-expansion/" rel="noopener">Google: Playground is expanding to more countries and languages</a></p>
+        <span class="chip">Hugging Face</span>
+        <h3>Hugging Face moves Git, Spaces and Jobs SSH to post-quantum keys, citing the Anthropic–OpenAI cryptography warning</h3>
+        <p>Hugging Face rotated the SSH host keys of hf.co, ssh.hf.space and ssh.hf.jobs on 9 December at 09:00 UTC, and each new set includes a post-quantum host key. Its servers have offered the hybrid key exchange mlkem768x25519-sha256, which combines ML-KEM-768 (NIST FIPS 203) with X25519, since 3 December; since 7 December users can add hybrid ssh-mldsa44-ed25519 keys (ML-DSA-44 with Ed25519) to their accounts, which needs OpenSSH 10.6 or later. The servers now refuse SHA-1 RSA signatures and DSA keys, while Ed25519, ECDSA and RSA keys keep working. The post says the case for post-quantum cryptography used to be about future quantum computers, and points to the 5 December statement in which Anthropic and OpenAI said their researchers had found weaknesses in some cryptography the internet uses today. HTTPS and token access are not affected.</p>
+        <p class="src"><a href="https://huggingface.co/blog/ssh-post-quantum" rel="noopener">Hugging Face: Post-quantum SSH on the Hub</a></p>
       </article>
     </div>
   </section>
@@ -269,38 +262,38 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
     </div>
     <div class="voices">
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n"><p>“So the Overhang between what the current models can do as of today &amp; how long it will be until that full capability is actually exploited in the economy has to be over a decade right now”</p></blockquote>
-        <figcaption><strong>Ethan Mollick</strong><span>Professor, Wharton School</span><span class="kind">post</span><a href="https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n" rel="noopener">Bluesky · 12 Dec →</a></figcaption>
+        <blockquote cite="https://bsky.app/profile/abeba.blacksky.app/post/3n4ktmdjols2x"><p>“the billions Big AI pours into PR and marketing ensures that deliberately misleading and anthropomorphic conceptions of ai permeate public understanding”</p></blockquote>
+        <figcaption><strong>Abeba Birhane</strong><span>Cognitive scientist, AI Accountability Lab, Trinity College Dublin</span><span class="kind">post</span><a href="https://bsky.app/profile/abeba.blacksky.app/post/3n4ktmdjols2x" rel="noopener">Bluesky · 13 Dec →</a></figcaption>
         
       </figure>
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/alexhanna.bsky.social/post/3n4iyh53rj222"><p>“That depends if the technology is actually creating value and is not a accruing to only the AI labs and industry. And the evidence of that is scant. Productivity gains outside of the tech industry have been effectively flat.”</p></blockquote>
-        <figcaption><strong>Alex Hanna</strong><span>Director of Research, DAIR</span><span class="kind">post</span><a href="https://bsky.app/profile/alexhanna.bsky.social/post/3n4iyh53rj222" rel="noopener">Bluesky · 12 Dec →</a></figcaption>
-        <p class="note">Posted in a thread on how the value created by AI will be divided between labs, companies and workers.</p>
-      </figure>
-      <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/epochai.bsky.social/post/3n4gistvk542l"><p>“Anthropic’s open roles across biosecurity, healthcare, and life sciences rose from 10 in March to 37 in early December, surpassing OpenAI’s count in July. Life sciences drove most of the increase, growing from 4 postings to 25.”</p></blockquote>
-        <figcaption><strong>Epoch AI</strong><span>AI research institute</span><span class="kind">post</span><a href="https://bsky.app/profile/epochai.bsky.social/post/3n4gistvk542l" rel="noopener">Bluesky · 11 Dec →</a></figcaption>
+        <blockquote cite="https://bsky.app/profile/natolambert.bsky.social/post/3n4ilgjnriy2m"><p>“If you want to be able to have safe open models long term we need open models in the near term to do that research. Any ban on open models today ensures more harm from open and closed models later.”</p></blockquote>
+        <figcaption><strong>Nathan Lambert</strong><span>Researcher, Ai2; author of Interconnects</span><span class="kind">post</span><a href="https://bsky.app/profile/natolambert.bsky.social/post/3n4ilgjnriy2m" rel="noopener">Bluesky · 12 Dec →</a></figcaption>
         
       </figure>
       <figure class="voice">
-        <blockquote cite="https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"><p>“The post-midterms political landscape and the state of the capital markets have led us to slightly revisit our forecast for the next few years, but 2027 is still the year datacenter construction activity inflects.”</p></blockquote>
-        <figcaption><strong>Dylan Patel</strong><span>Founder, SemiAnalysis</span><span class="kind">essay</span><a href="https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to" rel="noopener">SemiAnalysis · 12 Dec →</a></figcaption>
-        <p class="note">From &#x27;Is the US Running Out of People to Build Datacenters?&#x27;, written with Nicolas Bontigui and Jeremie Eliahou Ontiveros; it puts US critical IT capacity at 39 GW at the end of 2025, rising to 269 GW by 2030.</p>
-      </figure>
-      <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/404media.co/post/3n4jialepbl2i"><p>“A number of AI video generators, mostly released by Chinese companies, lack the most basic guardrails that prevent people from generating nonconsensual nudity and pornography, and are already widely used for that exact purpose.”</p></blockquote>
-        <figcaption><strong>404 Media</strong><span>Independent tech newsroom</span><span class="kind">report</span><a href="https://bsky.app/profile/404media.co/post/3n4jialepbl2i" rel="noopener">Bluesky · 13 Dec →</a> <a href="https://www.404media.co/chinese-ai-video-generators-unleash-a-flood-of-new-nonconsensual-porn-3/" rel="noopener">404 Media: Chinese AI Video Generators Unleash a Flood of New Nonconsensual Porn →</a></figcaption>
+        <blockquote cite="https://bsky.app/profile/emollick.bsky.social/post/3n4imyllns22m"><p>“Given how central the distribution of gains was to the conflicts of earlier industrial revolutions, I’m surprised we don’t talk more about how the value created by AI will be divided among the AI labs, the companies deploying it &amp; the workers using it &amp; discovering valuable new approaches to work.”</p></blockquote>
+        <figcaption><strong>Ethan Mollick</strong><span>Professor, Wharton School</span><span class="kind">post</span><a href="https://bsky.app/profile/emollick.bsky.social/post/3n4imyllns22m" rel="noopener">Bluesky · 12 Dec →</a></figcaption>
         
       </figure>
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/theverge.com/post/3n4igz3jl3i2x"><p>“The company says a single ChatGPT query uses a drop of water, but this per-prompt math is hiding the real strain on communities.”</p></blockquote>
-        <figcaption><strong>The Verge</strong><span>Technology news site</span><span class="kind">report</span><a href="https://bsky.app/profile/theverge.com/post/3n4igz3jl3i2x" rel="noopener">Bluesky · 12 Dec →</a> <a href="https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures" rel="noopener">The Verge: OpenAI’s new water and power numbers are missing the big picture →</a></figcaption>
-        <p class="note">On the water and electricity figures OpenAI published earlier this week.</p>
+        <blockquote cite="https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes"><p>“The problems caused by AI are arriving quicker than the benefits. Harms have millions of fast actors, each ready to exploit the technology the moment it ships.”</p></blockquote>
+        <figcaption><strong>Azeem Azhar</strong><span>Founder, Exponential View</span><span class="kind">essay</span><a href="https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes" rel="noopener">Exponential View · 12 Dec →</a></figcaption>
+        <p class="note">In a follow-up he writes that in the bleakest of his six scenarios the typical household waits 29 years before gains outweigh harms.</p>
       </figure>
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/garrisonlovely.bsky.social/post/3n4g2ooo4ur2d"><p>“I was despondent about the chances of a mass movement to be enough to actually stop the AI arms race. But then I learned about the Nuclear Freeze, a grassroots movement that ended the last arms race.”</p></blockquote>
-        <figcaption><strong>Garrison Lovely</strong><span>Journalist and author</span><span class="kind">post</span><a href="https://bsky.app/profile/garrisonlovely.bsky.social/post/3n4g2ooo4ur2d" rel="noopener">Bluesky · 11 Dec →</a> <a href="https://www.obsolete.pub/p/nuclear-freeze-movement-ai" rel="noopener">Obsolete: the Nuclear Freeze movement and AI →</a></figcaption>
+        <blockquote cite="https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7"><p>“It is excellent that Anthropic is voluntarily honoring the RSP and giving us this alarming report. The candor here is excellent. The report is still rather alarming, because of the contents of the report.”</p></blockquote>
+        <figcaption><strong>Zvi Mowshowitz</strong><span>Writer, Don&#x27;t Worry About the Vase</span><span class="kind">essay</span><a href="https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7" rel="noopener">Substack · 13 Dec →</a></figcaption>
+        <p class="note">On Anthropic&#x27;s 10 December update to its risk report, which covers an internal model called Model 7.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://bsky.app/profile/wired.com/post/3n4ld2jgzzx2h"><p>““There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.”</p></blockquote>
+        <figcaption><strong>WIRED</strong><span>Technology magazine</span><span class="kind">post</span><a href="https://bsky.app/profile/wired.com/post/3n4ld2jgzzx2h" rel="noopener">Bluesky · 13 Dec →</a></figcaption>
+        <p class="note">WIRED reports House Intelligence Committee members came out of Jensen Huang&#x27;s classified hearing on Thursday angry at his answers.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://www.sid.ai/research/llm-output-vs-human-text"><p>“Put differently, we estimate that LLMs generated an indexed public web worth of output tokens every 15 days in 2026.”</p></blockquote>
+        <figcaption><strong>SID Research</strong><span>Paper discussed on the Hacker News front page (381 points)</span><span class="kind">report</span><a href="https://www.sid.ai/research/llm-output-vs-human-text" rel="noopener">Hacker News · 13 Dec →</a> <a href="https://news.ycombinator.com/item?id=50879862" rel="noopener">Hacker News thread →</a></figcaption>
         
       </figure>
     </div>
@@ -309,15 +302,15 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 
   <section id="share">
     <div class="share">
-      <a href="/social/2026-12-13/feed.png"><img src="/social/2026-12-13/feed.png" alt="Today in SI card, 13 December 2026" width="1080" height="1350" loading="lazy"></a>
+      <a href="/social/2026-12-14/feed.png"><img src="/social/2026-12-14/feed.png" alt="Today in SI card, 14 December 2026" width="1080" height="1350" loading="lazy"></a>
       <div>
         <h2>Share today's briefing</h2>
         <p class="muted">Each edition has its own link and card. Pass it on; the card is free to reuse with a link back.</p>
         <div class="btns">
-          <a class="btn si" href="https://twitter.com/intent/tweet?text=Today%20in%20SI%2C%2013%20December%202026%3A%20Google%20DeepMind%27s%20CANOS-PST%20and%20CANOS-Switch%20models%20find%20ways%20to%20route%20power%20around%20grid%20bottlenecks%20in%20milliseconds%2C%20in%20simulation%3B%20Hugging%20Face%20releases%20hf-s3ream%2C%20an%20open-source%20tool%20that%20copied%20more%20than%201%2C000%20TiB%20from%20Amazon%20S3%20in%20under%20six%20hours%20%E2%80%94%20every%20line%20sourced.&amp;url=https%3A//welcome-to.si/editions/2026-12-13/" rel="noopener">Post on X</a>
-          <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//welcome-to.si/editions/2026-12-13/" rel="noopener">LinkedIn</a>
-          <a class="btn" href="https://wa.me/?text=Today%20in%20SI%2C%2013%20December%202026%3A%20Google%20DeepMind%27s%20CANOS-PST%20and%20CANOS-Switch%20models%20find%20ways%20to%20route%20power%20around%20grid%20bottlenecks%20in%20milliseconds%2C%20in%20simulation%3B%20Hugging%20Face%20releases%20hf-s3ream%2C%20an%20open-source%20tool%20that%20copied%20more%20than%201%2C000%20TiB%20from%20Amazon%20S3%20in%20under%20six%20hours%20%E2%80%94%20every%20line%20sourced.%20https%3A//welcome-to.si/editions/2026-12-13/" rel="noopener">WhatsApp</a>
-          <button class="btn" type="button" data-copy="Today in SI, 13 December 2026: Google DeepMind&#x27;s CANOS-PST and CANOS-Switch models find ways to route power around grid bottlenecks in milliseconds, in simulation; Hugging Face releases hf-s3ream, an open-source tool that copied more than 1,000 TiB from Amazon S3 in under six hours — every line sourced. https://welcome-to.si/editions/2026-12-13/">Copy text</button>
+          <a class="btn si" href="https://twitter.com/intent/tweet?text=Today%20in%20SI%2C%2014%20December%202026%3A%20Microsoft%27s%20Brad%20Smith%20asks%20Congress%20for%20comprehensive%20AI%20safety%20law%20in%20the%20first%20half%20of%202027%2C%20including%20government%20tests%20that%20could%20halt%20a%20frontier%20model%27s%20release%3B%20OpenAI%20and%20Mazda%20use%20GPT-6%20Astra%20agents%20to%20redesign%20car%20parts%20in%20simulation%3B%20agent%20teams%20cut%20estimated%20CX-5%20drag%20by%209.3%25%20%E2%80%94%20every%20line%20sourced.&amp;url=https%3A//welcome-to.si/editions/2026-12-14/" rel="noopener">Post on X</a>
+          <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//welcome-to.si/editions/2026-12-14/" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://wa.me/?text=Today%20in%20SI%2C%2014%20December%202026%3A%20Microsoft%27s%20Brad%20Smith%20asks%20Congress%20for%20comprehensive%20AI%20safety%20law%20in%20the%20first%20half%20of%202027%2C%20including%20government%20tests%20that%20could%20halt%20a%20frontier%20model%27s%20release%3B%20OpenAI%20and%20Mazda%20use%20GPT-6%20Astra%20agents%20to%20redesign%20car%20parts%20in%20simulation%3B%20agent%20teams%20cut%20estimated%20CX-5%20drag%20by%209.3%25%20%E2%80%94%20every%20line%20sourced.%20https%3A//welcome-to.si/editions/2026-12-14/" rel="noopener">WhatsApp</a>
+          <button class="btn" type="button" data-copy="Today in SI, 14 December 2026: Microsoft&#x27;s Brad Smith asks Congress for comprehensive AI safety law in the first half of 2027, including government tests that could halt a frontier model&#x27;s release; OpenAI and Mazda use GPT-6 Astra agents to redesign car parts in simulation; agent teams cut estimated CX-5 drag by 9.3% — every line sourced. https://welcome-to.si/editions/2026-12-14/">Copy text</button>
         </div>
       </div>
     </div>

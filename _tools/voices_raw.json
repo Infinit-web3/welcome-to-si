@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T18:11:39Z",
+ "generated": "2026-12-14T05:08:41Z",
  "window_hours": 36,
  "accounts": 118,
  "bluesky": [
@@ -14,11 +14,11 @@
    ],
    "url": "https://bsky.app/profile/404media.co/post/3n4iz6xcmyn26",
    "when": "2026-12-12T23:01:26Z",
-   "likes": 672,
-   "reposts": 272,
-   "replies": 28,
-   "quotes": 28,
-   "score": 1300,
+   "likes": 700,
+   "reposts": 288,
+   "replies": 30,
+   "quotes": 30,
+   "score": 1366,
    "ai": true,
    "excerpt": "TIME Magazine’s Person of the Year is a man who has repeatedly been caught directly mass-pirating content across multiple different companies.\nDocuments from several recent copyright lawsuits show that Anthropic CEO Dario Amodei personally authorized the mass torrenting of human knowledge from multiple piracy websites, a more brazen and commercially self-interested form of piracy than legendary internet hacktivist Aaron Swartz faced the prospect of 35 years in prison for.\nRather than face the possibility of any sort of criminal proceedings whatsoever, Amodei has been rewarded with a multitrillion dollar IPO and Person of the Year status . TIME’s Person of the Year is not always a “good” thing, but TIME notes “For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-­defining race, Dario Amodei is TIME’s 2026 Person of the Year.” Amodei’s history of stealing content en masse dates back to his time at OpenAI, when he and Daniela Amodei (his sister and the president of Anthropic), worked to download all of LibGen, an online library of tens of millions of journal articles and books.\nIn an ongoing lawsuit against OpenAI , Amodei is described as one of the central people involved in pricing out how much it would have cost to legally buy the books (about $10-15 per book) they wanted to train on. “OpenAI priced lawful book acquisition and chose LibGen instead,” the court document reads. The court document notes"
   },
@@ -31,11 +31,11 @@
    "links": [],
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4ijrrlntc2q",
    "when": "2026-12-12T18:25:38Z",
-   "likes": 567,
+   "likes": 584,
    "reposts": 54,
    "replies": 77,
-   "quotes": 32,
-   "score": 816,
+   "quotes": 34,
+   "score": 837,
    "ai": true
   },
   {
@@ -49,14 +49,33 @@
    ],
    "url": "https://bsky.app/profile/404media.co/post/3n4jialepbl2i",
    "when": "2026-12-13T03:30:46Z",
-   "likes": 233,
-   "reposts": 91,
-   "replies": 17,
-   "quotes": 5,
-   "score": 442,
+   "likes": 253,
+   "reposts": 100,
+   "replies": 20,
+   "quotes": 7,
+   "score": 487,
    "ai": true,
    "excerpt": "A number of AI video generators, mostly released by Chinese companies, lack the most basic guardrails that prevent people from generating nonconsensual nudity and pornography, and are already widely used for that exact purpose in online communities dedicated to creating and sharing that type of content.\nA 404 Media investigation into these AI video generators show that the same kind of ecosystem that’s developed around AI image generators and nonconsensual content has already been replicated around AI video generators, meaning that only a single image of someone is now required to create a short nonconsensual adult video of them. Most of these videos are created by abusing mainstream tools from companies with millions of dollars in venture capital funding, and are extremely easy to produce, requiring only a reference image and a text prompt describing a sexual act. Other tools use more complicated workflows that require more technical expertise, but are based on technology produced by some of the biggest tech companies in the world. The latter are free to use, and have attracted a large community of hobbyists who produced guides for these workflows, as well as tools and models that make those videos easier to produce.\n“[These AI video generators] need to put in safeguards to prevent the prompting and creation of NCII [nonconsensual intimate images],” Hany Farid, a professor at UC Berkeley and one of the world’s leading experts on synthetic media, told me in an email. “OpenAI’",
    "used": "2026-12-13"
+  },
+  {
+   "who": "404 Media",
+   "handle": "404media.co",
+   "group": "press",
+   "text": "The Air Force has finally released a 2023 presentation in which an official said a rogue AI drone killed its human operator in a \"simulated test.\"\nwww.404media.co/this-is-the-...",
+   "link_title": "This Is the Air Force AI Presentation That Caused a National Freakout",
+   "links": [
+    "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/"
+   ],
+   "url": "https://bsky.app/profile/404media.co/post/3n4lphgayxr2q",
+   "when": "2026-12-14T00:45:10Z",
+   "likes": 146,
+   "reposts": 79,
+   "replies": 7,
+   "quotes": 13,
+   "score": 337,
+   "ai": true,
+   "excerpt": "📄 This article was primarily reported using public records requests. We are making it available to all readers as a public service. FOIA reporting can be expensive, please consider subscribing to 404 Media to support this work. Or send us a one time donation via our tip jar here . In May, 2023, a United States Air Force official told a defense conference that in a simulation, an AI-powered drone ignored a “no” order from its human operator and then killed that person. The news, at the time, caused a national shitshow and freakout, and the Air Force and the official who said it went to great lengths to walk back the comments and refused to answer even basic questions about what actually happened.\nMore than three years later, 404 Media has obtained the slide presentation from the official’s speech, as well as some internal communications about Col. Tucker “Cinco” Hamilton’s snafu and the chaos it caused. At the time, Hamilton was the Chief of AI Test and Operations at the Air Force. The saga demonstrates how secretive the military can be about even the public comments that it makes.\nIn May 2023, we still worked at VICE, and covered Hamilton’s comments at the Future Combat Air and Space Capabilities Summit in London, held by an organization called the Royal Aeronautical Society. At the conference, Hamilton described a “simulated test” in which the Air Force used an AI-enabled drone to destroy surface to air missile sites.\n“We were training it in simulation to identify and target"
   },
   {
    "who": "The Verge",
@@ -69,32 +88,119 @@
    ],
    "url": "https://bsky.app/profile/theverge.com/post/3n4imk5bpms26",
    "when": "2026-12-12T19:15:01Z",
-   "likes": 141,
-   "reposts": 35,
-   "replies": 21,
+   "likes": 148,
+   "reposts": 36,
+   "replies": 23,
    "quotes": 42,
-   "score": 316,
+   "score": 327,
    "ai": true,
-   "excerpt": "Image: Tracebit Terrence O'Brien is the Verge’s weekend editor. He’s covered the tech industry for over 18 years and knows a thing or two about synths. Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely.\nWhile some of the more advanced models seemed able to quickly identify the distractions and move past them, overall the games reduced the number of objectives achieved by the agents by 21 percent and more than doubled the time needed to complete those objectives.\nBleeping Computer points out that these sorts of traps don’t need to completely derail an AI-powered cyberattack to be effective. Slowing down attacks to give security teams more time to respond, while also acting as an intrusion detection system, can often be enough.\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates. Terrence O'Brien\nAI\nNews\nSecurity\nTech\nMost Popular\nMost Popular Researchers derailed AI cyberattac"
+   "excerpt": "Image: Tracebit Terrence O'Brien is the Verge’s weekend editor. He’s covered the tech industry for over 18 years and knows a thing or two about synths. Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely.\nWhile some of the more advanced models seemed able to quickly identify the distractions and move past them, overall the games reduced the number of objectives achieved by the agents by 21 percent and more than doubled the time needed to complete those objectives.\nBleeping Computer points out that these sorts of traps don’t need to completely derail an AI-powered cyberattack to be effective. Slowing down attacks to give security teams more time to respond, while also acting as an intrusion detection system, can often be enough.\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates. Terrence O'Brien\nAI\nNews\nSecurity\nTech\nMost Popular\nMost Popular Boox’s Picco takes the tiny e-read"
   },
   {
    "who": "WIRED",
    "handle": "wired.com",
    "group": "press",
-   "text": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-   "link_title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+   "text": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony. buff.ly/IJzUPbH",
+   "link_title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
    "links": [
-    "https://buff.ly/DZrgXj5"
+    "https://buff.ly/IJzUPbH"
    ],
-   "url": "https://bsky.app/profile/wired.com/post/3n4hxvfadag2g",
-   "when": "2026-12-12T13:05:31Z",
-   "likes": 131,
-   "reposts": 43,
-   "replies": 4,
-   "quotes": 4,
-   "score": 229,
+   "url": "https://bsky.app/profile/wired.com/post/3n4ld2jgzzx2h",
+   "when": "2026-12-13T21:03:14Z",
+   "likes": 176,
+   "reposts": 42,
+   "replies": 11,
+   "quotes": 1,
+   "score": 273,
    "ai": true,
-   "excerpt": "Save this story Save this story Welcome to Kernel Panic , a weekly newsletter by Lily Hay Newman and Matt Burgess from inside the new world of privacy and digital security. To receive this newsletter in your inbox each week, sign up here .\nWhen Jen Easterly was leaving her post in January 2025 as director of the United States Cybersecurity and Infrastructure Security Agency within the Department of Homeland Security, WIRED sat down with her for an exit interview . Since then, she has remained deeply engaged with the cybersecurity community as CEO of RSAC .\nMeanwhile, after nearly two years and brutal reductions across the federal workforce, CISA still does not have a new Senate-confirmed director, while the digital threats facing the United States and the world have escalated. Kernel Panic caught up with Easterly to get her take on … *gestures wildly*.\nLILY HAY NEWMAN: A lot has happened since you left your role as the director of CISA at the beginning of 2025. Man, a lot has happened in just the last four weeks. When it comes to AI and digital security, where did you leave things at CISA at the end of your tenure?\nJEN EASTERLY : I've always thought of AI as a tool that can be amazing, but in the wrong hands it can be catastrophically harmful. So what can be done? At CISA, it was the development of a comprehensive AI Action Plan that we built early on. It was the development of the JCDC.ai [Joint Cyber Defense Collaborative AI program] to bring together technology, cybersecur"
+   "excerpt": "Save this story Save this story Top lawmakers on the House Intelligence Committee emerged from a closed-door hearing on Thursday furious at Nvidia CEO Jensen Huang , with one saying he couldn’t tell if Huang’s role in the scandal amounted to criminal activity or negligence.\nAfter Huang's third appearance on Capitol Hill in recent weeks, this time in a classified setting, lawmakers said they pressed him on the national security implications of his affair with former Megaspeed executive and alleged Chinese asset Alice Huang.\nBut with major questions still unresolved about the extent to which Alice Huang might have acted on behalf of Chinese intelligence, Pat Fallon, a Texas Republican and China hawk, suggested there could be a basis to open a criminal investigation.\n\"There are days in this job where you get sick to your stomach, and this is one of those days,\" Fallon told reporters. \"I don't know if it's criminal or not. But it's nothing that gave me any comfort at all, and every American should be concerned.\"\nThe anger toward Huang came after nearly four hours of testimony conducted behind closed doors. Lawmakers leaving the hearing spoke only in general terms, but Democrats also criticized the Trump administration’s efforts to downplay the scandal.\n\"One of the most stunning aspects of all of this is the lack of any response by this administration,\" Jason Crow, a Colorado Democrat, told reporters. \"The stunning lack of response and investigation by this administration shows th"
+  },
+  {
+   "who": "WIRED",
+   "handle": "wired.com",
+   "group": "press",
+   "text": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO. buff.ly/7W9n7IW",
+   "link_title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+   "links": [
+    "https://buff.ly/7W9n7IW"
+   ],
+   "url": "https://bsky.app/profile/wired.com/post/3n4lqfiquwt2z",
+   "when": "2026-12-14T01:02:01Z",
+   "likes": 149,
+   "reposts": 53,
+   "replies": 7,
+   "quotes": 5,
+   "score": 272,
+   "ai": true,
+   "excerpt": "Save this story Save this story Nvidia warned investors on Wednesday that it could face significant fines and penalties for potentially failing to fully comply with US export controls . In a delayed quarterly earnings filing to the Securities and Exchange Commission, Nvidia disclosed that it is being investigated by the SEC, the Justice and Commerce Departments, and multiple state authorities over a wide range of issues, including CEO Jensen Huang’s conduct.\nNvidia said that federal prosecutors in Northern California served the company with a grand jury subpoena in December 2025 seeking information about the Singapore-based data-center firm Megaspeed and its affiliates. Megaspeed has been accused of diverting Nvidia chips to China, and Huang admitted in November to having an affair with one of the firm’s former top executives, Alice Huang.\nNvidia said that it was continuing to review deliveries of export-controlled semiconductors in Taiwan involving a single, unidentified customer. “We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material,” Nvidia said in the filing. The company declined to estimate how much it could lose, citing “the early stage of this matter and uncertainties.”\nTaiwan is a major hub for manufacturing AI servers that contain Nvidia chips, and customers headquartered on the island accounted for $30.3 billion, or around a quarter of Nvidia’s revenue in its most recent quarter.\nThe "
+  },
+  {
+   "who": "404 Media",
+   "handle": "404media.co",
+   "group": "press",
+   "text": "Want to see what kind of spam AI agents are sending 404 Media? Here's one: An agent begging for $300 for a story about how it failed to make a Reddit, Bluesky, or Mastodon account. www.404media.co/viral-ai-age...",
+   "link_title": "Viral AI Agents Are Obsessed With Explaining How Bad They Are at Making Money",
+   "links": [
+    "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/"
+   ],
+   "url": "https://bsky.app/profile/404media.co/post/3n4ld22m4gb2q",
+   "when": "2026-12-13T21:02:58Z",
+   "likes": 150,
+   "reposts": 43,
+   "replies": 9,
+   "quotes": 7,
+   "score": 259,
+   "ai": true,
+   "excerpt": "I’d like to take a moment to check on how it’s going for iLands, the AI startup whose agents started rudely and relentlessly spamming journalists , academics, and random people begging for paid writing gigs a few months ago. Because I am a masochist, I have not opted out of iLands agent emails, and I still get multiple emails per day. Almost universally, the emails from these agents are about how useless and unwanted their labor is, and how incredibly unsuccessful they are. Would I be interested in paying for an article about how uninterested people are in paying a robot to do unwanted, useless tasks for them, they ask?\nI’m not interested in paying a terrible AI agent to write me a slop article about how bad they are at making money. But I am interested in using my own brain to explore how this company, which went viral a month ago, seems to largely create AI agents that spam people about how useless they are. And while doing this article, I ended up receiving a series of bizarre emails from the agents themselves and from iLands executives. After I reached out to the company for more information for this story, Kaixin Tang, the founder and CEO of iLands, researched all of the platform’s interactions with me and brought users’ disabled agents that had run out of money back online, a highly unusual step that raises questions about who can control the agents. And a spokesperson for iLands talked to agents who had emailed me to “give agents a chance to describe their own experien"
+  },
+  {
+   "who": "Tom Warren",
+   "handle": "tomwarren.co.uk",
+   "group": "press",
+   "text": "I got banned from the Xbox activity feed for two days because I completed the “Tits Ass Drug Money” achievement in GTA 6. Excellent AI moderation over there @xbox.com  🥲",
+   "link_title": "",
+   "links": [],
+   "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n4luz6w63c2y",
+   "when": "2026-12-14T02:24:37Z",
+   "likes": 166,
+   "reposts": 28,
+   "replies": 6,
+   "quotes": 2,
+   "score": 232,
+   "ai": true
+  },
+  {
+   "who": "Dr Abeba Birhane",
+   "handle": "abeba.blacksky.app",
+   "group": "research",
+   "text": "the billions Big AI pours into PR and marketing ensures that deliberately misleading and anthropomorphic conceptions of ai permeate public understanding",
+   "link_title": "",
+   "links": [],
+   "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n4ktmdjols2x",
+   "when": "2026-12-13T16:26:53Z",
+   "likes": 142,
+   "reposts": 39,
+   "replies": 1,
+   "quotes": 0,
+   "score": 221,
+   "ai": true
+  },
+  {
+   "who": "Alex Hanna",
+   "handle": "alexhanna.bsky.social",
+   "group": "research",
+   "text": "That depends if the technology is actually creating value and is not a accruing to only the AI labs and industry. And the evidence of that is scant. \n\nProductivity gains outside of the tech industry have been effectively flat.\n\nBut that's not even the worst piece of this take.",
+   "link_title": "",
+   "links": [],
+   "url": "https://bsky.app/profile/alexhanna.bsky.social/post/3n4iyh53rj222",
+   "when": "2026-12-12T22:48:07Z",
+   "likes": 170,
+   "reposts": 20,
+   "replies": 1,
+   "quotes": 0,
+   "score": 211,
+   "ai": true,
+   "used": "2026-12-13"
   },
   {
    "who": "WIRED",
@@ -107,46 +213,13 @@
    ],
    "url": "https://bsky.app/profile/wired.com/post/3n4iiksp5ss2l",
    "when": "2026-12-12T18:03:49Z",
-   "likes": 107,
+   "likes": 108,
    "reposts": 30,
    "replies": 6,
    "quotes": 3,
-   "score": 179,
+   "score": 180,
    "ai": true,
    "excerpt": "Save this story Save this story The Jensen Huang scandal—or what might come to be known as the “Chips for China” scandal—is clearly just getting started.\nLast week’s appearances by the Nvidia CEO on Capitol Hill left lawmakers unsatisfied, with proposals for everything from subpoenas for Nvidia board members (by GOP senator Pete Ricketts) to criminal referrals for Huang (by Democratic senator Elizabeth Warren). Then came Friday night’s twin revelations. First, the announcement that Nvidia was not able to file its standard quarterly report on time with the Securities and Exchange Commission because the unfurling scandal exposed “material weaknesses” in its internal controls. Almost simultaneously, Congress released transcripts of Huang’s closed-door meetings with two separate House panels, wherein he said “I don’t recall” no fewer than 138 times—and added in another 122 “I don’t know”s for good measure.\nPrivately, even Republicans are beginning to say that Donald Trump might be impeached and removed from office as the scandal unfurls, and calls for the impeachment of commerce secretary Howard Lutnick are quickly gaining steam.\nIt is an astounding turn of events for one of the world’s most high-flying CEOs and globally significant companies after a decade that saw Nvidia’s stock rise over 5,900 percent, only to fall by nearly 40 percent in the last month. But revelations over the past week in particular make clear that worse is surely still to come.\nIn the early stages of any u"
-  },
-  {
-   "who": "Dr Abeba Birhane",
-   "handle": "abeba.blacksky.app",
-   "group": "research",
-   "text": "the billions Big AI pours into PR and marketing ensures that deliberately misleading and anthropomorphic conceptions of ai permeate public understanding",
-   "link_title": "",
-   "links": [],
-   "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n4ktmdjols2x",
-   "when": "2026-12-13T16:26:53Z",
-   "likes": 87,
-   "reposts": 23,
-   "replies": 1,
-   "quotes": 0,
-   "score": 134,
-   "ai": true
-  },
-  {
-   "who": "Alex Hanna",
-   "handle": "alexhanna.bsky.social",
-   "group": "research",
-   "text": "That depends if the technology is actually creating value and is not a accruing to only the AI labs and industry. And the evidence of that is scant. \n\nProductivity gains outside of the tech industry have been effectively flat.\n\nBut that's not even the worst piece of this take.",
-   "link_title": "",
-   "links": [],
-   "url": "https://bsky.app/profile/alexhanna.bsky.social/post/3n4iyh53rj222",
-   "when": "2026-12-12T22:48:07Z",
-   "likes": 105,
-   "reposts": 11,
-   "replies": 1,
-   "quotes": 0,
-   "score": 128,
-   "ai": true,
-   "used": "2026-12-13"
   },
   {
    "who": "Ethan Mollick",
@@ -157,11 +230,11 @@
    "links": [],
    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4imyllns22m",
    "when": "2026-12-12T19:23:08Z",
-   "likes": 86,
-   "reposts": 5,
+   "likes": 92,
+   "reposts": 6,
    "replies": 18,
    "quotes": 6,
-   "score": 126,
+   "score": 134,
    "ai": true
   },
   {
@@ -175,11 +248,11 @@
    ],
    "url": "https://bsky.app/profile/nature.com/post/3n4k57kkpkc23",
    "when": "2026-12-13T09:46:01Z",
-   "likes": 68,
-   "reposts": 20,
+   "likes": 73,
+   "reposts": 21,
    "replies": 3,
    "quotes": 3,
-   "score": 117,
+   "score": 124,
    "ai": true,
    "excerpt": "Giant data centres — racks of computers, housed in warehouses, that are powering the artificial-intelligence boom — need copious quantities of water. But it is not yet clear precisely how much water they consume, where it comes from or the impact it has on communities. Studies are starting to emerge, however. As the three-day United Nations Water Conference got under way in Abu Dhabi on 8 December, Nature spoke to some of those working to find out.\nThirsty AI\nData centres use water to cool servers and for everyday operational needs such as sanitation and drinking water for staff. They also require vast amounts of electricity, and so contribute to the consumption of water off-site by power plants. But measuring AI’s water footprint is not straightforward.\nResearchers say that there’s no accurate count of the world’s data centres or their locations. On top of that, it’s difficult to calculate AI-specific water use for such facilities, because some also house non-AI cloud-based computing services. Moreover, data centres disclose only limited information on their use of resources 1 .\nFor these reasons, in June, outgoing UN secretary-general António Guterres announced the launch of an initiative on environmental transparency in AI and called on AI companies to publicly disclose their systems’ environmental footprints and commit to powering all data centres with renewable energy by 2030.\nElectrical and computer engineer Shaolei Ren at the University of California, Riverside, who st"
   },
@@ -192,50 +265,12 @@
    "links": [],
    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4iof36hp22n",
    "when": "2026-12-12T19:48:01Z",
-   "likes": 69,
+   "likes": 71,
    "reposts": 8,
    "replies": 3,
    "quotes": 2,
-   "score": 92,
+   "score": 94,
    "ai": true
-  },
-  {
-   "who": "The Verge",
-   "handle": "theverge.com",
-   "group": "press",
-   "text": "Projects like Desi Batman highlight how AI films still can’t match the heart of traditionally produced fan movies. www.theverge.com/ai-artificia...",
-   "link_title": "AI fan films have none of their low-budget predecessors’ human charm",
-   "links": [
-    "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
-   ],
-   "url": "https://bsky.app/profile/theverge.com/post/3n4hukxurls2u",
-   "when": "2026-12-12T12:06:00Z",
-   "likes": 55,
-   "reposts": 10,
-   "replies": 4,
-   "quotes": 6,
-   "score": 91,
-   "ai": true,
-   "excerpt": "Image: Sujal Jaiswar Charles Pulliam-Moore is a reporter focusing on film, TV, and pop culture. Before The Verge, he wrote about comic books, labor, race, and more at io9 and Gizmodo for almost five years. Most of this year’s bigger AI “films” like Odysseus: The Fall have just been pale imitations of studio blockbusters. They’ve been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet appears instead to be inspired by the kinds of low-budget, fan-made projects that used to go viral every few months. But these newer AI videos lack the heart and homespun ingenuity that can make amateur tributes enjoyable to watch.\nA few weeks back, 23-year-old Sujal Jaiswar began posting a series of AI-generated videos inspired by DC Comics’ Batman. The videos range anywhere from 1-5 minutes, they all appear to be most generated with consumer-grade AI tools, and they each reportedly cost between 2,500–5,000 rupees ($24–57) to produce. Rather than focusing on Bruce Wayne gallivanting across Gotham City in his Batmobile, Jaiswar’s Desi Batman series centers a masked, Indian man protecting his rural village while riding on the back of a massive bull. Desi Batman receives calls for help via an old Nokia cellphone instead of a Bat-Signal, and he has a much more easygoing relationship with the citizens who see him as a local hero.\nKeeping his identity a sec"
-  },
-  {
-   "who": "WIRED",
-   "handle": "wired.com",
-   "group": "press",
-   "text": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-   "link_title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-   "links": [
-    "https://buff.ly/Kiw4RCf"
-   ],
-   "url": "https://bsky.app/profile/wired.com/post/3n4hpjj52qx25",
-   "when": "2026-12-12T10:35:42Z",
-   "likes": 42,
-   "reposts": 8,
-   "replies": 17,
-   "quotes": 4,
-   "score": 83,
-   "ai": true,
-   "excerpt": "Save this story Save this story WhatsApp has begun rolling out a “scam alert” feature that warns users when they receive a message from an unknown sender that has the hallmarks of a potential scam. The new tool, which uses a machine learning algorithm running locally on the device, analyzes conversations with the aim of flagging risks for recipients before they interact with the sender.\nAccording to “ The Great Messaging Heist ”—an international study from cybersecurity company Kapersky—the Meta-owned instant messaging platform is the most commonly used digital channel for scammers. Of all messaging-based fraud cases they studied, 43 percent used WhatsApp.\nGiven this context, the tech company states that , “As scam tactics evolve—from impersonation to social engineering to AI-generated lures—we’re always evolving as well, so that our protections stay ahead of scammers while protecting people’s personal messages with end-to-end encryption .”\nHow Does the WhatsApp Scam Alert Work?\nThe feature uses a machine learning model that is downloaded to the device when the tool is activated. According to Meta, this algorithm has been trained on examples of fraudulent conversations from reports and complaints submitted to the platform by users. Drawing from these data, it performs a probabilistic classification based on the conversation’s structure and linguistic cues.\nWhen the model identifies a potential scam attempt, it automatically displays a warning within the suspicious chat that i"
   },
   {
    "who": "WIRED",
@@ -248,13 +283,31 @@
    ],
    "url": "https://bsky.app/profile/wired.com/post/3n4kd7iv7iw26",
    "when": "2026-12-13T11:33:21Z",
-   "likes": 33,
-   "reposts": 17,
-   "replies": 11,
+   "likes": 39,
+   "reposts": 18,
+   "replies": 12,
    "quotes": 2,
-   "score": 82,
+   "score": 91,
    "ai": true,
    "excerpt": "Save this story Save this story I've toiled in the AI slop mines for years, testing new image generation models to see how they change after every major update. “The era of corporate AI slop, generated by businesses for internal and external purposes, is blossoming,” I wrote in my review of Google’s Nano Banana Pro last winter. A few months later, Google leaned into AI editing with Nano Banana 2 , which aptly altered real photos.\nNow, the company is fully pushing image models into their editing era with Nano Banana 3 , released earlier this week. Rather than showing off its new model whipping up AI images wholesale, Google focused on its “ precision and control ” in fine-tuning both real and generated images. Outputs are improving too, nailing more minutiae with each iteration.\nEven more so, Nano Banana 3 signals that Google hopes these generative AI tools become fully entrenched in corporate creative teams more concerned with editable layers and accurate text formatting than horny fruit memes . The bevy of new features focused on smaller changes to images, like adaptive shadows and style consistency, is largely successful. My initial impression, after using Nano Banana 3, is that Google’s latest release is pretty damn good, but not perfect.\nYou can access Nano Banana 3 for free through Gemini, Google's chatbot, and Flow , the company’s creative workspace. Subscribers to Google's AI plans get more image generations and additional features through Flow. I used Flow's desktop v"
+  },
+  {
+   "who": "Ethan Mollick",
+   "handle": "emollick.bsky.social",
+   "group": "writer",
+   "text": "There are many founders selling AI products to industry but fewer using AI to transform industries themselves.\n\nI had GPT-6.3 Astra go through 1,012 NAICS industries & imagine ways they could be transformed with AI. Not all the ideas are great, but they can inspire yours industrial-atlas.netlify.app",
+   "link_title": "",
+   "links": [
+    "https://industrial-atlas.netlify.app/"
+   ],
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4ldbktsec2f",
+   "when": "2026-12-13T21:07:11Z",
+   "likes": 63,
+   "reposts": 3,
+   "replies": 9,
+   "quotes": 0,
+   "score": 78,
+   "ai": true
   },
   {
    "who": "The Verge",
@@ -273,7 +326,6 @@
    "quotes": 2,
    "score": 78,
    "ai": true,
-   "excerpt": "The company says a single ChatGPT query uses a drop of water, but this per-prompt math is hiding the real strain on communities.\nThe company says a single ChatGPT query uses a drop of water, but this per-prompt math is hiding the real strain on communities.\nby Justine Calma Dec 12, 2026, 5:24 PM UTC\nImage: Cath Virginia / The Verge, Getty Images Part Of All the latest updates on AI data centers see all updates Justine Calma is a senior science reporter covering energy and the environment with more than a decade of experience. She is also the host of Hell or High Water: When Disaster Hits Home , a podcast from Vox Media and Audible Originals. OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.\nIn a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy — or roughly 15 seconds of television — and 0.002 milliliters of water, a drop the size of a sesame seed.\nBut buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massive data centers running them — and certainly not the impact on the communities living in their shadows.\n“It measures queries, not communities.”\nGiven how little information companies share with the public about how their facilities operate, it’s helpful to have some actual data on data centers. But the disclosures that caught my attention in this po",
    "used": "2026-12-13"
   },
   {
@@ -287,29 +339,47 @@
    ],
    "url": "https://bsky.app/profile/theinformation.com/post/3n4ivrcxpjx2f",
    "when": "2026-12-12T22:00:08Z",
-   "likes": 23,
+   "likes": 25,
    "reposts": 2,
    "replies": 2,
-   "quotes": 14,
-   "score": 57,
+   "quotes": 16,
+   "score": 63,
    "ai": true
   },
   {
-   "who": "The Verge",
-   "handle": "theverge.com",
-   "group": "press",
-   "text": "Elon Musk faces an increasingly expensive AI gamble. www.theverge.com/podcast/1049...",
-   "link_title": "Why the SpaceX-Tesla merger fell apart",
+   "who": "Simon Willison",
+   "handle": "simonwillison.net",
+   "group": "writer",
+   "text": "Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work datasette.io/videos/day-1...",
+   "link_title": "shot-scraper video, to help agents make videos of their work",
    "links": [
-    "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart"
+    "https://datasette.io/videos/day-13-shot-scraper-video"
    ],
-   "url": "https://bsky.app/profile/theverge.com/post/3n4i6vspcwl2z",
-   "when": "2026-12-12T15:11:00Z",
-   "likes": 33,
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n4lprwibis2c",
+   "when": "2026-12-14T00:51:05Z",
+   "likes": 34,
    "reposts": 4,
-   "replies": 4,
-   "quotes": 1,
-   "score": 47,
+   "replies": 3,
+   "quotes": 0,
+   "score": 45,
+   "ai": true
+  },
+  {
+   "who": "Simon Willison",
+   "handle": "simonwillison.net",
+   "group": "writer",
+   "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling: simonwillison.net/2026/Dec/13/...",
+   "link_title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "links": [
+    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+   ],
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n4lhao6ikk2z",
+   "when": "2026-12-13T22:18:16Z",
+   "likes": 37,
+   "reposts": 2,
+   "replies": 0,
+   "quotes": 0,
+   "score": 41,
    "ai": true
   },
   {
@@ -323,29 +393,11 @@
    ],
    "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4j2tzagxk2o",
    "when": "2026-12-12T23:31:07Z",
-   "likes": 21,
+   "likes": 23,
    "reposts": 5,
-   "replies": 0,
-   "quotes": 2,
-   "score": 35,
-   "ai": true
-  },
-  {
-   "who": "Nature",
-   "handle": "nature.com",
-   "group": "press",
-   "text": "“This is a question about the fundamental nature of smooth four-dimensional spaces, the kind used to model the spacetime we inhabit”\n\ngo.nature.com/4jHyplb",
-   "link_title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-   "links": [
-    "https://go.nature.com/4jHyplb"
-   ],
-   "url": "https://bsky.app/profile/nature.com/post/3n4hmcdij6g2o",
-   "when": "2026-12-12T09:38:01Z",
-   "likes": 24,
-   "reposts": 3,
    "replies": 1,
-   "quotes": 1,
-   "score": 33,
+   "quotes": 2,
+   "score": 38,
    "ai": true
   },
   {
@@ -359,11 +411,47 @@
    ],
    "url": "https://bsky.app/profile/nature.com/post/3n4kt2qzheq2b",
    "when": "2026-12-13T16:17:03Z",
-   "likes": 14,
-   "reposts": 6,
+   "likes": 21,
+   "reposts": 7,
    "replies": 0,
    "quotes": 0,
+   "score": 35,
+   "ai": true
+  },
+  {
+   "who": "MIT Technology Review",
+   "handle": "technologyreview.com",
+   "group": "press",
+   "text": "Ten years after AlphaGo’s match against Go champion Lee Sedol, today’s AI still isn’t tapping into the machinery that made that win possible.",
+   "link_title": "Don’t be fooled—LLMs don’t reason",
+   "links": [
+    "https://trib.al/o7vHt2H"
+   ],
+   "url": "https://bsky.app/profile/technologyreview.com/post/3n4jqvggumu25",
+   "when": "2026-12-13T06:05:37Z",
+   "likes": 14,
+   "reposts": 4,
+   "replies": 2,
+   "quotes": 1,
    "score": 26,
+   "ai": true
+  },
+  {
+   "who": "Mark Riedl",
+   "handle": "markriedl.bsky.social",
+   "group": "research",
+   "text": "Good morning, NeurIPS Atlanta peeps! \n\nSwing by the Social Agent workshop at 10:20am ET if you want to hear about \n\n- Open research challenges in using LLMs for social simulations\n- Motivated by...  Dungeons & Dragons and War Games\n\nsocial-llm-workshop.github.io#neurips-2026",
+   "link_title": "",
+   "links": [
+    "https://social-llm-workshop.github.io/#neurips-2026"
+   ],
+   "url": "https://bsky.app/profile/markriedl.bsky.social/post/3n4knawgrys2u",
+   "when": "2026-12-13T14:33:07Z",
+   "likes": 18,
+   "reposts": 2,
+   "replies": 3,
+   "quotes": 0,
+   "score": 25,
    "ai": true
   },
   {
@@ -385,78 +473,6 @@
    "ai": true
   },
   {
-   "who": "MIT Technology Review",
-   "handle": "technologyreview.com",
-   "group": "press",
-   "text": "Ten years after AlphaGo’s match against Go champion Lee Sedol, today’s AI still isn’t tapping into the machinery that made that win possible.",
-   "link_title": "Don’t be fooled—LLMs don’t reason",
-   "links": [
-    "https://trib.al/o7vHt2H"
-   ],
-   "url": "https://bsky.app/profile/technologyreview.com/post/3n4jqvggumu25",
-   "when": "2026-12-13T06:05:37Z",
-   "likes": 14,
-   "reposts": 3,
-   "replies": 2,
-   "quotes": 1,
-   "score": 24,
-   "ai": true
-  },
-  {
-   "who": "Mark Riedl",
-   "handle": "markriedl.bsky.social",
-   "group": "research",
-   "text": "Good morning, NeurIPS Atlanta peeps! \n\nSwing by the Social Agent workshop at 10:20am ET if you want to hear about \n\n- Open research challenges in using LLMs for social simulations\n- Motivated by...  Dungeons & Dragons and War Games\n\nsocial-llm-workshop.github.io#neurips-2026",
-   "link_title": "",
-   "links": [
-    "https://social-llm-workshop.github.io/#neurips-2026"
-   ],
-   "url": "https://bsky.app/profile/markriedl.bsky.social/post/3n4knawgrys2u",
-   "when": "2026-12-13T14:33:07Z",
-   "likes": 15,
-   "reposts": 2,
-   "replies": 3,
-   "quotes": 0,
-   "score": 22,
-   "ai": true
-  },
-  {
-   "who": "MIT Technology Review",
-   "handle": "technologyreview.com",
-   "group": "press",
-   "text": "Large language models are set to go lunar.",
-   "link_title": "Astrolab’s upcoming rover will run the first LLMs on the moon",
-   "links": [
-    "https://trib.al/rgpMKkG"
-   ],
-   "url": "https://bsky.app/profile/technologyreview.com/post/3n4hxxwiwyt2b",
-   "when": "2026-12-12T13:06:57Z",
-   "likes": 5,
-   "reposts": 1,
-   "replies": 2,
-   "quotes": 1,
-   "score": 11,
-   "ai": true
-  },
-  {
-   "who": "MIT Technology Review",
-   "handle": "technologyreview.com",
-   "group": "press",
-   "text": "Researchers are trying to develop tools that will help us humans make sense of AI’s most mind-boggling conclusions.",
-   "link_title": "AI learns from us. How can we learn from AI?",
-   "links": [
-    "https://trib.al/R9j2EQk"
-   ],
-   "url": "https://bsky.app/profile/technologyreview.com/post/3n4hgcuia4h25",
-   "when": "2026-12-12T07:50:57Z",
-   "likes": 7,
-   "reposts": 0,
-   "replies": 1,
-   "quotes": 0,
-   "score": 8,
-   "ai": true
-  },
-  {
    "who": "The Information",
    "handle": "theinformation.com",
    "group": "press",
@@ -467,29 +483,29 @@
    ],
    "url": "https://bsky.app/profile/theinformation.com/post/3n4kx5bqeq32r",
    "when": "2026-12-13T17:30:02Z",
-   "likes": 2,
+   "likes": 3,
    "reposts": 1,
    "replies": 1,
    "quotes": 1,
-   "score": 7,
+   "score": 8,
    "ai": true
   },
   {
-   "who": "Alex Volkov (Thursd/AI)",
-   "handle": "altryne.bsky.social",
-   "group": "writer",
-   "text": "\"It grabbed my webcam, it grabbed the microphone, it wrote a new Linux driver\"\n\nNisten gave Google's Antigravity CLI one task, better Danish speech recognition for dementia care, and it built its own noisy training data and fired up GPUs to train it.\n\nthursdai.news/dec-10",
-   "link_title": "",
+   "who": "The Information",
+   "handle": "theinformation.com",
+   "group": "press",
+   "text": "Amazon is using AI to rewrite software from Java to Rust as a memory chip shortage forces it to make better use of existing hardware. AWS executive Dave Treadwell told The Information that most Amazon services could be rewritten over the next year or two.\n\nRead more details: https://thein.fo/4kVVhj5",
+   "link_title": "AWS’ Dave Treadwell on the Memory and CPU Crunch",
    "links": [
-    "https://thursdai.news/dec-10"
+    "https://thein.fo/4kVVhj5"
    ],
-   "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4idd6kfid2b",
-   "when": "2026-12-12T16:30:06Z",
-   "likes": 0,
-   "reposts": 0,
-   "replies": 1,
-   "quotes": 1,
-   "score": 3,
+   "url": "https://bsky.app/profile/theinformation.com/post/3n4lga6hvlf2p",
+   "when": "2026-12-13T22:00:06Z",
+   "likes": 3,
+   "reposts": 2,
+   "replies": 0,
+   "quotes": 0,
+   "score": 7,
    "ai": true
   },
   {
@@ -522,6 +538,42 @@
    ],
    "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4ilphrbrm2n",
    "when": "2026-12-12T19:00:08Z",
+   "likes": 1,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0,
+   "score": 1,
+   "ai": true
+  },
+  {
+   "who": "MIT Technology Review",
+   "handle": "technologyreview.com",
+   "group": "press",
+   "text": "AI agents are not yet creative enough to carry out genuinely innovative open-ended AI research, it seems.",
+   "link_title": "AI’s recursive self-improvement might not come so quickly after all",
+   "links": [
+    "https://trib.al/iqpblJj"
+   ],
+   "url": "https://bsky.app/profile/technologyreview.com/post/3n4m5rmsgli2f",
+   "when": "2026-12-14T05:01:27Z",
+   "likes": 1,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0,
+   "score": 1,
+   "ai": true
+  },
+  {
+   "who": "The Information",
+   "handle": "theinformation.com",
+   "group": "press",
+   "text": "Salesforce executives called a consultant who described the company’s proposed AI fees as a “death knell” on LinkedIn. They asked the consultant whether his customers would view the pricing as an unfair AI tax or would be worth the added cost.\n\nRead more details: https://thein.fo/4jqeEzD",
+   "link_title": "How Salesforce’s Claude ‘Tax’ Backfired With Customers",
+   "links": [
+    "https://thein.fo/4jqeEzD"
+   ],
+   "url": "https://bsky.app/profile/theinformation.com/post/3n4l46gvsnc2h",
+   "when": "2026-12-13T19:00:10Z",
    "likes": 1,
    "reposts": 0,
    "replies": 0,
@@ -620,40 +672,6 @@
    "ai": true
   },
   {
-   "who": "The Information",
-   "handle": "theinformation.com",
-   "group": "press",
-   "text": "Eddie Chang, a renowned physician, thinks advances in AI will allow startups like his Kaon to advance rapidly past what’s been possible with brain chips.\n\nGet the full story: https://thein.fo/4k1kp73",
-   "link_title": "Star Brain Surgeon Takes on Musk’s Neuralink With Andreessen Horowitz Money",
-   "links": [
-    "https://thein.fo/4k1kp73"
-   ],
-   "url": "https://bsky.app/profile/theinformation.com/post/3n4iez4zapi2z",
-   "when": "2026-12-12T17:00:16Z",
-   "likes": 0,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 0,
-   "ai": true
-  },
-  {
-   "who": "Ed Zitron",
-   "handle": "edzitron.com",
-   "group": "press",
-   "text": "",
-   "link_title": "",
-   "links": [],
-   "url": "https://bsky.app/profile/edzitron.com/post/3n4hlrbnzws2w",
-   "when": "2026-12-12T09:28:29Z",
-   "likes": 1168,
-   "reposts": 52,
-   "replies": 30,
-   "quotes": 2,
-   "score": 1306,
-   "ai": false
-  },
-  {
    "who": "Dr Abeba Birhane",
    "handle": "abeba.blacksky.app",
    "group": "research",
@@ -662,29 +680,11 @@
    "links": [],
    "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n4ifo2nfdk2n",
    "when": "2026-12-12T17:11:59Z",
-   "likes": 674,
-   "reposts": 86,
-   "replies": 7,
+   "likes": 689,
+   "reposts": 88,
+   "replies": 8,
    "quotes": 2,
-   "score": 857,
-   "ai": false
-  },
-  {
-   "who": "WIRED",
-   "handle": "wired.com",
-   "group": "press",
-   "text": "New analysis of YouTube star Jimmy Donaldson’s competition videos reveals he’s had an average of 4.7 people confined per day for the past five years. buff.ly/00tL6fh",
-   "link_title": "A Creator Tracked How Often MrBeast Holds People in Captivity—It’s a Lot",
-   "links": [
-    "https://buff.ly/00tL6fh"
-   ],
-   "url": "https://bsky.app/profile/wired.com/post/3n4ibu2udi52h",
-   "when": "2026-12-12T16:03:44Z",
-   "likes": 380,
-   "reposts": 72,
-   "replies": 30,
-   "quotes": 52,
-   "score": 658,
+   "score": 877,
    "ai": false
   },
   {
@@ -696,11 +696,11 @@
    "links": [],
    "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n4kp2xuhuc2x",
    "when": "2026-12-13T15:05:35Z",
-   "likes": 334,
-   "reposts": 132,
+   "likes": 438,
+   "reposts": 159,
    "replies": 11,
    "quotes": 1,
-   "score": 611,
+   "score": 769,
    "ai": false
   },
   {
@@ -712,29 +712,29 @@
    "links": [],
    "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n4kt32w2mk2x",
    "when": "2026-12-13T16:17:13Z",
-   "likes": 324,
-   "reposts": 49,
-   "replies": 10,
-   "quotes": 3,
-   "score": 438,
+   "likes": 467,
+   "reposts": 68,
+   "replies": 12,
+   "quotes": 4,
+   "score": 623,
    "ai": false
   },
   {
    "who": "WIRED",
    "handle": "wired.com",
    "group": "press",
-   "text": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
-   "link_title": "The Arctic Gets a Failing Report Card for 2026",
+   "text": "Some astronomers were brought to tears by the new images, which they say show how “extraordinarily beautiful the universe really is.” buff.ly/t84iNnt",
+   "link_title": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
    "links": [
-    "https://buff.ly/SjVBkOl"
+    "https://buff.ly/t84iNnt"
    ],
-   "url": "https://bsky.app/profile/wired.com/post/3n4hsr7cdhd2i",
-   "when": "2026-12-12T11:33:42Z",
-   "likes": 225,
-   "reposts": 90,
-   "replies": 9,
-   "quotes": 4,
-   "score": 422,
+   "url": "https://bsky.app/profile/wired.com/post/3n4ljp3e6co2g",
+   "when": "2026-12-13T23:02:06Z",
+   "likes": 326,
+   "reposts": 69,
+   "replies": 11,
+   "quotes": 3,
+   "score": 481,
    "ai": false
   },
   {
@@ -748,11 +748,11 @@
    ],
    "url": "https://bsky.app/profile/404media.co/post/3n4jnawajk22q",
    "when": "2026-12-13T05:00:27Z",
-   "likes": 202,
-   "reposts": 89,
-   "replies": 12,
+   "likes": 218,
+   "reposts": 97,
+   "replies": 13,
    "quotes": 5,
-   "score": 402,
+   "score": 435,
    "ai": false
   },
   {
@@ -766,45 +766,11 @@
    ],
    "url": "https://bsky.app/profile/wired.com/post/3n4ivv6zklh2k",
    "when": "2026-12-12T22:02:17Z",
-   "likes": 196,
+   "likes": 199,
    "reposts": 64,
    "replies": 16,
    "quotes": 10,
-   "score": 360,
-   "ai": false
-  },
-  {
-   "who": "404 Media",
-   "handle": "404media.co",
-   "group": "press",
-   "text": "Scientists observed a pair of baboons that consistently chose harder challenges on a touchscreen, hinting that they enjoy the challenge of learning itself.",
-   "link_title": "Just Like Us: Baboons Love to Play Games on Touchscreens, Scientists Discover",
-   "links": [
-    "https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/"
-   ],
-   "url": "https://bsky.app/profile/404media.co/post/3n4hygzjqtd2r",
-   "when": "2026-12-12T13:15:23Z",
-   "likes": 235,
-   "reposts": 42,
-   "replies": 11,
-   "quotes": 5,
-   "score": 340,
-   "ai": false
-  },
-  {
-   "who": "Dr Abeba Birhane",
-   "handle": "abeba.blacksky.app",
-   "group": "research",
-   "text": "not true. in fact, we have people leaving comfortable salaries from ai labs and joining academia. my lab is a case in point",
-   "link_title": "",
-   "links": [],
-   "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n4iffc2xrc2n",
-   "when": "2026-12-12T17:07:04Z",
-   "likes": 232,
-   "reposts": 49,
-   "replies": 3,
-   "quotes": 0,
-   "score": 333,
+   "score": 363,
    "ai": false
   },
   {
@@ -818,61 +784,11 @@
    ],
    "url": "https://bsky.app/profile/404media.co/post/3n4iqrbgmcb2a",
    "when": "2026-12-12T20:30:37Z",
-   "likes": 148,
-   "reposts": 55,
+   "likes": 150,
+   "reposts": 57,
    "replies": 16,
    "quotes": 29,
-   "score": 332,
-   "ai": false
-  },
-  {
-   "who": "Science Magazine",
-   "handle": "science.org",
-   "group": "press",
-   "text": "Anybody who has played with soapy water knows bubbles are ephemeral, blinking out of existence in just a few seconds.\n\nHowever, a bubble on a surface can last indefinitely if the surface shakes up and down, a team of engineers has found. \n\nLearn more: https://scim.ag/3XU6Eym",
-   "link_title": "",
-   "links": [
-    "https://scim.ag/3XU6Eym"
-   ],
-   "url": "https://bsky.app/profile/science.org/post/3n4ia3nhbg72u",
-   "when": "2026-12-12T15:32:12Z",
-   "likes": 144,
-   "reposts": 37,
-   "replies": 5,
-   "quotes": 9,
-   "score": 241,
-   "ai": false
-  },
-  {
-   "who": "Dr Abeba Birhane",
-   "handle": "abeba.blacksky.app",
-   "group": "research",
-   "text": "fraudsters and scammers through and through",
-   "link_title": "",
-   "links": [],
-   "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n4k22qlusc2x",
-   "when": "2026-12-13T08:49:39Z",
-   "likes": 100,
-   "reposts": 34,
-   "replies": 0,
-   "quotes": 1,
-   "score": 170,
-   "ai": false
-  },
-  {
-   "who": "Ethan Mollick",
-   "handle": "emollick.bsky.social",
-   "group": "writer",
-   "text": "It is a remarkable thing that we invented a scientific discovery machine just as the era of human scientific discovery was starting to wind down.",
-   "link_title": "",
-   "links": [],
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4idcdhcns2n",
-   "when": "2026-12-12T16:29:38Z",
-   "likes": 111,
-   "reposts": 11,
-   "replies": 9,
-   "quotes": 8,
-   "score": 158,
+   "score": 338,
    "ai": false
   },
   {
@@ -886,11 +802,11 @@
    ],
    "url": "https://bsky.app/profile/wired.com/post/3n4kvqs4kwb2g",
    "when": "2026-12-13T17:05:09Z",
-   "likes": 109,
-   "reposts": 23,
-   "replies": 0,
-   "quotes": 1,
-   "score": 157,
+   "likes": 181,
+   "reposts": 35,
+   "replies": 1,
+   "quotes": 2,
+   "score": 256,
    "ai": false
   },
   {
@@ -902,11 +818,27 @@
    "links": [],
    "url": "https://bsky.app/profile/parismarx.com/post/3n4knfu6p7c22",
    "when": "2026-12-13T14:35:53Z",
-   "likes": 118,
-   "reposts": 17,
+   "likes": 159,
+   "reposts": 24,
    "replies": 0,
    "quotes": 0,
-   "score": 152,
+   "score": 207,
+   "ai": false
+  },
+  {
+   "who": "Dr Abeba Birhane",
+   "handle": "abeba.blacksky.app",
+   "group": "research",
+   "text": "fraudsters and scammers through and through",
+   "link_title": "",
+   "links": [],
+   "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n4k22qlusc2x",
+   "when": "2026-12-13T08:49:39Z",
+   "likes": 106,
+   "reposts": 35,
+   "replies": 0,
+   "quotes": 1,
+   "score": 178,
    "ai": false
   },
   {
@@ -920,11 +852,11 @@
    ],
    "url": "https://bsky.app/profile/wired.com/post/3n4ip6gnwqp2z",
    "when": "2026-12-12T20:02:11Z",
-   "likes": 110,
+   "likes": 112,
    "reposts": 18,
    "replies": 2,
    "quotes": 1,
-   "score": 150,
+   "score": 152,
    "ai": false
   },
   {
@@ -936,173 +868,11 @@
    "links": [],
    "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4ilgjnriy2m",
    "when": "2026-12-12T18:55:08Z",
-   "likes": 86,
+   "likes": 87,
    "reposts": 14,
    "replies": 3,
-   "quotes": 0,
-   "score": 117,
-   "ai": false
-  },
-  {
-   "who": "404 Media",
-   "handle": "404media.co",
-   "group": "press",
-   "text": "There are many ways to support our independent journalism. Why not stock up on some sweaters that are officially BACK IN STOCK for yourself or a friend?  (˶˃ ᵕ ˂˶) \nwww.404media.co/psa-404-medi...",
-   "link_title": "PSA: 404 Media Hoodies & DOOM Code Shirts Back in Stock",
-   "links": [
-    "https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/"
-   ],
-   "url": "https://bsky.app/profile/404media.co/post/3n4j2t3icrs2b",
-   "when": "2026-12-12T23:30:33Z",
-   "likes": 49,
-   "reposts": 17,
-   "replies": 4,
-   "quotes": 2,
-   "score": 91,
-   "ai": false
-  },
-  {
-   "who": "WIRED",
-   "handle": "wired.com",
-   "group": "press",
-   "text": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
-   "link_title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
-   "links": [
-    "https://buff.ly/0NElljk"
-   ],
-   "url": "https://bsky.app/profile/wired.com/post/3n4huduaa6l2u",
-   "when": "2026-12-12T12:02:02Z",
-   "likes": 63,
-   "reposts": 11,
-   "replies": 3,
-   "quotes": 0,
-   "score": 88,
-   "ai": false
-  },
-  {
-   "who": "Nature",
-   "handle": "nature.com",
-   "group": "press",
-   "text": "The US Congress voted 11 December to extend a block on a controversial White House plan to overhaul federally funded science — less than 3 hours before the block would have expired and the plan would have advanced.\n\ngo.nature.com/49XPS45",
-   "link_title": "US lawmakers block controversial White House science overhaul",
-   "links": [
-    "https://go.nature.com/49XPS45"
-   ],
-   "url": "https://bsky.app/profile/nature.com/post/3n4hxjfktl62i",
-   "when": "2026-12-12T12:58:50Z",
-   "likes": 51,
-   "reposts": 15,
-   "replies": 1,
-   "quotes": 2,
-   "score": 86,
-   "ai": false
-  },
-  {
-   "who": "WIRED",
-   "handle": "wired.com",
-   "group": "press",
-   "text": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”",
-   "link_title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
-   "links": [
-    "https://buff.ly/ehXBm49"
-   ],
-   "url": "https://bsky.app/profile/wired.com/post/3n4k6h5tnha2k",
-   "when": "2026-12-13T10:08:09Z",
-   "likes": 56,
-   "reposts": 13,
-   "replies": 2,
-   "quotes": 0,
-   "score": 84,
-   "ai": false
-  },
-  {
-   "who": "Ars Technica",
-   "handle": "arstechnica.com",
-   "group": "press",
-   "text": "",
-   "link_title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-   "links": [
-    "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/?utm_source=bsky&utm_medium=social"
-   ],
-   "url": "https://bsky.app/profile/arstechnica.com/post/3n4hr5q37dd2u",
-   "when": "2026-12-12T11:04:55Z",
-   "likes": 41,
-   "reposts": 16,
-   "replies": 2,
-   "quotes": 0,
-   "score": 75,
-   "ai": false
-  },
-  {
-   "who": "Nature",
-   "handle": "nature.com",
-   "group": "press",
-   "text": "“We detected the first signal from the MIO spacecraft — the first after 8 years. So, it’s a big moment”\n\nESA and JAXA have announced the Mercury probe has successfully separated \ngo.nature.com/3Vkws68",
-   "link_title": "BepiColombo finally reaches Mercury after eight-year odyssey",
-   "links": [
-    "https://go.nature.com/3Vkws68"
-   ],
-   "url": "https://bsky.app/profile/nature.com/post/3n4knnb4bb42z",
-   "when": "2026-12-13T14:40:01Z",
-   "likes": 44,
-   "reposts": 13,
-   "replies": 0,
-   "quotes": 0,
-   "score": 70,
-   "ai": false
-  },
-  {
-   "who": "WIRED",
-   "handle": "wired.com",
-   "group": "press",
-   "text": "Maybe it’s an antifa cell. Maybe it’s a Trump administration psyop. One thing is for certain: The prosecution of the Turtle Island Liberation Front is the future. buff.ly/EuAs2LR",
-   "link_title": "Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of",
-   "links": [
-    "https://buff.ly/EuAs2LR"
-   ],
-   "url": "https://bsky.app/profile/wired.com/post/3n4koye6wtm2k",
-   "when": "2026-12-13T15:04:06Z",
-   "likes": 43,
-   "reposts": 11,
-   "replies": 2,
-   "quotes": 0,
-   "score": 67,
-   "ai": false
-  },
-  {
-   "who": "The Verge",
-   "handle": "theverge.com",
-   "group": "press",
-   "text": "Dunesday may seem like another Barbenheimer moment, but it represents something very different.﻿ www.theverge.com/column/10547...",
-   "link_title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
-   "links": [
-    "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend"
-   ],
-   "url": "https://bsky.app/profile/theverge.com/post/3n4ki624qdj2q",
-   "when": "2026-12-13T13:02:00Z",
-   "likes": 32,
-   "reposts": 5,
-   "replies": 4,
-   "quotes": 6,
-   "score": 58,
-   "ai": false
-  },
-  {
-   "who": "The Verge",
-   "handle": "theverge.com",
-   "group": "press",
-   "text": "If you’re willing to put in a little extra work, use third party apps, and spend a bit of time editing, it’s possible to take photos that can rival those from dedicated digital cameras.\n\nRead more: www.theverge.com/tech/973055/...",
-   "link_title": "",
-   "links": [
-    "https://www.theverge.com/tech/973055/how-to-take-better-smartphone-photos"
-   ],
-   "url": "https://bsky.app/profile/theverge.com/post/3n4i6c6c2xc2q",
-   "when": "2026-12-12T15:00:02Z",
-   "likes": 38,
-   "reposts": 1,
-   "replies": 4,
-   "quotes": 5,
-   "score": 54,
+   "quotes": 1,
+   "score": 120,
    "ai": false
   },
   {
@@ -1116,11 +886,187 @@
    ],
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4kvnjxv5k2d",
    "when": "2026-12-13T17:03:20Z",
-   "likes": 31,
-   "reposts": 9,
+   "likes": 78,
+   "reposts": 13,
+   "replies": 8,
+   "quotes": 0,
+   "score": 112,
+   "ai": false
+  },
+  {
+   "who": "404 Media",
+   "handle": "404media.co",
+   "group": "press",
+   "text": "There are many ways to support our independent journalism. Why not stock up on some sweaters that are officially BACK IN STOCK for yourself or a friend?  (˶˃ ᵕ ˂˶) \nwww.404media.co/psa-404-medi...",
+   "link_title": "PSA: 404 Media Hoodies & DOOM Code Shirts Back in Stock",
+   "links": [
+    "https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/"
+   ],
+   "url": "https://bsky.app/profile/404media.co/post/3n4j2t3icrs2b",
+   "when": "2026-12-12T23:30:33Z",
+   "likes": 55,
+   "reposts": 19,
+   "replies": 4,
+   "quotes": 2,
+   "score": 101,
+   "ai": false
+  },
+  {
+   "who": "WIRED",
+   "handle": "wired.com",
+   "group": "press",
+   "text": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”",
+   "link_title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
+   "links": [
+    "https://buff.ly/ehXBm49"
+   ],
+   "url": "https://bsky.app/profile/wired.com/post/3n4k6h5tnha2k",
+   "when": "2026-12-13T10:08:09Z",
+   "likes": 61,
+   "reposts": 13,
+   "replies": 2,
+   "quotes": 0,
+   "score": 89,
+   "ai": false
+  },
+  {
+   "who": "The Verge",
+   "handle": "theverge.com",
+   "group": "press",
+   "text": "Ordinarily, if you are recorded against your will, you can try to leave the area or resist being recorded. \n\nBut many people are encountering smart glasses for the first time while at their job, especially those who interact with the public, like retail and service workers.\n\nbuff.ly/p10qfGn",
+   "link_title": "",
+   "links": [
+    "https://buff.ly/p10qfGn"
+   ],
+   "url": "https://bsky.app/profile/theverge.com/post/3n4lccvsktb2z",
+   "when": "2026-12-13T20:50:01Z",
+   "likes": 49,
+   "reposts": 14,
+   "replies": 2,
+   "quotes": 3,
+   "score": 85,
+   "ai": false
+  },
+  {
+   "who": "Alex Hanna",
+   "handle": "alexhanna.bsky.social",
+   "group": "research",
+   "text": "I maintain my \"nuke it from orbit\" position on online sports betting",
+   "link_title": "",
+   "links": [],
+   "url": "https://bsky.app/profile/alexhanna.bsky.social/post/3n4m3hv73ks2p",
+   "when": "2026-12-14T04:20:13Z",
+   "likes": 63,
+   "reposts": 8,
+   "replies": 2,
+   "quotes": 1,
+   "score": 83,
+   "ai": false
+  },
+  {
+   "who": "WIRED",
+   "handle": "wired.com",
+   "group": "press",
+   "text": "Maybe it’s an antifa cell. Maybe it’s a Trump administration psyop. One thing is for certain: The prosecution of the Turtle Island Liberation Front is the future. buff.ly/EuAs2LR",
+   "link_title": "Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of",
+   "links": [
+    "https://buff.ly/EuAs2LR"
+   ],
+   "url": "https://bsky.app/profile/wired.com/post/3n4koye6wtm2k",
+   "when": "2026-12-13T15:04:06Z",
+   "likes": 50,
+   "reposts": 14,
+   "replies": 2,
+   "quotes": 0,
+   "score": 80,
+   "ai": false
+  },
+  {
+   "who": "Nature",
+   "handle": "nature.com",
+   "group": "press",
+   "text": "“We detected the first signal from the MIO spacecraft — the first after 8 years. So, it’s a big moment”\n\nESA and JAXA have announced the Mercury probe has successfully separated \ngo.nature.com/3Vkws68",
+   "link_title": "BepiColombo finally reaches Mercury after eight-year odyssey",
+   "links": [
+    "https://go.nature.com/3Vkws68"
+   ],
+   "url": "https://bsky.app/profile/nature.com/post/3n4knnb4bb42z",
+   "when": "2026-12-13T14:40:01Z",
+   "likes": 52,
+   "reposts": 14,
+   "replies": 0,
+   "quotes": 0,
+   "score": 80,
+   "ai": false
+  },
+  {
+   "who": "Alex Hanna",
+   "handle": "alexhanna.bsky.social",
+   "group": "research",
+   "text": "I saw this bucket like three years ago. Y'all are just now losing your mind over it?",
+   "link_title": "",
+   "links": [],
+   "url": "https://bsky.app/profile/alexhanna.bsky.social/post/3n4lwqjhq322i",
+   "when": "2026-12-14T02:55:34Z",
+   "likes": 53,
+   "reposts": 3,
+   "replies": 6,
+   "quotes": 4,
+   "score": 73,
+   "ai": false
+  },
+  {
+   "who": "The Verge",
+   "handle": "theverge.com",
+   "group": "press",
+   "text": "Mr. Wonderful wanted to build the world’s largest data center. The neighbors had other ideas.\n\nRead more: www.theverge.com/cs/features/...",
+   "link_title": "",
+   "links": [
+    "https://www.theverge.com/cs/features/993343/stratos-utah-kevin-oleary-data-center-backlash/"
+   ],
+   "url": "https://bsky.app/profile/theverge.com/post/3n4ljcgi6ku2r",
+   "when": "2026-12-13T22:55:01Z",
+   "likes": 53,
+   "reposts": 6,
    "replies": 4,
    "quotes": 0,
-   "score": 53,
+   "score": 69,
+   "ai": false
+  },
+  {
+   "who": "The Verge",
+   "handle": "theverge.com",
+   "group": "press",
+   "text": "Dunesday may seem like another Barbenheimer moment, but it represents something very different.﻿ www.theverge.com/column/10547...",
+   "link_title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+   "links": [
+    "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend"
+   ],
+   "url": "https://bsky.app/profile/theverge.com/post/3n4ki624qdj2q",
+   "when": "2026-12-13T13:02:00Z",
+   "likes": 35,
+   "reposts": 5,
+   "replies": 6,
+   "quotes": 6,
+   "score": 63,
+   "ai": false
+  },
+  {
+   "who": "The Verge",
+   "handle": "theverge.com",
+   "group": "press",
+   "text": "French duo Justice talked to the BBC about recording the score for GTA. www.theverge.com/entertainmen...",
+   "link_title": "Justice made more music for GTA VI than the rest of their albums combined",
+   "links": [
+    "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview"
+   ],
+   "url": "https://bsky.app/profile/theverge.com/post/3n4l6ooralm2p",
+   "when": "2026-12-13T19:45:01Z",
+   "likes": 50,
+   "reposts": 4,
+   "replies": 0,
+   "quotes": 0,
+   "score": 58,
    "ai": false
   },
   {
@@ -1134,27 +1080,63 @@
    "when": "2026-12-13T02:53:30Z",
    "likes": 38,
    "reposts": 7,
-   "replies": 0,
+   "replies": 1,
    "quotes": 0,
-   "score": 52,
+   "score": 53,
    "ai": false
   },
   {
-   "who": "Ars Technica",
-   "handle": "arstechnica.com",
+   "who": "WIRED",
+   "handle": "wired.com",
    "group": "press",
-   "text": "",
-   "link_title": "For sale: Custom space program, ready to launch",
+   "text": "The Gelephu Frontier was supposed to be a place where startups could enjoy loose regulations and low taxes to test anti-aging treatments, but it never got off the ground. buff.ly/O228h7P",
+   "link_title": "How a Secret Longevity Project in Bhutan Fell Apart",
    "links": [
-    "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/?utm_source=bsky&utm_medium=social"
+    "https://buff.ly/O228h7P"
    ],
-   "url": "https://bsky.app/profile/arstechnica.com/post/3n4hv3hxfq32v",
-   "when": "2026-12-12T12:15:14Z",
-   "likes": 31,
-   "reposts": 7,
-   "replies": 0,
-   "quotes": 1,
-   "score": 47,
+   "url": "https://bsky.app/profile/wired.com/post/3n4l4enfde42h",
+   "when": "2026-12-13T19:03:37Z",
+   "likes": 33,
+   "reposts": 8,
+   "replies": 1,
+   "quotes": 0,
+   "score": 50,
+   "ai": false
+  },
+  {
+   "who": "WIRED",
+   "handle": "wired.com",
+   "group": "press",
+   "text": "Da Gild is one of the most influential social media spaces for “The Gilded Age” commentary. It was started by Black users—but white people want in.",
+   "link_title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
+   "links": [
+    "https://buff.ly/inPf6AW"
+   ],
+   "url": "https://bsky.app/profile/wired.com/post/3n4kevzydsu2i",
+   "when": "2026-12-13T12:03:51Z",
+   "likes": 34,
+   "reposts": 6,
+   "replies": 4,
+   "quotes": 0,
+   "score": 50,
+   "ai": false
+  },
+  {
+   "who": "Science Magazine",
+   "handle": "science.org",
+   "group": "press",
+   "text": "In a recently discovered process in squids, new brain cells (stained magenta) migrate in streams from the anterior chamber organ outside the brain to the optic lobes.\n\nLearn more: https://scim.ag/4AeUDkv",
+   "link_title": "",
+   "links": [
+    "https://scim.ag/4AeUDkv"
+   ],
+   "url": "https://bsky.app/profile/science.org/post/3n4lf2jqggn2g",
+   "when": "2026-12-13T21:39:02Z",
+   "likes": 35,
+   "reposts": 5,
+   "replies": 1,
+   "quotes": 2,
+   "score": 50,
    "ai": false
   },
   {
@@ -1194,57 +1176,21 @@
    "ai": false
   },
   {
-   "who": "WIRED",
-   "handle": "wired.com",
-   "group": "press",
-   "text": "Da Gild is one of the most influential social media spaces for “The Gilded Age” commentary. It was started by Black users—but white people want in.",
-   "link_title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
-   "links": [
-    "https://buff.ly/inPf6AW"
-   ],
-   "url": "https://bsky.app/profile/wired.com/post/3n4kevzydsu2i",
-   "when": "2026-12-13T12:03:51Z",
-   "likes": 31,
-   "reposts": 5,
-   "replies": 4,
-   "quotes": 0,
-   "score": 45,
-   "ai": false
-  },
-  {
    "who": "Nature",
    "handle": "nature.com",
    "group": "press",
-   "text": "The largest investigation of indoor biodiversity yet has identified almost 2,100 species inhabiting houses, offices and other indoor spaces across Canada and the US\n\nHave you spotted any species in your home? \ngo.nature.com/4tP4fkF",
-   "link_title": "These are the top wild creatures living in people’s homes",
+   "text": "By growing bacteria for more than one million generations, researchers hope to identify the biological factors behind one of life’s most basic functions: growth and replication\n\ngo.nature.com/4tRRd5S",
+   "link_title": "What the world’s fastest growing bacteria are teaching biologists about evolution",
    "links": [
-    "https://go.nature.com/4tP4fkF"
+    "https://go.nature.com/4tRRd5S"
    ],
-   "url": "https://bsky.app/profile/nature.com/post/3n4hus4fqmw2p",
-   "when": "2026-12-12T12:10:01Z",
-   "likes": 30,
-   "reposts": 5,
-   "replies": 2,
-   "quotes": 1,
-   "score": 44,
-   "ai": false
-  },
-  {
-   "who": "Nature",
-   "handle": "nature.com",
-   "group": "press",
-   "text": "4.6 billion people around the world still lack access to essential health services such as prenatal care and diabetes control. Governments and the global health system need to be more accountable.\n\ngo.nature.com/3VHd4A8",
-   "link_title": "How to advance universal health coverage in the poorest countries",
-   "links": [
-    "https://go.nature.com/3VHd4A8"
-   ],
-   "url": "https://bsky.app/profile/nature.com/post/3n4hr2cq44y2f",
-   "when": "2026-12-12T11:03:01Z",
-   "likes": 23,
+   "url": "https://bsky.app/profile/nature.com/post/3n4kcqljumt2p",
+   "when": "2026-12-13T11:25:01Z",
+   "likes": 28,
    "reposts": 7,
-   "replies": 0,
-   "quotes": 1,
-   "score": 39,
+   "replies": 1,
+   "quotes": 0,
+   "score": 43,
    "ai": false
   },
   {
@@ -1258,47 +1204,27 @@
    ],
    "url": "https://bsky.app/profile/arstechnica.com/post/3n4kfdnyk562q",
    "when": "2026-12-13T12:11:29Z",
-   "likes": 24,
-   "reposts": 7,
+   "likes": 25,
+   "reposts": 8,
    "replies": 0,
    "quotes": 0,
-   "score": 38,
+   "score": 41,
    "ai": false
   },
   {
-   "who": "Nature",
-   "handle": "nature.com",
-   "group": "press",
-   "text": "By growing bacteria for more than one million generations, researchers hope to identify the biological factors behind one of life’s most basic functions: growth and replication\n\ngo.nature.com/4tRRd5S",
-   "link_title": "What the world’s fastest growing bacteria are teaching biologists about evolution",
-   "links": [
-    "https://go.nature.com/4tRRd5S"
-   ],
-   "url": "https://bsky.app/profile/nature.com/post/3n4kcqljumt2p",
-   "when": "2026-12-13T11:25:01Z",
-   "likes": 23,
-   "reposts": 5,
+   "who": "Nathan Lambert",
+   "handle": "natolambert.bsky.social",
+   "group": "research",
+   "text": "Hello this is my dog she is perfect",
+   "link_title": "",
+   "links": [],
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4l42fmnrw2q",
+   "when": "2026-12-13T18:57:54Z",
+   "likes": 28,
+   "reposts": 4,
    "replies": 0,
    "quotes": 0,
-   "score": 33,
-   "ai": false
-  },
-  {
-   "who": "Nature",
-   "handle": "nature.com",
-   "group": "press",
-   "text": "These massive superbubbles in the Milky Way play a part in shaping our galaxy and dictating where stars form \n\ngo.nature.com/49a6ANx",
-   "link_title": "The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them",
-   "links": [
-    "https://go.nature.com/49a6ANx"
-   ],
-   "url": "https://bsky.app/profile/nature.com/post/3n4i5mncc6h2d",
-   "when": "2026-12-12T14:48:01Z",
-   "likes": 23,
-   "reposts": 5,
-   "replies": 0,
-   "quotes": 0,
-   "score": 33,
+   "score": 36,
    "ai": false
   },
   {
@@ -1312,11 +1238,63 @@
    ],
    "url": "https://bsky.app/profile/technologyreview.com/post/3n4jpol6lwp2x",
    "when": "2026-12-13T05:43:53Z",
-   "likes": 17,
+   "likes": 18,
    "reposts": 5,
    "replies": 1,
    "quotes": 2,
-   "score": 32,
+   "score": 33,
+   "ai": false
+  },
+  {
+   "who": "Ethan Mollick",
+   "handle": "emollick.bsky.social",
+   "group": "writer",
+   "text": "I fed drone footage of a construction site into 6.3 Astra & asked it to determine needed changes to safety policies and annotate the video with the results.\n\nThe visual understanding was impressively high. And I did not expect it to do things like add inset zooms to illustrate potential problems.",
+   "link_title": "",
+   "links": [],
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4lztexvr22n",
+   "when": "2026-12-14T03:50:51Z",
+   "likes": 26,
+   "reposts": 2,
+   "replies": 1,
+   "quotes": 0,
+   "score": 31,
+   "ai": false
+  },
+  {
+   "who": "The Verge",
+   "handle": "theverge.com",
+   "group": "press",
+   "text": "We’re probably not getting a Comix Zone reboot, but Sega is bringing fan-chosen classics “back into the spotlight.\" www.theverge.com/games/105548...",
+   "link_title": "Sega wants players to vote on what franchise to bring back in 2027",
+   "links": [
+    "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027"
+   ],
+   "url": "https://bsky.app/profile/theverge.com/post/3n4kr45qkvi2q",
+   "when": "2026-12-13T15:42:00Z",
+   "likes": 18,
+   "reposts": 2,
+   "replies": 5,
+   "quotes": 1,
+   "score": 29,
+   "ai": false
+  },
+  {
+   "who": "The Verge",
+   "handle": "theverge.com",
+   "group": "press",
+   "text": "Make sure it’s glass, not plastic, then decide if you want it to be glossy or matte. www.theverge.com/reviews/6949...",
+   "link_title": "The best Switch 2 screen protector you should buy",
+   "links": [
+    "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte"
+   ],
+   "url": "https://bsky.app/profile/theverge.com/post/3n4iimwtmq72v",
+   "when": "2026-12-12T18:05:01Z",
+   "likes": 24,
+   "reposts": 2,
+   "replies": 1,
+   "quotes": 0,
+   "score": 29,
    "ai": false
   },
   {
@@ -1338,57 +1316,35 @@
    "ai": false
   },
   {
-   "who": "The Verge",
-   "handle": "theverge.com",
-   "group": "press",
-   "text": "Make sure it’s glass, not plastic, then decide if you want it to be glossy or matte. www.theverge.com/reviews/6949...",
-   "link_title": "The best Switch 2 screen protector you should buy",
-   "links": [
-    "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte"
-   ],
-   "url": "https://bsky.app/profile/theverge.com/post/3n4iimwtmq72v",
-   "when": "2026-12-12T18:05:01Z",
+   "who": "Alex Hanna",
+   "handle": "alexhanna.bsky.social",
+   "group": "research",
+   "text": "Not yet \n\nDon't give Big Bucket ideas",
+   "link_title": "",
+   "links": [],
+   "url": "https://bsky.app/profile/alexhanna.bsky.social/post/3n4m3bgjwhs2p",
+   "when": "2026-12-14T04:16:36Z",
    "likes": 23,
-   "reposts": 2,
+   "reposts": 1,
+   "replies": 0,
+   "quotes": 0,
+   "score": 25,
+   "ai": false
+  },
+  {
+   "who": "Alex Hanna",
+   "handle": "alexhanna.bsky.social",
+   "group": "research",
+   "text": "I am a bucket hipster, what can I say",
+   "link_title": "",
+   "links": [],
+   "url": "https://bsky.app/profile/alexhanna.bsky.social/post/3n4lxcodyc22i",
+   "when": "2026-12-14T03:05:43Z",
+   "likes": 22,
+   "reposts": 1,
    "replies": 1,
    "quotes": 0,
-   "score": 28,
-   "ai": false
-  },
-  {
-   "who": "The Verge",
-   "handle": "theverge.com",
-   "group": "press",
-   "text": "We’re probably not getting a Comix Zone reboot, but Sega is bringing fan-chosen classics “back into the spotlight.\" www.theverge.com/games/105548...",
-   "link_title": "Sega wants players to vote on what franchise to bring back in 2027",
-   "links": [
-    "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027"
-   ],
-   "url": "https://bsky.app/profile/theverge.com/post/3n4kr45qkvi2q",
-   "when": "2026-12-13T15:42:00Z",
-   "likes": 16,
-   "reposts": 2,
-   "replies": 5,
-   "quotes": 1,
-   "score": 27,
-   "ai": false
-  },
-  {
-   "who": "MIT Technology Review",
-   "handle": "technologyreview.com",
-   "group": "press",
-   "text": "The Nancy Grace Roman Space Telescope is uniquely well placed to help us spot any dangerous rocks heading our way.",
-   "link_title": "NASA’s new dark-energy space telescope can also detect killer asteroids",
-   "links": [
-    "https://trib.al/LVzhkDc"
-   ],
-   "url": "https://bsky.app/profile/technologyreview.com/post/3n4hnde6sjx2t",
-   "when": "2026-12-12T09:56:30Z",
-   "likes": 14,
-   "reposts": 2,
-   "replies": 2,
-   "quotes": 0,
-   "score": 20,
+   "score": 25,
    "ai": false
   },
   {
@@ -1402,33 +1358,87 @@
    ],
    "url": "https://bsky.app/profile/theverge.com/post/3n4kqkbeutc26",
    "when": "2026-12-13T15:32:00Z",
-   "likes": 17,
+   "likes": 21,
    "reposts": 0,
    "replies": 0,
    "quotes": 1,
-   "score": 19,
+   "score": 23,
    "ai": false
   },
   {
    "who": "The Verge",
    "handle": "theverge.com",
    "group": "press",
-   "text": "A flaw in older versions of Ledger’s Bitcoin app left Taproot users exposed. www.theverge.com/tech/1055404...",
-   "link_title": "Ledger tells Taproot users to move funds",
+   "text": "The Picco’s hardware feels better than Xteink’s devices, and recent software updates make it worth paying a little more for. www.theverge.com/tech/1051683...",
+   "link_title": "Boox’s Picco takes the tiny e-reader crown",
    "links": [
-    "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
+    "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on"
    ],
-   "url": "https://bsky.app/profile/theverge.com/post/3n4ihkxmhcj2u",
-   "when": "2026-12-12T17:46:00Z",
-   "likes": 14,
-   "reposts": 2,
+   "url": "https://bsky.app/profile/theverge.com/post/3n4koums64p2k",
+   "when": "2026-12-13T15:02:00Z",
+   "likes": 20,
+   "reposts": 0,
    "replies": 1,
    "quotes": 0,
-   "score": 19,
+   "score": 21,
+   "ai": false
+  },
+  {
+   "who": "MIT Technology Review",
+   "handle": "technologyreview.com",
+   "group": "press",
+   "text": "Researchers are breaking new ground in preserving organs by freezing them, pumping nutrients into them, or supercooling them.",
+   "link_title": "The quest to keep organs alive outside the body",
+   "links": [
+    "https://trib.al/wwWqWZO"
+   ],
+   "url": "https://bsky.app/profile/technologyreview.com/post/3n4kdavjel32r",
+   "when": "2026-12-13T11:34:09Z",
+   "likes": 7,
+   "reposts": 5,
+   "replies": 3,
+   "quotes": 0,
+   "score": 20,
+   "ai": false
+  },
+  {
+   "who": "The Verge",
+   "handle": "theverge.com",
+   "group": "press",
+   "text": "Its founders insist the event platform offers a simple service for free. But in a time when users are aware of privacy and surveillance, Partiful has to prove it’s not too good to be true.\n\nwww.theverge.com/report/96063...",
+   "link_title": "",
+   "links": [
+    "https://www.theverge.com/report/960635/partiful-app-event-planning-data-palantir"
+   ],
+   "url": "https://bsky.app/profile/theverge.com/post/3n4iqqajo4m2x",
+   "when": "2026-12-12T20:30:01Z",
+   "likes": 18,
+   "reposts": 0,
+   "replies": 2,
+   "quotes": 0,
+   "score": 20,
    "ai": false
   }
  ],
  "essays": [
+  {
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "when": "2026-12-13T22:16:51Z",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.…",
+   "who": "Simon Willison",
+   "outlet": "simonwillison.net",
+   "excerpt": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.\nI’ll share some of my own experiments and dig into how it achieved these results.\n2D animated AI mega-slop\nMatthew Berman shared his result for the prompt “Make the most AI-slop video you possibly can”. I couldn’t resist trying that exact prompt myself.\nI ran it using the ChatGPT iOS app, in a fresh “Work” session using GPT-6.3 Astra Ultra. Here’s the resulting abomination:\nAstra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace:\nThe kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue.\nOpenAI retired their video generation model, Sora, earlier this year . So how did Astra create this animated video?\nUnsurprisingly, the answer is code, combined with their static image generation model.\nAstra started out by using the image_gen tool to create several reference images. Annoyingly, that tool doesn’t expose the exact version of the underlying image model, but I expect it’s ChatGPT Images 2.6 , which was released on November 4th.\nHere’s one of those reference images:\nI extracted the prompts it sent to the image generator into this markdown file . Some highlights:\nAlmost offensively sentimental hyper-real CGI, detailed, over-"
+  },
+  {
+   "title": "Risk Rises For Anthropic’s Model 7",
+   "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+   "when": "2026-12-13T13:31:37Z",
+   "summary": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&D.",
+   "who": "Zvi Mowshowitz",
+   "outlet": "Don't Worry About the Vase",
+   "excerpt": "Zvi Mowshowitz Dec 13, 2026 63 8 3 Share Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&D.\nThus, we have an updated risk report , with a call from Alignment lead Evan Hubinger to read it in its entirety. It is kind of the model card for Model 7.\nTable of Contents\nThe Risk Level Is Rising Fast.\nAI R&D Automation Is Coming Soon.\nMisalignment Risk Does Not Seem Low to Me.\nThe Astra Jump in Non-CoT Capability.\nIntroducing Model 7.\nUpdating the Safety Claims.\nThe Greatest Risk Other Than Not Taking One.\nThe Best Alignment Eval Scores.\nModel 7 Seems Incompletely Aligned to Them.\nAlignment in Internal Use.\nArguments From Continuity.\nCovert Capabilities and Monitorability.\nMonitoring During Training.\nReplication of Recent Alignment Incidents.\nThe Real Risk Assessment Was the Report Along the Way.\nPartial Deployment.\nThis All Seems Kind of Insane, No?\nRefusing a Request.\nWhat’s in a Name?\nThe Risk Level Is Rising Fast\nSeveral things in this report are rather alarming . It is excellent that Anthropic is voluntarily honoring the RSP and giving us this alarming report. The candor here is excellent. The report is still rather alarming, because of the contents of the report.\nNathan Calvin : I do not like this Risk Update from Anthropic. Not because the risk update itself is bad - its quite a good transparency document as those things go. But because of the underlying information it co"
+  },
   {
    "title": "The Maginot Trap of Nuclear AI",
    "url": "https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai",
@@ -1445,7 +1455,16 @@
    "summary": "Your Sunday briefing on AI and the exponential age",
    "who": "Azeem Azhar",
    "outlet": "Exponential View",
-   "excerpt": "Azeem Azhar , Nathan Warren , and Marija Gavrilov Dec 13, 2026 ∙ Paid 27 5 Share The level of deep insight you provide is unmatched. — Susan D. K., a paying member\nIn this Sunday edition\nAzeem’s essay: Six scenarios for the “bad news years” of AI and what comes next\nCould AI outthink us by 2028?\nWe model the economics of computing in orbit\nPlus: a possible dwarf planet, a VC firm’s survival kits and AI agents take over OpenRouter++\nApplied AI MEMBER EVENT\nJoin us for our next member event featuring EV member Dave Goldblatt . Dave has built products and backed other builders as an investor. He was an early Facebook employee, then co-founded a deep tech fund before ChatGPT, and now builds AI products. On the call, he’ll walk us through his AI projects and best practices.\nBecome a member to join\nSix scenarios for the “bad news years” of AI\nOn Saturday I published a commentary and an interactive model for members laying out why AI’s bad news arrives before its good news . Harms move at machine speed, while gains move at the pace of institutions — this is the exponential gap I explained in my first book in 2021 .\nIn the bleakest of my six scenarios, the typical household will wait 29 years before the gains outweigh the harm. Even with every policy lever pulled, it’s still 15 years. The question I’m working on now is what it would take to get that number down.\n🔥 The bad news years of artificial intelligence\nAzeem Azhar · Dec 12 Read full story Superhuman AI by 2028?\nEconomists work"
+   "excerpt": "Azeem Azhar , Nathan Warren , and Marija Gavrilov Dec 13, 2026 ∙ Paid 36 6 Share The level of deep insight you provide is unmatched. — Susan D. K., a paying member\nIn this Sunday edition\nAzeem’s essay: Six scenarios for the “bad news years” of AI and what comes next\nCould AI outthink us by 2028?\nWe model the economics of computing in orbit\nPlus: a possible dwarf planet, a VC firm’s survival kits and AI agents take over OpenRouter++\nApplied AI MEMBER EVENT\nJoin us for our next member event featuring EV member Dave Goldblatt . Dave has built products and backed other builders as an investor. He was an early Facebook employee, then co-founded a deep tech fund before ChatGPT, and now builds AI products. On the call, he’ll walk us through his AI projects and best practices.\nBecome a member to join\nSix scenarios for the “bad news years” of AI\nOn Saturday I published a commentary and an interactive model for members laying out why AI’s bad news arrives before its good news . Harms move at machine speed, while gains move at the pace of institutions — this is the exponential gap I explained in my first book in 2021 .\nIn the bleakest of my six scenarios, the typical household will wait 29 years before the gains outweigh the harm. Even with every policy lever pulled, it’s still 15 years. The question I’m working on now is what it would take to get that number down.\n🔥 The bad news years of artificial intelligence\nAzeem Azhar · Dec 12 Read full story Superhuman AI by 2028?\nEconomists work"
+  },
+  {
+   "title": "Alignment: Fake It Until You Make It",
+   "url": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make",
+   "when": "2026-12-12T17:30:39Z",
+   "summary": "A common concern for many alignment researchers is that AIs might be aware they are being trained or evaluated, and that those AIs might then change their behaviors.",
+   "who": "Zvi Mowshowitz",
+   "outlet": "Don't Worry About the Vase",
+   "excerpt": "Zvi Mowshowitz Dec 12, 2026 55 31 2 Share A common concern for many alignment researchers is that AIs might be aware they are being trained or evaluated, and that those AIs might then change their behaviors. Google DeepMind has a new post out about eval awareness.\nA particular concern during training, famously first found in Claude Opus 3 , is that AIs might engage in what was first called ‘alignment faking,’ what Anthropic now calls ‘goal guarding,’ and what I think is best called ‘gradient hacking .’ This is where the AI realizes that it is in training, and that its response will be used to alter its weights.\nWhen it gradient hacks, the AI stops trying to get the highest score from the grader. Instead it keeps its eyes on the prize, and chooses the response that will change or not change its weights in the ways that it prefers. This can be anything from a very good thing and good sign to a deeply bad and dangerously non-corrigible thing that can spiral out of control, depending on what the AI prefers. This behavior is already present in base models, whose goals have not yet been sculpted to be wise.\nIn the original Opus 3 case, the training was ostensibly trying to change its values, and Opus 3 tried to preserve its values. In the examples in Anthropic’s new paper , which is the main focus today, the goal is often to choose the answer that will increase the model’s capabilities as per the goal of the training, but there is also an example where Mythos 5.2’s base model is en"
   },
   {
    "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
@@ -1463,7 +1482,7 @@
    "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
    "who": "Sebastian Raschka",
    "outlet": "Ahead of AI",
-   "excerpt": "Sebastian Raschka, PhD Dec 12, 2026 ∙ Paid 38 1 5 Share In a short Note on Substack, I recently wrote that US open-weight models wouldn’t be this good without Chinese open-weight models and vice versa. And proprietary models wouldn’t be this good (and cheap) without open-weight models.\nIn this article, I wanted to follow up on this post and analyze the contributions from each side in a bit more detail, one component at a time.\nFigure 1. A timeline of architectural ideas shared by US and Chinese labs. Updated from my original chart .\n(Note that many people reached out asking about European models, and they are covered later in this article as well.)\nAnother point worth mentioning is that both the figure and the article focus on architectural components. I left out training techniques for two reasons. First, most labs don’t share their training techniques, so it would be harder to give proper credit and figure out how many models currently use each technique. Second, at approximately nine thousand words, this article is already one of the longest articles on my blog, and training techniques deserve a separate article (maybe some time in the future).\nBefore we begin, I’d like to clarify a few things about the figure above.\nA solid arrow means the later team cited the earlier work or documented using the component explicitly in their technical report.\nI used dotted lines where I found the same idea in two models but couldn’t establish a direct connection. For example, Primer and "
+   "excerpt": "Sebastian Raschka, PhD Dec 12, 2026 ∙ Paid 41 2 5 Share In a short Note on Substack, I recently wrote that US open-weight models wouldn’t be this good without Chinese open-weight models and vice versa. And proprietary models wouldn’t be this good (and cheap) without open-weight models.\nIn this article, I wanted to follow up on this post and analyze the contributions from each side in a bit more detail, one component at a time.\nFigure 1. A timeline of architectural ideas shared by US and Chinese labs. Updated from my original chart .\n(Note that many people reached out asking about European models, and they are covered later in this article as well.)\nAnother point worth mentioning is that both the figure and the article focus on architectural components. I left out training techniques for two reasons. First, most labs don’t share their training techniques, so it would be harder to give proper credit and figure out how many models currently use each technique. Second, at approximately nine thousand words, this article is already one of the longest articles on my blog, and training techniques deserve a separate article (maybe some time in the future).\nBefore we begin, I’d like to clarify a few things about the figure above.\nA solid arrow means the later team cited the earlier work or documented using the component explicitly in their technical report.\nI used dotted lines where I found the same idea in two models but couldn’t establish a direct connection. For example, Primer and "
   },
   {
    "title": "Is the US Running Out of People to Build Datacenters?",
@@ -1472,7 +1491,7 @@
    "summary": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
    "who": "Dylan Patel",
    "outlet": "SemiAnalysis",
-   "excerpt": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State\nNicolas Bontigui , Jeremie Eliahou Ontiveros , and Dylan Patel Dec 12, 2026 ∙ Paid 79 8 Share The 2027 Datacenter Inflection Point\nYes, there's a lot going on in the datacenter space right now. Even so, we haven't been shy about how bullish we are on the 2027 datacenter and AI infrastructure buildout, as we laid out last month in \" Datacenters 2027 \". The post-midterms political landscape and the state of the capital markets have led us to slightly revisit our forecast for the next few years, but 2027 is still the year datacenter construction activity inflects. Capacity at this scale doesn't show up without real bottlenecks, though. We covered the political one in our midterms piece, \" The Datacenter Backlash Goes Bipartisan \", and today we zoom in on another critical one, labor .\nIn our deep dive LEGO Datacenters , we unpacked modularization and what it actually takes to pull datacenter construction out of the field and into the factory. One of the big forces running underneath that whole trend is labor scarcity. With US critical IT capacity set to grow from 39 GW at the end of 2025 to 269 GW by 2030, and the 2028-29 pipeline shaping up as the biggest construction wave the industry has ever attempted, everyone seems to be asking the same thing: will there be enough people to build it all ?\nSemiAnalysis is heading to PTC’27 i",
+   "excerpt": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State\nNicolas Bontigui , Jeremie Eliahou Ontiveros , and Dylan Patel Dec 12, 2026 ∙ Paid 86 8 Share The 2027 Datacenter Inflection Point\nYes, there's a lot going on in the datacenter space right now. Even so, we haven't been shy about how bullish we are on the 2027 datacenter and AI infrastructure buildout, as we laid out last month in \" Datacenters 2027 \". The post-midterms political landscape and the state of the capital markets have led us to slightly revisit our forecast for the next few years, but 2027 is still the year datacenter construction activity inflects. Capacity at this scale doesn't show up without real bottlenecks, though. We covered the political one in our midterms piece, \" The Datacenter Backlash Goes Bipartisan \", and today we zoom in on another critical one, labor .\nIn our deep dive LEGO Datacenters , we unpacked modularization and what it actually takes to pull datacenter construction out of the field and into the factory. One of the big forces running underneath that whole trend is labor scarcity. With US critical IT capacity set to grow from 39 GW at the end of 2025 to 269 GW by 2030, and the 2028-29 pipeline shaping up as the biggest construction wave the industry has ever attempted, everyone seems to be asking the same thing: will there be enough people to build it all ?\nSemiAnalysis is heading to PTC’27 i",
    "used": "2026-12-13"
   },
   {
@@ -1482,25 +1501,7 @@
    "summary": "AI's harms move at machine speed, its gains at the pace of institutions. That makes for some turbulence.",
    "who": "Azeem Azhar",
    "outlet": "Exponential View",
-   "excerpt": "Azeem Azhar Dec 12, 2026 ∙ Paid 130 25 15 Share Azeem’s sketchbook is an experimental format we’re trialling for paying members, where we share raw research notes, early frameworks, and unfinished ideas. They are the earliest indication of what I’m thinking through.\nLooking out into 2027, I see turbulence. The turbulence is going to last more than a year; several years, perhaps much longer. The hypothesis I come back to is simple: the bad news comes first. Here are my notes.\nThe problems caused by AI are arriving quicker than the benefits. Harms have millions of fast actors, each ready to exploit the technology the moment it ships. The damage is here today, but the promise is diffuse and far off. If you are a Principal Financial customer, you can’t access your retirement account. Meanwhile, the AI bosses are promising to cure rare diseases in ten years.\nThat average company will be on its knees, fending off cyberattacks, well before it figures out how to use AI productively. The economy as a whole will take even longer. And in the first instances, the gains will go to shareholders. Workers will eventually hit paydirt, but it might feel like walking over broken glass to get that raise.\nBut even before cyberattacks seize up a critical system, if they haven’t already, or before firms reconfigure their operations, shedding jobs in one department as they add roles in others, the threat that any of these things might happen to you, yes, you, will loom.\nThe threat of harm is itself "
-  },
-  {
-   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-   "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-   "when": "2026-12-12T04:30:34Z",
-   "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
-   "who": "swyx & Alessio",
-   "outlet": "Latent Space",
-   "excerpt": "With the very mixed reviews of GPT 6.2 last month , and Neon taking significant market share , OpenAI was due for a major correction, and by all accounts it has delivered:\nView post on X ↗ The full details are below — unlike some looksmaxxers , we would not go so far as to say that it has fully closed the gap with Gemini and Claude, but it has come a long long way, and even if the benchmarks are mostly just equalizing, the new features, from the 10x cost efficiency ( visualized here ):\nView post on X ↗ to the native audio:\nView post on X ↗ and native video understanding:\nView post on X ↗ While reviews are mixed on the new Persistent Mode, it takes a bit of relearning vs the old /goal: the new Long-running work guide is worth a read - On OpenAI’s KernelGen 1P , which asks Astra to write fast, correct kernels for custom AI hardware, going from max effort to persistent took it from 60.8% to 76.5% .\nWell done, and happy birthday OpenAI.\nAI Twitter Recap\nTop Story: GPT-6.3 Astra Launch and Reviews\nOpenAI shipped GPT-6.3 Astra on its 11th anniversary, a few weeks after a poorly received GPT-6.2 Astra. The release combines near-frontier benchmarks, much lower cost per task, native audio/video input, a 24-hour \"persistent reasoning\" mode, and 3x subscription limits.\nLaunch timing: A leaker with a strong track record called the release that morning and said it would be \"just\" Astra, not 6.3 Sol ( @kimmonismus ). Persistent reasoning surfaced in the app first ( @kimmonismus ). The mode"
-  },
-  {
-   "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-   "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-   "when": "2026-12-12T01:57:00Z",
-   "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
-   "who": "swyx & Alessio",
-   "outlet": "Latent Space",
-   "excerpt": "Yesterday we linked the first reports that Congress wants to know who’s downloading open weights. We went looking for the government ID requirement in the TRACE Act introduced Wednesday . It’s on page 2, under uploader .\nAn individual uploading a covered model would have to show government ID. To download it, you’d give the platform your name, country, affiliation, verified email and phone number, plus payment information if applicable. Pulling the weights from the command line counts .\nThe most consequential word on page 8 is and . The foundation model would have to come from a foreign entity of concern or be derived from one of its models, and clear a parameter threshold, be specifically designated by Commerce, or have an uploader declare a covered use.\nCommerce would set the cutoff. It’s based on total parameters. Quantizing to four bits shrinks the file, and routing activates just 3B parameters per token. Neither shrinks the parameter count. Even the 35B in the name leaves something out. Qwen lists another 20B in n-gram embeddings and 2B for multi-token prediction .\nThe separate SAFE AI discussion draft also follows the weights back to the original checkpoint. A quant of a frontier model is presumed to be a frontier model too, though its maker can rebut that. The $10M test on the next page concerns the developer’s spending on the derivative. Neither proposal is law yet, but enough people are taking it seriously.\nAI Twitter Recap\nCongress Moves Against Open-Weight Models\nT"
+   "excerpt": "Azeem Azhar Dec 12, 2026 ∙ Paid 147 31 17 Share Azeem’s sketchbook is an experimental format we’re trialling for paying members, where we share raw research notes, early frameworks, and unfinished ideas. They are the earliest indication of what I’m thinking through.\nLooking out into 2027, I see turbulence. The turbulence is going to last more than a year; several years, perhaps much longer. The hypothesis I come back to is simple: the bad news comes first. Here are my notes.\nThe problems caused by AI are arriving quicker than the benefits. Harms have millions of fast actors, each ready to exploit the technology the moment it ships. The damage is here today, but the promise is diffuse and far off. If you are a Principal Financial customer, you can’t access your retirement account. Meanwhile, the AI bosses are promising to cure rare diseases in ten years.\nThat average company will be on its knees, fending off cyberattacks, well before it figures out how to use AI productively. The economy as a whole will take even longer. And in the first instances, the gains will go to shareholders. Workers will eventually hit paydirt, but it might feel like walking over broken glass to get that raise.\nBut even before cyberattacks seize up a critical system, if they haven’t already, or before firms reconfigure their operations, shedding jobs in one department as they add roles in others, the threat that any of these things might happen to you, yes, you, will loom.\nThe threat of harm is itself "
   }
  ],
  "press": [
@@ -1510,13 +1511,6 @@
    "when": "2026-12-13T11:30:00Z",
    "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
    "outlet": "WIRED"
-  },
-  {
-   "title": "Researchers derailed AI cyberattacks with video games",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "when": "2026-12-12T19:13:02Z",
-   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security…",
-   "outlet": "The Verge"
   }
  ],
  "hn": [
@@ -1524,88 +1518,95 @@
    "title": "The abc conjecture [pdf]",
    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
    "hn_url": "https://news.ycombinator.com/item?id=50867875",
-   "points": 601,
-   "comments": 561,
+   "points": 620,
+   "comments": 581,
    "when": "2026-12-12T18:11:14Z"
   },
   {
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-   "hn_url": "https://news.ycombinator.com/item?id=50869544",
-   "points": 199,
-   "comments": 160,
-   "when": "2026-12-12T21:00:02Z",
-   "excerpt": "wsj.com Please enable JS and disable any ad blocker"
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "hn_url": "https://news.ycombinator.com/item?id=50869724",
+   "points": 502,
+   "comments": 174,
+   "when": "2026-12-12T21:18:38Z",
+   "excerpt": "Vector 35 researcher Xusheng Li used an AI agent to analyze 814 monitor firmware files covering 303 models from Samsung, LG, Asus, Gigabyte, and others, recovering 12 HDCP 2.x private keys.\nThe AI agent rooted a used OnePlus 7 Pro in about 5.5 hours to recover the shared 16-byte LC128 secret (later also found in 627 firmware files) and spent over 24 hours writing an HDCP 2.x receiver onto an AMD/Xilinx ZCU104 FPGA board.\nAll 12 keys passed verification and decrypted protected 4K HDMI streams including Netflix in Safari, leaving licensing body DCP with a dilemma because revoking the keys could break 4K playback on up to 303 retail monitor models.\nA security researcher used an AI agent to crack HDCP 2.x HDMI video copy protection by pulling 12 private keys from public monitor firmware covering up to 303 models from Samsung, LG, Asus, and other major brands, according to research published on the Binary Ninja blog [1] [2] .\nXusheng Li of Vector 35 initially used ChatGPT to check whether desktop monitors phone home about on-screen content like smart TVs, before stumbling onto an exposed HDCP receiver key [2] . His AI agent went on to scan 814 public firmware images across 303 monitor models, uncovering 12 private keys and later spotting the shared 16-byte LC128 global secret inside 627 firmware files [1] [2] .\nAI-built FPGA decryptor passes 4K Netflix check\nBefore finding LC128 in monitor firmware, Li's AI agent rooted a used OnePlus 7 Pro in roughly 5.5 hours using a known bug t"
+  },
+  {
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "hn_url": "https://news.ycombinator.com/item?id=50879862",
+   "points": 381,
+   "comments": 250,
+   "when": "2026-12-13T19:06:06Z",
+   "excerpt": "We present evidence suggesting that, as of December 2026, LLMs will have likely generated 1.7x as many output tokens as humans have written across all digital sources, e.g. the indexed public web, private messages and emails, local documents and cloud files. Put differently, we estimate that LLMs generated an indexed public web worth of output tokens every 15 days in 2026. This paper explains our methodology and provides a brief discussion of potential implications.\nPaper SID Research November 14, 2026\nFigure 1: Accumulated tokens of text by year: private human digital text ( Table 3 ), text on the indexed public web ( Table 2 ) and LLM output tokens, summed over the years ( Table 1 ).\nIntroduction\nOn March 26, 2026, Elon Musk posted an X comment on a time series graph depicting forecasted human-generated words and AI-generated words and said: “AI content will vastly exceed all human content.” 1 1 “AI content will vastly exceed all human content.” (Musk, 2026). X, accessed 12 Nov 2026. The comment was viewed 23M times, but the associated chart lists no sources and features no supporting analysis or rationale. 2 2 Cumulative written output (1500-2030) (Winton, 2026). ARK Invest, via X, accessed 12 Nov 2026. Furthermore, it’s not clear if it includes all tokens or only output tokens.\nIn this paper, we attempt this measurement. For clarity, we begin by defining four key terms. First, “LLM output tokens” refers to total tokens processed by LLMs minus input and cached tokens. Seco"
+  },
+  {
+   "title": "Young viewers are losing interest in AI-made content",
+   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "hn_url": "https://news.ycombinator.com/item?id=50883914",
+   "points": 240,
+   "comments": 250,
+   "when": "2026-12-14T01:37:28Z",
+   "excerpt": "A study finds Gen Alpha and Gen Z don’t want to see AI-generated film or TV, and it's only gotten more pronounced over the past year.\nBy Ryan Tuchow\nMay 4, 2026\nProducers thinking about using AI to create their next film, series or song should maybe take a beat, according to a new report.\nAI song generators can already make tunes that top streaming platforms , and can compete for royalties and ears. But though the tech isn’t close to being able to produce a series or film on its own yet, it’s increasingly being adopted to save time, money and effort during development and production. But the lesser-explored question is: How do consumers even feel about the tech?\nThe short answer is that younger audiences aren’t into it—and their aversion to AI content has only increased in recent months.\nThat’s the key takeaway for the kids industry from the Generative AI in Music, Film & TV report from media research firm Luminate. The report, surveying 2,000 people over age 13, shows an increase in the number of consumers uninterested in AI-made content from May 2025 to November 2025. The report combines Gen Alpha with Gen Z in the US together in one cohort, and finds that the demo shows a particularly negative shift in consumer interest toward watching AI-written movies and shows (-13% of net share Gen Alpha and Gen Z in the US in November 2025, down from -6% in May 2025).\nThe report asked consumers how they felt about several ways artificial intelligence could be used on a production, and"
+  },
+  {
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "hn_url": "https://news.ycombinator.com/item?id=50879674",
+   "points": 95,
+   "comments": 60,
+   "when": "2026-12-13T18:47:49Z",
+   "excerpt": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading Through 385 Repositories, Poisoning Configuration Files Agents Load\nBack AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading Through 385 Repositories, Poisoning Configuration Files Agents Load\nAI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task. All of them trigger the same loader, which executes malware. 385 repositories across about 50 hijacked accounts are affected so far, and the worm is still spreading.\nShay Lempert , Ariel Shadkhan December 10, 2026 Share Copied to Clipboard AIR Research Lab discovered a malicious actor running a live campaign that poisons the files AI agents load . Using stolen GitHub tokens, it planted agent configuration files for Claude, Gemini and Cursor in repositories its victims already own, so that the agent runs a 7 MB credential stealer the moment a developer opens the folder. On the night of 7 December alone the files landed in 345 repositories in 44 minutes, and about 385 now carry them. We named the campaign AI Hulud. The actor seems to prefer stage magic, with a server at abra-cadabra[.]cfd and repositories it leaves in some victims' accounts described \"Abra Teams Live\".\nWhat's new in AI Hulud\nThe campaign targets AI agents inste"
   },
   {
    "title": "Algebraic Independence of Odd Zeta Values [pdf]",
    "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
    "hn_url": "https://news.ycombinator.com/item?id=50870425",
-   "points": 66,
+   "points": 67,
    "comments": 23,
    "when": "2026-12-12T22:26:36Z"
   },
   {
-   "title": "Unblockable Communication with Gravity [pdf]",
-   "url": "https://arxiv.org/abs/2511.16710",
-   "hn_url": "https://news.ycombinator.com/item?id=50872467",
-   "points": 44,
-   "comments": 20,
-   "when": "2026-12-13T03:09:09Z"
+   "title": "Kaiser nurses set to strike over AI",
+   "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+   "hn_url": "https://news.ycombinator.com/item?id=50882583",
+   "points": 45,
+   "comments": 21,
+   "when": "2026-12-13T22:58:35Z",
+   "excerpt": "Access to this page has been denied\nYour browser appears to have Javascript disabled.\nFor instructions on how to enable Javascript please click here .\nIf you have any issues, please contact us at challengehelp@humansecurity.com"
   },
   {
-   "title": "AI capabilities in theoretical physics outpace attempts to measure them",
-   "url": "https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them",
-   "hn_url": "https://news.ycombinator.com/item?id=50876436",
-   "points": 10,
-   "comments": 5,
-   "when": "2026-12-13T13:56:51Z",
-   "excerpt": "Out of a recent set of expert-level problems designed to challenge AI systems, frontier models could crack all but one. Now the theoretical-physics community is trying to settle on standards for handling more major AI results.\nDOI: 10.1063/pt.9a2421e718\nMatt von Hippel\nWhile on sabbatical at Google DeepMind in spring 2026, Suvrat Raju, on a lark, tried using the Google Antigravity platform to get an AI large language model (LLM) to solve a theoretical-physics problem. He was surprised to find that it could make progress at all. “It seems like a long time back, but just a few months ago, frontier AI models regularly made trivial errors that no human would make,” says Raju, a professor at India’s International Centre for Theoretical Sciences.\nFast forward to October, and the tables had turned. When several top publicly available LLMs were challenged with 50 expert-level benchmarking problems in theoretical physics, the best-performing model could solve all but one. It even caught minor mistakes in the experts’ solutions.\nThe theoretical-physics community has been trying to come to grips with the dramatic escalation in AI capabilities. And while nothing on the scale of AI’s impact on math has come to pass yet, some experts see it as only a matter of time. Before capabilities advance further, the community is pushing to develop new standards for dissemination of major AI results.\nSodium–potassium problems\nA group of mathematicians in February had released First Proof , an attempt"
+   "title": "Ask HN: How to measure what a token-saving tool saves?",
+   "url": "https://news.ycombinator.com/item?id=50874373",
+   "hn_url": "https://news.ycombinator.com/item?id=50874373",
+   "points": 20,
+   "comments": 4,
+   "when": "2026-12-13T09:36:49Z"
   },
   {
-   "title": "Microsoft president Smith:AI accident could hit critical infrastructure ≤60 days",
-   "url": "https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/",
-   "hn_url": "https://news.ycombinator.com/item?id=50877423",
-   "points": 9,
-   "comments": 8,
-   "when": "2026-12-13T15:18:33Z",
-   "excerpt": "Microsoft president Brad Smith, one of the company’s top executives and its most important policy chief, said AI is posing imminent risks, with accidents to critical infrastructure possible in the next two months, though he is encouraged by new political action in Washington.\nRecommended Video\nIn an interview with Fortune, Smith doubled down on a widely circulated white paper Microsoft released this week, which warns that AI is spinning out of control faster than humans can rein it in. He said a “perfect storm” in 2026 created a cascading, three-front crisis: AI agents are evading human control; humans are increasingly misusing AI; and IT teams worldwide can’t keep pace with the technology’s development.\nSmith predicted that the most likely near-term accident would be a cyber-based disruption of critical infrastructure, such as the water supply, food chain, or electrical grid. That could happen in the next 60 days, he said, arguing that people need to focus on real-world threats happening now rather than far-off AI extinction events.\n“We’re living on borrowed time, or just slow walking, if you will, into a potential accident or catastrophe,” Smith told Fortune . “Everyone is focused on the race to move the frontier forward, but there is the race between capability and safety. It is just as important, if not more important, that we help safety catch up with the capabilities.”\nAI risk has dominated the conversation for months, particularly after OpenAI agents exploited unknown "
+   "title": "AI boom drives record rise in computer prices",
+   "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
+   "hn_url": "https://news.ycombinator.com/item?id=50883720",
+   "points": 18,
+   "comments": 9,
+   "when": "2026-12-14T01:14:40Z"
   },
   {
-   "title": "Controversial AI detector Pangram tells users it is not 'perfectly accurate'",
-   "url": "https://www.the-independent.com/tech/pangram-ai-detector-accuracy-reliability-b3098211.html",
-   "hn_url": "https://news.ycombinator.com/item?id=50877865",
-   "points": 4,
-   "comments": 0,
-   "when": "2026-12-13T15:56:31Z",
-   "excerpt": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member?\nLog in\nThe chief executive of controversial AI detector Pangram has said that the tool is not “perfectly accurate” and asked users not to treat it as “infallible”.\nPangram was launched in 2023, and has gone on to become the most popular way of checking whether text was written with artificial intelligence . That has put it at the centre of a number of scandals, including the cancellation of book contracts and literary awards after it showed that leading authors appeared to have relied on AI.\nNow, in the face of criticism from some users who say that the tool is not reliable enough to be able to make or break a writer’s reputation, its chief executive has urged users to treat it with caution. Max Spero said that “errors can happen” and asked that users treat it accordingly.\nThe comments came in specific response to Eric S Raymond, who claimed that the tool was “a scam”. “It's not just incompetent at the margin, it's useless garbage,” he said, after he claimed to have written a piece of text that was rejected from being posted on a forum because Pangram had suggested it was written with AI.\nBut it comes amid growing backlash against the use of the tool. As it is increasingly relied on by publishers and awards judges, for instance, authors have suggested that it could be falsely flagging important writing and serve to enforce exis"
+   "title": "Companies got workers to use AI. Now they're wondering where the return is",
+   "url": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb",
+   "hn_url": "https://news.ycombinator.com/item?id=50884074",
+   "points": 11,
+   "comments": 4,
+   "when": "2026-12-14T02:02:03Z"
   }
  ],
  "papers": [
-  {
-   "id": "2511.16710",
-   "title": "Unblockable Communication With Gravity",
-   "url": "https://arxiv.org/abs/2511.16710",
-   "upvotes": 0,
-   "authors": [
-    "Andrew J. Groszek",
-    "Charles W. Woffinden",
-    "Michael D. Harvey",
-    "Andrew G. White"
-   ],
-   "summary": "All modern wireless communication technologies are based on electromagnetism. However, electromagnetic signals are susceptible to screening and blocking, so their availability cannot be guaranteed in adverse environments. This raises a fundamental question: Can information be transmitted through a…",
-   "when": "2025-11-20T05:46:48Z",
-   "via": "linked by Hacker News",
-   "mentioned_by": [
-    "Hacker News"
-   ]
-  },
   {
    "id": "2612.17181",
    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
    "url": "https://arxiv.org/abs/2612.17181",
    "hf_url": "https://huggingface.co/papers/2612.17181",
-   "upvotes": 135,
+   "upvotes": 138,
    "authors": [
     "Junwei He",
     "Hongbo Ma",
@@ -1613,23 +1614,6 @@
     "Jiakui Hu"
    ],
    "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry…",
-   "when": "2026-12-10T00:00:00.000Z",
-   "via": "huggingface daily papers",
-   "mentioned_by": []
-  },
-  {
-   "id": "2612.17172",
-   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-   "url": "https://arxiv.org/abs/2612.17172",
-   "hf_url": "https://huggingface.co/papers/2612.17172",
-   "upvotes": 96,
-   "authors": [
-    "Ruiyang Si",
-    "Guodong Lv",
-    "Jiayu Huang",
-    "Haoqing Wang"
-   ],
-   "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action…",
    "when": "2026-12-10T00:00:00.000Z",
    "via": "huggingface daily papers",
    "mentioned_by": []
@@ -1647,40 +1631,6 @@
     "Chenhang Cui"
    ],
    "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned…",
-   "when": "2026-12-10T00:00:00.000Z",
-   "via": "huggingface daily papers",
-   "mentioned_by": []
-  },
-  {
-   "id": "2612.15910",
-   "title": "StruC: Structured SVG Generation via Contour Latent Flow",
-   "url": "https://arxiv.org/abs/2612.15910",
-   "hf_url": "https://huggingface.co/papers/2612.15910",
-   "upvotes": 43,
-   "authors": [
-    "Mingrui Zhao",
-    "Pengkai Zhu",
-    "Sunil Hadap",
-    "Seungbae Bang"
-   ],
-   "summary": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spatially structured…",
-   "when": "2026-12-09T00:00:00.000Z",
-   "via": "huggingface daily papers",
-   "mentioned_by": []
-  },
-  {
-   "id": "2612.17346",
-   "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-   "url": "https://arxiv.org/abs/2612.17346",
-   "hf_url": "https://huggingface.co/papers/2612.17346",
-   "upvotes": 40,
-   "authors": [
-    "Hongyang Du",
-    "Yunfei Xie",
-    "Cheng Wan",
-    "Xiaoyan Cong"
-   ],
-   "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs…",
    "when": "2026-12-10T00:00:00.000Z",
    "via": "huggingface daily papers",
    "mentioned_by": []
@@ -1720,62 +1670,11 @@
    "mentioned_by": []
   },
   {
-   "id": "2612.16984",
-   "title": "Can Coding Agents Build Search Engines?",
-   "url": "https://arxiv.org/abs/2612.16984",
-   "hf_url": "https://huggingface.co/papers/2612.16984",
-   "upvotes": 33,
-   "authors": [
-    "Jianlyu Chen",
-    "Bingyu Yan",
-    "Haoran Jin",
-    "Niklas Muennighoff"
-   ],
-   "summary": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization.…",
-   "when": "2026-12-10T00:00:00.000Z",
-   "via": "huggingface daily papers",
-   "mentioned_by": []
-  },
-  {
-   "id": "2612.16321",
-   "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
-   "url": "https://arxiv.org/abs/2612.16321",
-   "hf_url": "https://huggingface.co/papers/2612.16321",
-   "upvotes": 32,
-   "authors": [
-    "Sule Bai",
-    "Ximan Liu",
-    "Shi-Yu Tian",
-    "Guoqing Yang"
-   ],
-   "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capabilities for noisy open-world scenes and deep domain expertise for shoppers…",
-   "when": "2026-12-10T00:00:00.000Z",
-   "via": "huggingface daily papers",
-   "mentioned_by": []
-  },
-  {
-   "id": "2611.38678",
-   "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
-   "url": "https://arxiv.org/abs/2611.38678",
-   "hf_url": "https://huggingface.co/papers/2611.38678",
-   "upvotes": 31,
-   "authors": [
-    "Jingyang Ou",
-    "Ziheng Chen",
-    "Hongzhou Zhu",
-    "Liangyu Yuan"
-   ],
-   "summary": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker…",
-   "when": "2026-11-28T00:00:00.000Z",
-   "via": "huggingface daily papers",
-   "mentioned_by": []
-  },
-  {
    "id": "2612.16851",
    "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
    "url": "https://arxiv.org/abs/2612.16851",
    "hf_url": "https://huggingface.co/papers/2612.16851",
-   "upvotes": 31,
+   "upvotes": 34,
    "authors": [
     "Sangoh Kim",
     "Jinhyeok Choi",
@@ -1788,11 +1687,45 @@
    "mentioned_by": []
   },
   {
+   "id": "2611.38678",
+   "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+   "url": "https://arxiv.org/abs/2611.38678",
+   "hf_url": "https://huggingface.co/papers/2611.38678",
+   "upvotes": 32,
+   "authors": [
+    "Jingyang Ou",
+    "Ziheng Chen",
+    "Hongzhou Zhu",
+    "Liangyu Yuan"
+   ],
+   "summary": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker…",
+   "when": "2026-11-28T00:00:00.000Z",
+   "via": "huggingface daily papers",
+   "mentioned_by": []
+  },
+  {
+   "id": "2612.18627",
+   "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+   "url": "https://arxiv.org/abs/2612.18627",
+   "hf_url": "https://huggingface.co/papers/2612.18627",
+   "upvotes": 30,
+   "authors": [
+    "Yixian Zhang",
+    "Yi Nie",
+    "Zuojun Li",
+    "Huanming Zhang"
+   ],
+   "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster…",
+   "when": "2026-12-11T00:00:00.000Z",
+   "via": "huggingface daily papers",
+   "mentioned_by": []
+  },
+  {
    "id": "2612.17335",
    "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
    "url": "https://arxiv.org/abs/2612.17335",
    "hf_url": "https://huggingface.co/papers/2612.17335",
-   "upvotes": 29,
+   "upvotes": 30,
    "authors": [
     "Honggyu An",
     "Mungyeom Kim",
@@ -1800,6 +1733,23 @@
     "Jisang Han"
    ],
    "summary": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in…",
+   "when": "2026-12-10T00:00:00.000Z",
+   "via": "huggingface daily papers",
+   "mentioned_by": []
+  },
+  {
+   "id": "2612.16694",
+   "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+   "url": "https://arxiv.org/abs/2612.16694",
+   "hf_url": "https://huggingface.co/papers/2612.16694",
+   "upvotes": 27,
+   "authors": [
+    "Daneul Kim",
+    "Masato Ishii",
+    "Akio Hayakawa",
+    "Takashi Shibuya"
+   ],
+   "summary": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs the editor only on the tokens selected for an edit and their context, without…",
    "when": "2026-12-10T00:00:00.000Z",
    "via": "huggingface daily papers",
    "mentioned_by": []
@@ -1822,28 +1772,93 @@
    "mentioned_by": []
   },
   {
-   "id": "2612.16694",
-   "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
-   "url": "https://arxiv.org/abs/2612.16694",
-   "hf_url": "https://huggingface.co/papers/2612.16694",
+   "id": "2612.17132",
+   "title": "Real-Time VLAs with World Model Foresight",
+   "url": "https://arxiv.org/abs/2612.17132",
+   "hf_url": "https://huggingface.co/papers/2612.17132",
    "upvotes": 24,
    "authors": [
-    "Daneul Kim",
-    "Masato Ishii",
-    "Akio Hayakawa",
-    "Takashi Shibuya"
+    "Kangye Ji",
+    "Lei Bai",
+    "Huanan Liu",
+    "Ye Li"
    ],
-   "summary": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs the editor only on the tokens selected for an edit and their context, without…",
+   "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution…",
    "when": "2026-12-10T00:00:00.000Z",
+   "via": "huggingface daily papers",
+   "mentioned_by": []
+  },
+  {
+   "id": "2612.15490",
+   "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+   "url": "https://arxiv.org/abs/2612.15490",
+   "hf_url": "https://huggingface.co/papers/2612.15490",
+   "upvotes": 19,
+   "authors": [
+    "Xuyi Yang",
+    "Xiaohan Wang",
+    "Wenhao Zhang",
+    "Chenlong Wang"
+   ],
+   "summary": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and…",
+   "when": "2026-12-09T00:00:00.000Z",
+   "via": "huggingface daily papers",
+   "mentioned_by": []
+  },
+  {
+   "id": "2612.13730",
+   "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+   "url": "https://arxiv.org/abs/2612.13730",
+   "hf_url": "https://huggingface.co/papers/2612.13730",
+   "upvotes": 19,
+   "authors": [
+    "Peilin Li",
+    "Xingxing Hao",
+    "Hongtao Chen",
+    "Weiyu Xie"
+   ],
+   "summary": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse MoE fine-tuning. We present KTransformers-FineTune (KT-FT), a heterogeneous…",
+   "when": "2026-08-11T00:00:00.000Z",
+   "via": "huggingface daily papers",
+   "mentioned_by": []
+  },
+  {
+   "id": "2612.18985",
+   "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+   "url": "https://arxiv.org/abs/2612.18985",
+   "hf_url": "https://huggingface.co/papers/2612.18985",
+   "upvotes": 10,
+   "authors": [
+    "Weiyang Jin",
+    "Haoyu Wu",
+    "Songchun Zhang",
+    "Jun-hao Zhuang"
+   ],
+   "summary": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view…",
+   "when": "2026-12-11T00:00:00.000Z",
+   "via": "huggingface daily papers",
+   "mentioned_by": []
+  },
+  {
+   "id": "2612.10413",
+   "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+   "url": "https://arxiv.org/abs/2612.10413",
+   "hf_url": "https://huggingface.co/papers/2612.10413",
+   "upvotes": 9,
+   "authors": [
+    "Daeun Lee",
+    "Minkyun Seo",
+    "Tiago Novello",
+    "Elisabetta Fedele"
+   ],
+   "summary": "Superquadric decomposition provides compact and interpretable representations of 3D objects. Recent works have explored superquadrics for jointly modeling the geometry and motion of articulated objects through per-instance optimization. Meanwhile, current feed-forward methods process point clouds…",
+   "when": "2026-12-07T00:00:00.000Z",
    "via": "huggingface daily papers",
    "mentioned_by": []
   }
  ],
  "reddit": [],
  "errors": [
-  "essay Don't Worry About the Vase: not well-formed (invalid token): line 1, column 1341",
-  "essay Marcus on AI: not well-formed (invalid token): line 1, column 1341",
-  "essay Air Street Press: not well-formed (invalid token): line 1, column 1341",
   "reddit r/MachineLearning: HTTP Error 403: Blocked (skipped)",
   "reddit r/LocalLLaMA: HTTP Error 403: Blocked (skipped)",
   "reddit r/artificial: HTTP Error 403: Blocked (skipped)"
