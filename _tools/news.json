@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T05:06:35Z",
+ "generated": "2026-12-15T17:06:55Z",
  "labs": [
   {
    "id": "anthropic",
@@ -56,6 +56,14 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
+     "title": "AI use is accelerating. So is the gap between companies.",
+     "url": "https://openai.com/index/enterprise-ai-in-2027",
+     "date": "2026-12-15",
+     "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
      "url": "https://openai.com/index/norad-tracks-santa-2026",
      "date": "2026-12-14",
@@ -84,14 +92,6 @@
      "url": "https://openai.com/index/is-insurance-the-answer",
      "date": "2026-12-14",
      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "How teams across MIXI build software with Codex",
-     "url": "https://openai.com/business/customer-stories/mixi-codex",
-     "date": "2026-12-14",
-     "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
     }
    ]
   },
@@ -150,6 +150,22 @@
     {
      "source": "google",
      "source_name": "Google",
+     "title": "How scientists really use AI, according to new data",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+     "date": "2026-12-15",
+     "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”"
+    },
+    {
+     "source": "google",
+     "source_name": "Google",
+     "title": "3 things we learned from 60 million AI interactions",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+     "date": "2026-12-15",
+     "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G"
+    },
+    {
+     "source": "google",
+     "source_name": "Google",
      "title": "New updates to SynthID Detector",
      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
      "date": "2026-12-10",
@@ -170,22 +186,6 @@
      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
      "date": "2026-12-10",
      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
-    },
-    {
-     "source": "google",
-     "source_name": "Google",
-     "title": "Our work with the Farm Bureau to support U.S. farmers",
-     "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-     "date": "2026-12-10",
-     "summary": "A barn in a grass field"
-    },
-    {
-     "source": "google",
-     "source_name": "Google",
-     "title": "Try your Google AI Ultra plan in eligible coding agents",
-     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-     "date": "2026-12-09",
-     "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode…"
     }
    ]
   },
@@ -193,16 +193,7 @@
    "id": "meta",
    "name": "Meta",
    "home": "https://about.fb.com/news/",
-   "items": [
-    {
-     "source": "meta",
-     "source_name": "Meta",
-     "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
-     "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-     "date": "2026-12-07",
-     "summary": ""
-    }
-   ]
+   "items": []
   },
   {
    "id": "microsoft",
@@ -353,9 +344,25 @@
     {
      "source": "huggingface",
      "source_name": "Hugging Face",
-     "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-     "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-     "date": "2026-12-14",
+     "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+     "date": "2026-12-15",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
+     "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+     "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+     "date": "2026-12-15",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
+     "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+     "url": "https://huggingface.co/blog/phonon-small",
+     "date": "2026-12-15",
      "summary": ""
     },
     {
@@ -372,22 +379,6 @@
      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
      "url": "https://huggingface.co/blog/hf-s3ream",
      "date": "2026-12-11",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "The Open Data Behind Nemotron Models",
-     "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-     "date": "2026-12-10",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "Training the next Olmo with Google Cloud TPUs",
-     "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-     "date": "2026-12-10",
      "summary": ""
     }
    ]

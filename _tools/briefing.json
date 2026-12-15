@@ -252,5 +252,43 @@
     }
    }
   ]
+ },
+ "evening": {
+  "time": "18:10",
+  "items": [
+   {
+    "lab": "OpenAI",
+    "headline": "OpenAI: agentic products produced 76% of enterprise output tokens in November, and the gap between frontier and typical firms widened to 8.1×",
+    "body": "OpenAI published enterprise usage data on 15 December. By the end of November 2026, agentic products (ChatGPT Work, Codex and Dots) accounted for 76% of enterprise output tokens, up from 38% six months earlier and 3% a year earlier; in every industry studied they generated more than half of output tokens, from 62% in finance and insurance to 82% in manufacturing. Firms in the top 10% generated 8.1 times as many output tokens per active user as firms near the median, up from 4.9 times in May, even though median firms more than doubled their usage over the year. OpenAI cites Asana, which used up to four Codex agents in parallel to replace an outdated testing system in about two weeks, a migration it had expected to take roughly five years.",
+    "sources": [
+     {
+      "label": "OpenAI: AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027"
+     }
+    ]
+   },
+   {
+    "lab": "Google",
+    "headline": "Google, Google DeepMind and MIT FutureTech: scientists using AI report saving 8 hours a week; AI now touches 94% of scientific subfields",
+    "body": "Google published 'AI in Science: Early Insights', a paper with Google DeepMind and MIT FutureTech based on over 1 million de-identified Gemini science interactions, 185,000 Google Antigravity agentic scientific workflows, more than 22,000 specialised AI tools and a survey of more than 1,600 scientists. Nearly four in five scientists using AI report saving time, an average of 8 hours a week, and two-thirds say they can now pursue questions they previously considered impractical. AI touches about 94% of scientific subfields and 54% of scientific tasks, rising to 79% for the tasks most common in published research. Nearly 12% of the Antigravity science workflows mention specialised tools such as AlphaFold or AlphaGenome.",
+    "sources": [
+     {
+      "label": "Google: How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+     }
+    ]
+   },
+   {
+    "lab": "Hugging Face",
+    "headline": "Gradium open-sources three Phonon text-to-speech models down to an 11.5 MB download; the 13M model beats October's 31M on word errors",
+    "body": "Gradium released three smaller English Phonon text-to-speech models on the Hugging Face Hub on 15 December, all open-weight and designed to run on device with no server: Phonon 4.5M with nine built-in voices, and Phonon 6.8M and 13M, which accept custom voices designed from a text description or cloned from a short recording. The smallest download is 11.5 MB, more than five times smaller than the October 31M release, partly because the codec decoder shrank from 10.3M to 2.7M parameters. On Gradium's hard-sentence set of numbers, dates, currencies and names, Phonon 13M had a 1.83% word error rate against 2.08% for Phonon 31M, and listeners preferred it in 89 of 152 blind head-to-head comparisons.",
+    "sources": [
+     {
+      "label": "Hugging Face / Gradium: Phonon gets smaller",
+      "url": "https://huggingface.co/blog/phonon-small"
+     }
+    ]
+   }
+  ]
  }
 }
