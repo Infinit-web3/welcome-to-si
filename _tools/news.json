@@ -1,11 +1,27 @@
 {
- "generated": "2026-12-15T17:06:55Z",
+ "generated": "2026-12-16T05:06:59Z",
  "labs": [
   {
    "id": "anthropic",
    "name": "Anthropic",
    "home": "https://www.anthropic.com/news",
    "items": [
+    {
+     "source": "anthropic",
+     "source_name": "Anthropic",
+     "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+     "date": "2026-12-15",
+     "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
+    },
+    {
+     "source": "anthropic",
+     "source_name": "Anthropic",
+     "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+     "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+     "date": "2026-12-15",
+     "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
+    },
     {
      "source": "anthropic",
      "source_name": "Anthropic",
@@ -29,22 +45,6 @@
      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
      "date": "2026-12-02",
      "summary": ""
-    },
-    {
-     "source": "anthropic",
-     "source_name": "Anthropic",
-     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-     "url": "https://www.anthropic.com/news/ipo-close",
-     "date": "2026-11-20",
-     "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise…"
-    },
-    {
-     "source": "anthropic",
-     "source_name": "Anthropic",
-     "title": "Anthropic prices initial public offering",
-     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-     "date": "2026-11-18",
-     "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock."
     }
    ]
   },
@@ -56,6 +56,22 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
+     "title": "The judgement bubble",
+     "url": "https://openai.com/index/the-judgement-bubble",
+     "date": "2026-12-15",
+     "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "Dynamic Weird Machine Programming",
+     "url": "https://openai.com/index/dynamic-weird-machine-programming",
+     "date": "2026-12-15",
+     "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
      "title": "AI use is accelerating. So is the gap between companies.",
      "url": "https://openai.com/index/enterprise-ai-in-2027",
      "date": "2026-12-15",
@@ -64,34 +80,18 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
+     "title": "How Meesho lets AI clear low-risk pull requests",
+     "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+     "date": "2026-12-15",
+     "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
      "url": "https://openai.com/index/norad-tracks-santa-2026",
      "date": "2026-12-14",
      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "Meet Skydive",
-     "url": "https://openai.com/index/meet-skydive",
-     "date": "2026-12-14",
-     "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "Preserving human understanding in the age of superintelligence",
-     "url": "https://openai.com/index/preserving-human-understanding",
-     "date": "2026-12-14",
-     "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "Is insurance the answer?",
-     "url": "https://openai.com/index/is-insurance-the-answer",
-     "date": "2026-12-14",
-     "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
     }
    ]
   },
@@ -100,6 +100,30 @@
    "name": "Google DeepMind",
    "home": "https://deepmind.google/blog",
    "items": [
+    {
+     "source": "deepmind",
+     "source_name": "Google DeepMind",
+     "title": "Lyria 4: Evolving music generation into co-production",
+     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+     "date": "2026-12-15",
+     "summary": ""
+    },
+    {
+     "source": "deepmind",
+     "source_name": "Google DeepMind",
+     "title": "How Gemini 4 is helping scientists accelerate their research",
+     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+     "date": "2026-12-15",
+     "summary": ""
+    },
+    {
+     "source": "deepmind",
+     "source_name": "Google DeepMind",
+     "title": "Gemini Decision 2: A frontier decision model",
+     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+     "date": "2026-12-15",
+     "summary": ""
+    },
     {
      "source": "deepmind",
      "source_name": "Google DeepMind",
@@ -115,30 +139,6 @@
      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
      "date": "2026-12-10",
      "summary": ""
-    },
-    {
-     "source": "deepmind",
-     "source_name": "Google DeepMind",
-     "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-     "date": "2026-12-10",
-     "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
-    },
-    {
-     "source": "deepmind",
-     "source_name": "Google DeepMind",
-     "title": "Nano Banana 3 brings precise creative control to your images",
-     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-     "date": "2026-12-08",
-     "summary": ""
-    },
-    {
-     "source": "deepmind",
-     "source_name": "Google DeepMind",
-     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-     "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-     "date": "2026-12-01",
-     "summary": ""
     }
    ]
   },
@@ -147,6 +147,22 @@
    "name": "Google",
    "home": "https://blog.google/technology/ai/",
    "items": [
+    {
+     "source": "google",
+     "source_name": "Google",
+     "title": "A more helpful creative agent in Google Flow",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+     "date": "2026-12-15",
+     "summary": "a video showing the flow launch film"
+    },
+    {
+     "source": "google",
+     "source_name": "Google",
+     "title": "How Gemini 4 is helping scientists accelerate their research",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+     "date": "2026-12-15",
+     "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a…"
+    },
     {
      "source": "google",
      "source_name": "Google",
@@ -170,22 +186,6 @@
      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
      "date": "2026-12-10",
      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
-    },
-    {
-     "source": "google",
-     "source_name": "Google",
-     "title": "Playground is expanding to more countries and languages around the world.",
-     "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-     "date": "2026-12-10",
-     "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
-    },
-    {
-     "source": "google",
-     "source_name": "Google",
-     "title": "Search Live adds new visual responses for your voice conversations.",
-     "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-     "date": "2026-12-10",
-     "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
     }
    ]
   },
@@ -344,6 +344,14 @@
     {
      "source": "huggingface",
      "source_name": "Hugging Face",
+     "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+     "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+     "date": "2026-12-15",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
      "date": "2026-12-15",
@@ -360,25 +368,17 @@
     {
      "source": "huggingface",
      "source_name": "Hugging Face",
-     "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-     "url": "https://huggingface.co/blog/phonon-small",
+     "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+     "url": "https://huggingface.co/blog/diffusersjs",
      "date": "2026-12-15",
      "summary": ""
     },
     {
      "source": "huggingface",
      "source_name": "Hugging Face",
-     "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-     "url": "https://huggingface.co/blog/training-swarms-part-2",
-     "date": "2026-12-11",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-     "url": "https://huggingface.co/blog/hf-s3ream",
-     "date": "2026-12-11",
+     "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+     "url": "https://huggingface.co/blog/phonon-small",
+     "date": "2026-12-15",
      "summary": ""
     }
    ]
