@@ -1,11 +1,19 @@
 {
- "generated": "2026-12-16T05:06:59Z",
+ "generated": "2026-12-16T17:06:44Z",
  "labs": [
   {
    "id": "anthropic",
    "name": "Anthropic",
    "home": "https://www.anthropic.com/news",
    "items": [
+    {
+     "source": "anthropic",
+     "source_name": "Anthropic",
+     "title": "Advancing the Model Hardware Standard with Arm",
+     "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+     "date": "2026-12-16",
+     "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
+    },
     {
      "source": "anthropic",
      "source_name": "Anthropic",
@@ -37,14 +45,6 @@
      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
      "date": "2026-12-05",
      "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to…"
-    },
-    {
-     "source": "anthropic",
-     "source_name": "Anthropic",
-     "title": "Joint statement on transition to post-quantum cryptography",
-     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-     "date": "2026-12-02",
-     "summary": ""
     }
    ]
   },
@@ -56,10 +56,18 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
-     "title": "The judgement bubble",
-     "url": "https://openai.com/index/the-judgement-bubble",
-     "date": "2026-12-15",
-     "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+     "title": "How Deutsche Telekom turns conversation into connection",
+     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+     "date": "2026-12-16",
+     "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "How Brex is testing Daybreak to speed up security reviews",
+     "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+     "date": "2026-12-16",
+     "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
     },
     {
      "source": "openai",
@@ -72,26 +80,18 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
+     "title": "The judgement bubble",
+     "url": "https://openai.com/index/the-judgement-bubble",
+     "date": "2026-12-15",
+     "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
      "title": "AI use is accelerating. So is the gap between companies.",
      "url": "https://openai.com/index/enterprise-ai-in-2027",
      "date": "2026-12-15",
      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "How Meesho lets AI clear low-risk pull requests",
-     "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-     "date": "2026-12-15",
-     "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-     "url": "https://openai.com/index/norad-tracks-santa-2026",
-     "date": "2026-12-14",
-     "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
     }
    ]
   },
@@ -100,6 +100,14 @@
    "name": "Google DeepMind",
    "home": "https://deepmind.google/blog",
    "items": [
+    {
+     "source": "deepmind",
+     "source_name": "Google DeepMind",
+     "title": "Advancing frontier cyber defense with Gemini Titanium",
+     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "date": "2026-12-16",
+     "summary": ""
+    },
     {
      "source": "deepmind",
      "source_name": "Google DeepMind",
@@ -131,14 +139,6 @@
      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
      "date": "2026-12-11",
      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
-    },
-    {
-     "source": "deepmind",
-     "source_name": "Google DeepMind",
-     "title": "Accurate, robust transcription for real-world audio",
-     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-     "date": "2026-12-10",
-     "summary": ""
     }
    ]
   },
@@ -147,6 +147,14 @@
    "name": "Google",
    "home": "https://blog.google/technology/ai/",
    "items": [
+    {
+     "source": "google",
+     "source_name": "Google",
+     "title": "Advancing frontier cyber defense with Gemini Titanium",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "date": "2026-12-16",
+     "summary": "Gemini Titanium logo on a metallic blue background"
+    },
     {
      "source": "google",
      "source_name": "Google",
@@ -178,14 +186,6 @@
      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
      "date": "2026-12-15",
      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G"
-    },
-    {
-     "source": "google",
-     "source_name": "Google",
-     "title": "New updates to SynthID Detector",
-     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-     "date": "2026-12-10",
-     "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
     }
    ]
   },
@@ -193,7 +193,16 @@
    "id": "meta",
    "name": "Meta",
    "home": "https://about.fb.com/news/",
-   "items": []
+   "items": [
+    {
+     "source": "meta",
+     "source_name": "Meta",
+     "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+     "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+     "date": "2026-12-16",
+     "summary": ""
+    }
+   ]
   },
   {
    "id": "microsoft",
@@ -344,6 +353,22 @@
     {
      "source": "huggingface",
      "source_name": "Hugging Face",
+     "title": "Hugging Face Memo Series",
+     "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+     "date": "2026-12-16",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
+     "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+     "url": "https://huggingface.co/blog/tokenizers-v1-release",
+     "date": "2026-12-16",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
      "date": "2026-12-15",
@@ -362,22 +387,6 @@
      "source_name": "Hugging Face",
      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-     "date": "2026-12-15",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-     "url": "https://huggingface.co/blog/diffusersjs",
-     "date": "2026-12-15",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-     "url": "https://huggingface.co/blog/phonon-small",
      "date": "2026-12-15",
      "summary": ""
     }
