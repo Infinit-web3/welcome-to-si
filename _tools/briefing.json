@@ -238,5 +238,47 @@
     "url": "https://bsky.app/profile/parismarx.com/post/3n4qjvaf6w227"
    }
   ]
+ },
+ "evening": {
+  "time": "18:07",
+  "items": [
+   {
+    "lab": "Mistral AI",
+    "headline": "Mistral releases open-weight previews of Mistral 5 Flash and Mistral 5 Nano, both with 1M-token context and pretrained jointly with NVIDIA",
+    "body": "Mistral published the weights of Mistral 5 Flash Preview and Mistral 5 Nano Preview on Hugging Face on 17 December, under its new Mistral 5 Ecosystem Open-Weight License. Flash is a mixture-of-experts model with 422.1B total and 24.1B active parameters; Nano has 95.2B total and 6.7B active and runs on a single H100 or H200. Both take text and image input, have a 1M-token context window and three reasoning-effort settings, and were pretrained jointly with NVIDIA through the Nemotron Coalition. On Mistral's model cards, Flash scores 40.4 on the Artificial Analysis Intelligence Index against 40.6 for DeepSeek V4.1 Flash, and Nano scores 35.7.",
+    "sources": [
+     {
+      "label": "Mistral AI on Hugging Face: Mistral 5 Flash Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+     },
+     {
+      "label": "Mistral AI on Hugging Face: Mistral 5 Nano Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+     }
+    ]
+   },
+   {
+    "lab": "Hugging Face",
+    "headline": "Hugging Face's SmolSwarm: four agents trained on their own collaborations match the accuracy of sixteen untrained ones",
+    "body": "Hugging Face published SmolSwarm on 17 December, an open recipe for training agents to work together through a shared message board. It fine-tuned Qwen3.5-9B on examples of its own successful collaborations and tested swarms of up to 16 agents on two maths benchmarks. A team of four trained agents reached accuracy comparable to sixteen base-model agents while using substantially fewer tokens, and on the hardest AoPS problems the gap between trained and base models grew to 11.2 percentage points. Training on individual solutions improved solo accuracy but reduced team performance; the model, datasets and code are released.",
+    "sources": [
+     {
+      "label": "Hugging Face: SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm"
+     }
+    ]
+   },
+   {
+    "lab": "Hugging Face",
+    "headline": "Hugging Face maps 72 outside AI evaluators: 31 had pre-release or embedded access, 25 of them based in the US or UK",
+    "body": "Hugging Face's policy team published a directory of 72 organisations that evaluate frontier AI models from outside the developers, drawn from system cards, evaluator reports and public announcements. Of these, 31 had documented pre-release or embedded access, including six with embedded access through arrangements with Anthropic or OpenAI, and 25 of the 31 are headquartered in the US or UK. Organisations specialising in safeguards and monitoring received access more often than those focused on consumer safety, societal harms, fairness or regional and linguistic contexts. The post also sets out guidance on openness and disclosure for evaluators and developers.",
+    "sources": [
+     {
+      "label": "Hugging Face: Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+     }
+    ]
+   }
+  ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T05:06:57Z",
+ "generated": "2026-12-17T17:06:46Z",
  "labs": [
   {
    "id": "anthropic",
@@ -56,6 +56,14 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
+     "title": "PerfectTed is making AI everyone’s advantage",
+     "url": "https://openai.com/business/customer-stories/perfectted",
+     "date": "2026-12-17",
+     "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
      "title": "How Deutsche Telekom turns conversation into connection",
      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
      "date": "2026-12-16",
@@ -72,14 +80,6 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
-     "title": "Dynamic Weird Machine Programming",
-     "url": "https://openai.com/index/dynamic-weird-machine-programming",
-     "date": "2026-12-15",
-     "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
      "title": "The judgement bubble",
      "url": "https://openai.com/index/the-judgement-bubble",
      "date": "2026-12-15",
@@ -88,10 +88,10 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
-     "title": "AI use is accelerating. So is the gap between companies.",
-     "url": "https://openai.com/index/enterprise-ai-in-2027",
+     "title": "Dynamic Weird Machine Programming",
+     "url": "https://openai.com/index/dynamic-weird-machine-programming",
      "date": "2026-12-15",
-     "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+     "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
     }
    ]
   },
@@ -150,6 +150,30 @@
     {
      "source": "google",
      "source_name": "Google",
+     "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+     "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+     "date": "2026-12-17",
+     "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+    },
+    {
+     "source": "google",
+     "source_name": "Google",
+     "title": "What artists taught us about creative tools in 2026",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+     "date": "2026-12-17",
+     "summary": "Scrolling collage of various artistic works"
+    },
+    {
+     "source": "google",
+     "source_name": "Google",
+     "title": "Introducing EmbeddingGemma for Biomedicine",
+     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+     "date": "2026-12-16",
+     "summary": "EmbeddingGemma for Biomedicine"
+    },
+    {
+     "source": "google",
+     "source_name": "Google",
      "title": "Advancing frontier cyber defense with Gemini Titanium",
      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
      "date": "2026-12-16",
@@ -162,30 +186,6 @@
      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
      "date": "2026-12-15",
      "summary": "a video showing the flow launch film"
-    },
-    {
-     "source": "google",
-     "source_name": "Google",
-     "title": "How Gemini 4 is helping scientists accelerate their research",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-     "date": "2026-12-15",
-     "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a…"
-    },
-    {
-     "source": "google",
-     "source_name": "Google",
-     "title": "How scientists really use AI, according to new data",
-     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-     "date": "2026-12-15",
-     "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”"
-    },
-    {
-     "source": "google",
-     "source_name": "Google",
-     "title": "3 things we learned from 60 million AI interactions",
-     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-     "date": "2026-12-15",
-     "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G"
     }
    ]
   },
@@ -345,6 +345,22 @@
     {
      "source": "huggingface",
      "source_name": "Hugging Face",
+     "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+     "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+     "date": "2026-12-17",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
+     "title": "SmolSwarm: learning to collaborate through self-distillation",
+     "url": "https://huggingface.co/blog/smolswarm",
+     "date": "2026-12-17",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
      "title": "Hugging Face Memo Series",
      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
      "date": "2026-12-16",
@@ -363,22 +379,6 @@
      "source_name": "Hugging Face",
      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-     "date": "2026-12-15",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-     "date": "2026-12-15",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-     "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
      "date": "2026-12-15",
      "summary": ""
     }
