@@ -1,84 +1,80 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
  "items": [
   {
-   "lab": "Anthropic",
-   "headline": "Anthropic, OpenAI and Meta disrupt a Moscow-based operation that used AI and social media to lure job seekers into Russia's army",
-   "body": "Anthropic published a report on 15 December on an operation it tracks as GTG-23003, run by at least 52 people at a software company registered in Moscow that served as a front for recruiting foreign nationals into the Russian Armed Forces. The actors targeted job seekers in countries such as Zimbabwe, the Democratic Republic of Congo and Ecuador with offers of noncombat work, a one-time payment of around $15,000 and a monthly salary of around $2,500; Anthropic says the records show recruits were meant to be enlisted as frontline soldiers. At least 12 Claude accounts were used as the operation's 'back office': building software to track recruits, drafting recruiter scripts, planning travel routes that obscured the destination, and building a mobile app that monitored recruits' locations, call logs and messages. Anthropic says at least 15 people travelled to Russia. Anthropic, OpenAI and Meta banned the accounts; Meta contributed a section on how Facebook, Instagram, Threads and WhatsApp were used, and Anthropic has introduced a dedicated policy, detection and review process for deceptive recruitment.",
+   "lab": "Google DeepMind",
+   "headline": "Google DeepMind's Gemini Titanium found 140 unknown Chromium vulnerabilities; outside testers reported 100+ zero-days in 48 hours",
+   "body": "Google DeepMind introduced Gemini Titanium on 16 December as its frontier cybersecurity model, available only to approved partners through Fairwind Beacon, a new, more tightly vetted tier of its Fairwind cyber defence programme reserved for critical infrastructure operators, allied governments and authorised red-team providers. Tested by Chrome's security team through the CodeMender agent on Chromium's C++ codebase, Titanium found five times more verified vulnerabilities than competing models in its class, including 140 previously unknown ones, and produced better patches than other leading models in over 97% of cases. In Wiz's Red Agent penetration tester it went from a first clue to an unauthenticated cloud-access bypass in 15 minutes, where more than 370 prior agent-hours had found no critical issues. Google says five security researchers and groups given access for 48 hours reported more than 100 zero-days in critical systems, all now going through responsible disclosure.",
    "sources": [
     {
-     "label": "Anthropic: Disrupting the use of Claude in a deceptive recruitment operation",
-     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
-    },
-    {
-     "label": "Meta: Reporting a deceptive recruitment network across tech platforms",
-     "url": "https://transparency.meta.com/recent-updates/reporting-deceptive-recruitment-network-across-tech-platforms"
-    }
-   ]
-  },
-  {
-   "lab": "Anthropic",
-   "headline": "Anthropic sets out seven principles for laws that would embed independent evaluators inside frontier AI companies, and asks for them in 2027",
-   "body": "In a policy post on 15 December, Anthropic says embedded evaluation by independent verification organisations (IVOs) should be required across the industry and urges policymakers to pass such laws in 2027; it says it has already embedded a team from METR. It proposes the laws cover developers above set thresholds of AI revenue or AI spending, for models trained with more than 10²⁵ FLOPs. IVOs would focus on loss of control, automated AI research and development including recursive self-improvement, biological weapons, offensive cyber operations and the security of model weights, starting with loss of control and automated AI R&D. They would get roughly the same access as internal safety staff, including internal models, compute, records and the right to ask any employee for a conversation, and could publish key findings without the developer's editorial control. Governments should be able to seek fines or, in the most serious cases, a court order restricting development, internal use or deployment of a model.",
-   "sources": [
-    {
-     "label": "Anthropic: Policy principles for embedding independent evaluators in frontier AI companies",
-     "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+     "label": "Google DeepMind: Advancing frontier cyber defense with Gemini Titanium",
+     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
     }
    ]
   },
   {
    "lab": "OpenAI",
-   "headline": "OpenAI: the gap in AI use between frontier and typical companies widened from 4.9× in May to 8.1× in November",
-   "body": "OpenAI published enterprise usage data on 15 December. Firms near the median more than doubled their AI usage over the year, but the top 10% of firms generated 8.1 times as many output tokens per active user as typical firms in November 2026, up from 4.9 times in May. Agentic products (ChatGPT Work, Codex and Dots) accounted for 76% of enterprise output tokens by the end of November, up from 38% six months earlier and 3% a year before, and for more than half of output tokens in every industry studied, from 62% in finance and insurance to 82% in manufacturing. Regular use of agents that navigate websites and operate software was 7 times as common at frontier firms; inside OpenAI, more than 75% of employees regularly used browser or computer tools, against 15% at frontier firms and 2% at typical firms. Examples cited include Asana finishing a test-system migration in about two weeks that it expected to take roughly five years, and BNY cutting legal review time on more than 3,000 vendor agreements a year by 75%.",
+   "headline": "OpenAI: a model-driven exploit hit an NGINX bug in every run where a conventional exploit failed",
+   "body": "In a research post on 15 December, OpenAI's Dave Aitel describes 'dynamic weird machine programming', in which a model stays in the loop during an attack and adapts its payload to the live target, for example to the heap memory a bug discloses. On a heavily loaded Rocky Linux test server, a hard-coded exploit for an NGINX HTTP/2 vulnerability stopped in every run observed, while an agentic exploit using GPT-6 Cyber reached code execution in every run without being told the operating system in advance. The bug was reported by the Japanese firm Ikotas Labs, is tracked as CVE-2026-123007, and F5 has released fixes in NGINX Open Source 1.31.9 and 1.30.7. OpenAI says some bugs once judged too hard to exploit may now be reliably exploitable, and recommends AI-assisted testing in vulnerability triage and higher CVSS scores where the evidence supports them.",
    "sources": [
     {
-     "label": "OpenAI: AI use is accelerating. So is the gap between companies.",
-     "url": "https://openai.com/index/enterprise-ai-in-2027"
+     "label": "OpenAI: Dynamic Weird Machine Programming",
+     "url": "https://openai.com/index/dynamic-weird-machine-programming"
     }
    ]
   },
   {
    "lab": "Google DeepMind",
-   "headline": "Google DeepMind: Gemini agents raised AlphaFold 3 accuracy on 15 CASP17 targets from 0.66 to 0.84 and helped prove a result on passive 3D quantum memory",
-   "body": "Google DeepMind published case studies on 15 December of scientists using Gemini 4 models in its Antigravity agent platform, and says more than 10,000 researchers are in its free access pilot. Stanford physicist Patrick Hayden, working with Gemini, established a family of 3D local quantum models that withstand both thermal noise and small imperfections and formally verified the proof in Lean 4; it is shared as a preprint ahead of peer review. On 15 targets from CASP17, the 2026 protein structure prediction competition, a swarm of Gemini agents preparing inputs for AlphaFold 3 lifted average TM-score from 0.66 to 0.84 and doubled near-experimental predictions from 5 to 10. In wet-lab enzyme work across more than 800 designs, about a third of roughly 300 modified bacterial Rubisco designs converted carbon dioxide faster than the natural enzyme, by up to 1.37 times; the team says a crop-yield breakthrough would need significant further research. It also reports speeding up 9 of the 10 most-cited open-source simulation engines with their maintainers.",
+   "headline": "Gemini Live Duplex 1 can listen, watch and talk at the same time; it debuts at number one on the Artificial Analysis speech-to-speech index",
+   "body": "Google DeepMind released two real-time voice models on 16 December. Gemini Live Duplex 1 is its first full-duplex model: it keeps listening and watching the camera or screen while it speaks, gives short listening cues and can interrupt to catch a mistake; it is optimised mainly for English and scores an 88.4% average on Full-Duplex-Bench v1.5. Gemini Live 1 is the production model for voice agents in more than 70 languages and 2,000 voices, raising task completion on Tau-Bench 3.0 Voice to 88.0% from 79.2% for the previous model. Google says Duplex 1 ranks first and Live 1 third on the Artificial Analysis Speech-to-Speech Index; both are in Google AI Studio and the Live Interactions API, cached input tokens are 95% cheaper, and every audio stream carries a SynthID watermark.",
    "sources": [
     {
-     "label": "Google DeepMind: How Gemini 4 is helping scientists accelerate their research",
-     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+     "label": "Google: Gemini Live 1 and Gemini Live Duplex 1",
+     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    }
+   ]
+  },
+  {
+   "lab": "Meta",
+   "headline": "Meta launches its Muse personal agent in India on iOS and WhatsApp, with nearly 20 local brands as connectors",
+   "body": "Meta made Muse, the personal AI agent it introduced in September, available in India on 16 December to anyone aged 18 or over, on iOS and inside WhatsApp, with Android to follow. Muse can carry out tasks such as sending email, booking travel or filling in forms, keeps working after the app is closed, and asks for approval before actions such as sending an email or making a purchase. At launch it has nearly 20 Indian partners as connectors, including Zomato, Swiggy, Blinkit, BookMyShow, MakeMyTrip, Paytm Travel, Urban Company and BigBasket, alongside Gmail, Google Calendar and Instagram. Meta says Muse runs on a dedicated cloud machine, Muse Secure VM, that has no visibility into passwords or payment methods, and that it is free for most uses, with paid plans for more.",
+   "sources": [
+    {
+     "label": "Meta: Muse is now available in India",
+     "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+    }
+   ]
+  },
+  {
+   "lab": "Anthropic",
+   "headline": "Anthropic and Arm take the Model Hardware Standard for AI-operated devices from single machines to fleets and low-power chips, and plan to open-source it",
+   "body": "Anthropic said on 16 December that it has spent the past year working with Arm and HHMI Janelia Research Campus on the Model Hardware Standard (MHS), a specification in research preview that lets AI agents operate physical devices through one interface, with safety limits set for each device. Arm, a leading co-developer, built its networking features so authorised agents can find and run many devices across a network, and made it run on constrained chips such as the one inside a temperature sensor. Infineon is making its chips MHS-compatible, Universal Robots has used it to let agents program its robot arms, AWS is adding support to its open-source Strands Agents toolkit, and NXP and Oracle are exploring it. Anthropic says it, Arm and HHMI Janelia are preparing to release the standard as open source.",
+   "sources": [
+    {
+     "label": "Anthropic: Advancing the Model Hardware Standard with Arm",
+     "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
     }
    ]
   },
   {
    "lab": "Google DeepMind",
-   "headline": "Gemini Decision 2 scores inputs directly instead of generating text; it ties for first on the Artificial Analysis Decision Index at $0.10 per million input tokens",
-   "body": "Google DeepMind released Gemini Decision 2 on 15 December. A decision model takes text, images, audio, video or PDFs plus fixed questions and returns probability scores for each option in one step, so developers can ask hundreds of yes/no, multiple-choice or rubric questions against one input in milliseconds. Google says it ties for the top spot on the Artificial Analysis Decision Index with a score of 79, up 13 points, and lowers end-to-end API latency to 120–170 ms, with long-context requests of up to 256K tokens. The price stays at $0.10 per million input tokens with no charge for output tokens. Google says more than 30 billion decisions have been scored through the Gemini Decisions API since it launched last month; the model is available in Google AI Studio and in public preview in Gemini for business.",
+   "headline": "Lyria 4 plans a song before generating it and can rewrite one section or instrument while leaving the rest unchanged",
+   "body": "Google DeepMind released Lyria 4, its newest music model, on 15 December. Before generating audio it drafts a timestamped plan of sections, tempo, instruments and lyrics for tracks from 45 seconds to five minutes, rendered at 48 kHz. Users can upload a single stem, a hummed melody or a 5-to-20-second style clip as a starting point, rework one window of a song, swap or re-orchestrate individual instruments, move a track into another genre, and translate lyrics between languages including English, Spanish, French, Italian, Portuguese and Japanese while keeping the singer's timbre. It is rolling out in Google Flow Music, the Gemini API and Google AI Studio, as an early preview in the Gemini app for eligible Google AI Ultra subscribers, and in YouTube's Dream Track.",
    "sources": [
     {
-     "label": "Google DeepMind: Gemini Decision 2, a frontier decision model",
-     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
-    }
-   ]
-  },
-  {
-   "lab": "Google",
-   "headline": "Google's ATLAS 2.0 study of 60 million AI interactions in 151 countries finds internet access, not demand, is the main barrier to adoption",
-   "body": "Google's AI & Economy research programme published findings on 15 December from ATLAS 2.0, based on 60 million de-identified interactions across the Gemini app, AI Mode in Search and the Gemini API, four times the size of the first release in July. Nearly 100 countries have passed 'early majority' adoption, at least 16% of adults using conversational AI; the OECD median is 43%. Adults aged 18 to 34 adopt AI at twice the rate of those aged 45 to 64. Adoption in the top fifth of countries is 26 times that of the bottom fifth across all adults, but the gap shrinks to 7 times among active internet users. AI is now used in occupations representing more than 90% of global employment, and just 12% of over 2,000 work activities account for nearly three-quarters of work-related AI use.",
-   "sources": [
-    {
-     "label": "Google: 3 things we learned from 60 million AI interactions",
-     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+     "label": "Google DeepMind: Lyria 4",
+     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
     }
    ]
   }
  ],
  "number": {
-  "value": "8.1×",
-  "label": "how many more output tokens per active user the top 10% of companies generated than typical companies in November 2026, up from 4.9× in May, according to OpenAI's enterprise data",
+  "value": "100+",
+  "label": "zero-day vulnerabilities in critical internet systems that five outside security researchers and groups reported after 48 hours of early access to Google DeepMind's Gemini Titanium",
   "source": {
-   "label": "OpenAI: AI use is accelerating. So is the gap between companies.",
-   "url": "https://openai.com/index/enterprise-ai-in-2027"
+   "label": "Google DeepMind: Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
   }
  },
  "scoreboard": {
@@ -171,115 +167,75 @@
   "intro": "What the people who build, study and cover this said today, in their own words. Quotes are verbatim and linked; our context is in grey.",
   "items": [
    {
-    "who": "Nathan Lambert",
-    "role": "Researcher, Ai2; writer, Interconnects",
+    "who": "Epoch AI",
+    "role": "Research institute",
     "where": "Bluesky",
     "kind": "post",
-    "date": "2026-12-15",
-    "quote": "I had a striking moment reckoning with AI progress this week. A collaborator was telling me about their recent research project, which was incredibly clean on the back of just getting the right prompt.",
-    "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4qdx2pon62b"
+    "date": "2026-12-16",
+    "quote": "Does AI capability keep improving as you spend more on inference? On research math, yes, at least up to $9,600 per problem.",
+    "url": "https://bsky.app/profile/epochai.bsky.social/post/3n4syb5g3wp2o"
    },
    {
-    "who": "Shakeel Hashim",
-    "role": "Editor, Transformer",
-    "where": "Transformer",
-    "kind": "essay",
-    "date": "2026-12-15",
-    "quote": "But this confuses being worse at something with not improving quickly. And as far as I can see, AI is just a couple of years behind on harder-to-verify tasks, so these gaps will be filled in soon.",
-    "note": "His reply to the argument that AI improves only at 'verifiable' tasks such as maths and coding.",
-    "url": "https://www.transformernews.ai/p/unverifiable-tasks-wont-stop-ai-progress-superintelligence-agi-rsi"
+    "who": "Brian Krebs",
+    "role": "Reporter, KrebsOnSecurity",
+    "where": "KrebsOnSecurity",
+    "kind": "report",
+    "date": "2026-12-16",
+    "quote": "Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
+    "note": "The counterpoint to this week's zero-day headlines: most AI-assisted break-ins chain old misconfigurations and exposed credentials. More than 500 points on Hacker News.",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "more": {
+     "label": "Hacker News discussion",
+     "url": "https://news.ycombinator.com/item?id=50914441"
+    }
    },
    {
-    "who": "Dean W. Ball",
-    "role": "Writer, Hyperdimensional",
-    "where": "Substack",
+    "who": "Azeem Azhar",
+    "role": "Founder, Exponential View",
+    "where": "Exponential View",
     "kind": "essay",
-    "date": "2026-12-14",
-    "quote": "Over the past year, as the stakes of frontier AI development have risen, the concept of independent third-party technical assessment has gone from a relatively fringe idea to something many in the field agree should be a bedrock of frontier AI governance.",
-    "note": "Published the day before Anthropic's principles for embedded evaluators. He notes the views are his own, not OpenAI's.",
-    "url": "https://www.hyperdimensional.co/p/is-insurance-the-answer"
+    "date": "2026-12-16",
+    "quote": "Here is one I wouldn’t have expected two years ago. Last week, I asked Marija Gavrilov, the managing director, to start printing out our bank statements.",
+    "note": "His notes on the wave of AI-assisted cyberattacks, including Canada's advice to keep offline backups and cash on hand.",
+    "url": "https://www.exponentialview.co/p/the-cyber-siren"
+   },
+   {
+    "who": "Ai2",
+    "role": "Allen Institute for AI",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-16",
+    "quote": "Want to try a web agent without sending browser screenshots to an AI provider? Our new 2B version of MolmoWeb 2 needs only 8 GB of GPU memory and runs locally via our Chrome extension.",
+    "url": "https://bsky.app/profile/ai2.bsky.social/post/3n4shiceaks2j"
+   },
+   {
+    "who": "Nathan Lambert",
+    "role": "Researcher, Ai2; writer, Interconnects",
+    "where": "Interconnects",
+    "kind": "essay",
+    "date": "2026-12-15",
+    "quote": "This has made analytics fairly muddled recently, but it tells some interesting stories about how people are using open models.",
+    "note": "On Hugging Face downloads as an adoption metric: he sees an overall slowdown tied to tooling changes and a surge in local models in the GGUF format.",
+    "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads"
    },
    {
     "who": "Ethan Mollick",
     "role": "Professor, Wharton; writer, One Useful Thing",
     "where": "Bluesky",
     "kind": "post",
-    "date": "2026-12-16",
-    "quote": "Scientists using AI report saving an average of 8 hours a week. 2/3 say AI lets them tackle research questions that were previously impractical or impossible.",
-    "note": "He adds that, paradoxically, more scientists say AI pushes them towards safer rather than riskier research.",
-    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4qzf6pktc2d"
+    "date": "2026-12-17",
+    "quote": "It is increasingly clear that our conventional views of privacy are dead. Ubiquitous recording was already everywhere, but LLMs can sort through it to find meaning.",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4t7fvmn5k2t"
    },
    {
-    "who": "hardmaru (David Ha)",
-    "role": "Co-founder, Sakana AI",
+    "who": "Paris Marx",
+    "role": "Writer and host, Tech Won't Save Us",
     "where": "Bluesky",
     "kind": "post",
     "date": "2026-12-15",
-    "quote": "Fugu orchestrates multiple models to push the Pareto frontier, and Sakana Code is our open-source coding agent co-evolved with that orchestration layer.",
-    "note": "Sakana released Sakana Code under the Apache 2.0 licence alongside Fugu Max v2.",
-    "url": "https://bsky.app/profile/hardmaru.bsky.social/post/3n4of4jc5vc2r",
-    "more": {
-     "label": "Sakana AI: Sakana Code release",
-     "url": "https://sakana.ai/sakana-code-release/"
-    }
-   },
-   {
-    "who": "Ed Zitron",
-    "role": "Writer and podcaster, Where's Your Ed At",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-15",
-    "quote": "Nvidia is pushing Amazon to take billions of dollars’ worth of chips months before they have the space or power to use them, and saying Amazon can pay in a year’s time. This is textbook channel stuffing.",
-    "note": "He is reacting to reporting by Semafor's Rohan Goswami.",
-    "url": "https://bsky.app/profile/edzitron.com/post/3n4pqxnbkx22e"
-   },
-   {
-    "who": "Epoch AI",
-    "role": "AI research organisation",
-    "where": "Bluesky",
-    "kind": "report",
-    "date": "2026-12-15",
-    "quote": "Chips smuggled to China are a shrinking share of global compute after peaking in early 2025, according to our estimates from customs records.",
-    "note": "Epoch attributes the drop to increased US enforcement and China's own restrictions on Nvidia imports.",
-    "url": "https://bsky.app/profile/epochai.bsky.social/post/3n4px26lgm62j"
-   }
-  ]
- },
- "evening": {
-  "time": "18:07",
-  "items": [
-   {
-    "lab": "Google DeepMind",
-    "headline": "Google DeepMind introduces Gemini Titanium, a cyber-defence model that found 140 previously unknown Chromium vulnerabilities",
-    "body": "Google DeepMind introduced Gemini Titanium on 16 December, a cybersecurity model available only to approved partners through a new, more tightly vetted Fairwind Beacon tier of its Fairwind cyber defence programme. Testing on Chromium's C++ codebase through the CodeMender agent, Google says Titanium found 5× more verified vulnerabilities than competing models in its class, including 140 previously unknown ones, and produced better patches than other leading models in over 97% of cases. On Google Security Operations benchmarks it scored 85.2% on real customer alerts and 79.9% on simulated root-cause analysis. Five outside research groups given 48 hours of access reported more than 100 zero-days, which are going through responsible disclosure.",
-    "sources": [
-     {
-      "label": "Google DeepMind: Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
-     }
-    ]
-   },
-   {
-    "lab": "Anthropic",
-    "headline": "Anthropic and Arm extend the Model Hardware Standard, which lets AI agents operate physical devices, from single machines to fleets and low-power chips",
-    "body": "Anthropic said on 16 December that it has worked with Arm and HHMI Janelia Research Campus for the past year on the Model Hardware Standard (MHS), a specification in research preview that lets AI agents operate devices from one interface with safety limits set for each device. Arm co-developed its networking features, so authorised agents can find and operate many devices across a network, and MHS can now run on the chip inside a sensor. Infineon is making its chips compatible, Universal Robots has used MHS to let agents program its robot arms, and AWS is adding support to its open-source Strands Agents toolkit. Anthropic, Arm and HHMI Janelia say they are preparing to make the standard open source.",
-    "sources": [
-     {
-      "label": "Anthropic: Advancing the Model Hardware Standard with Arm",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
-     }
-    ]
-   },
-   {
-    "lab": "Hugging Face",
-    "headline": "Hugging Face releases tokenizers 1.0.0, up to 50× faster than version 0.23",
-    "body": "Hugging Face released version 1.0.0 of its tokenizers library on 16 December, three months after the first release candidate. It says the release is up to 50× faster than 0.23 and returns the same token ids in 99.99% of encodes. The library is available for Python, Rust and JavaScript, with a migration guide for users of 0.x versions.",
-    "sources": [
-     {
-      "label": "Hugging Face: tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release"
-     }
-    ]
+    "quote": "AI companies can run rampant because slowing them down might threaten their inflated valuations, meaning the responsibility gets placed on individuals to protect themselves from something governments should be aggressively addressing.",
+    "note": "Commenting on Canada's federal checklist advising people to prepare for major cyberattacks with offline backups and cash.",
+    "url": "https://bsky.app/profile/parismarx.com/post/3n4qjvaf6w227"
    }
   ]
  }
