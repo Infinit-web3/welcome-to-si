@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T05:06:38Z",
+ "generated": "2026-12-18T17:07:05Z",
  "labs": [
   {
    "id": "anthropic",
@@ -56,6 +56,14 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
+     "title": "Introducing GPT-Live-1.2 with full-duplex video",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2",
+     "date": "2026-12-18",
+     "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
      "title": "Global post-election report",
      "url": "https://openai.com/index/global-post-election-report",
      "date": "2026-12-17",
@@ -84,14 +92,6 @@
      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
      "date": "2026-12-16",
      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "The judgement bubble",
-     "url": "https://openai.com/index/the-judgement-bubble",
-     "date": "2026-12-15",
-     "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
     }
    ]
   },
@@ -361,6 +361,14 @@
     {
      "source": "huggingface",
      "source_name": "Hugging Face",
+     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+     "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+     "date": "2026-12-18",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
      "date": "2026-12-17",
@@ -379,14 +387,6 @@
      "source_name": "Hugging Face",
      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-     "date": "2026-12-17",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "SmolSwarm: learning to collaborate through self-distillation",
-     "url": "https://huggingface.co/blog/smolswarm",
      "date": "2026-12-17",
      "summary": ""
     }

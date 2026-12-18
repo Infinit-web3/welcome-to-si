@@ -226,5 +226,32 @@
     }
    }
   ]
+ },
+ "evening": {
+  "time": "18:12",
+  "items": [
+   {
+    "lab": "OpenAI",
+    "headline": "OpenAI releases GPT-Live-1.2, a voice model that listens, speaks and watches live video at the same time, in ChatGPT and the API",
+    "body": "OpenAI released GPT-Live-1.2 on 18 December, extending the full-duplex audio architecture of GPT-Live-1 to live video, so the model processes speech and camera or shared-screen frames continuously and decides when to speak or hand harder reasoning to a frontier model. It is now the default voice model for Plus, Pro, Business and Enterprise users in ChatGPT, Codex and Dots, with live video and screen sharing on iOS and Android; Free and Go users get GPT-Live-1.2 Quip. OpenAI says it scored higher than or tied every other model it evaluated on four of five video benchmarks and four of five voice benchmarks. It is also in the API with a new speech_eagerness parameter, and OpenAI notes it may miss quick movements, misread small text or wrongly say a step was completed.",
+    "sources": [
+     {
+      "label": "OpenAI: Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+     }
+    ]
+   },
+   {
+    "lab": "Hugging Face",
+    "headline": "Hugging Face trains one LoRA adapter for Qwen4-35B-A3B that solves as many SWE-bench Pro Hard tasks at high effort with 21% fewer tokens than the base model at low",
+    "body": "Hugging Face released Qwen4-35B-A3B-pi-adapted on 18 December, a single LoRA 'harness adapter' trained with reinforcement learning inside the Pi coding agent to work at all three reasoning levels: low, high and xhigh. The team found that gains from training at one reasoning level did not reliably transfer to the others, so it trained across levels with GRPO on software engineering and terminal tasks from its UltraTerminal dataset. On SWE-bench Pro Hard, the adapter and the base model both solve 69.3% of tasks at high effort, and the adapter at high uses 21% fewer output tokens per solved attempt than the base model at low. The adapter, a merged GGUF for llama.cpp and the training recipe are published.",
+    "sources": [
+     {
+      "label": "Hugging Face: The finest Qwen4 harness adapters",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+     }
+    ]
+   }
+  ]
  }
 }
