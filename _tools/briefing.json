@@ -1,80 +1,69 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
  "items": [
   {
-   "lab": "Google DeepMind",
-   "headline": "Google DeepMind's Gemini Titanium found 140 unknown Chromium vulnerabilities; outside testers reported 100+ zero-days in 48 hours",
-   "body": "Google DeepMind introduced Gemini Titanium on 16 December as its frontier cybersecurity model, available only to approved partners through Fairwind Beacon, a new, more tightly vetted tier of its Fairwind cyber defence programme reserved for critical infrastructure operators, allied governments and authorised red-team providers. Tested by Chrome's security team through the CodeMender agent on Chromium's C++ codebase, Titanium found five times more verified vulnerabilities than competing models in its class, including 140 previously unknown ones, and produced better patches than other leading models in over 97% of cases. In Wiz's Red Agent penetration tester it went from a first clue to an unauthenticated cloud-access bypass in 15 minutes, where more than 370 prior agent-hours had found no critical issues. Google says five security researchers and groups given access for 48 hours reported more than 100 zero-days in critical systems, all now going through responsible disclosure.",
+   "lab": "Anthropic",
+   "headline": "Anthropic publishes several hundred Claude-generated biology conjectures and offers up to $100 million in grants to test them",
+   "body": "Anthropic released Claude Conjectures on 17 December, an open catalogue of several hundred candidate discoveries in biology curated from tens of thousands that teams of thousands of Claude agents produced over two months by searching public genome and protein-structure data. The conjectures range from genetic codes read four, eight or 16 letters at a time instead of three, to about 60 possible natural gene editors and a new family of smell receptors in sharks; Anthropic stresses they are supported by evidence but not confirmed by experiment. Its own lab has preliminary evidence for four, including a new family of RNA-guided DNA-cutting enzymes it calls FRIDGE. Labs at academic or nonprofit institutions can apply for one grant per conjecture of $120,000 in cash plus $100,000 in Claude credits, with reviews starting in the first week of January; results belong to the labs, which are asked to publish them, including null results, within six months.",
    "sources": [
     {
-     "label": "Google DeepMind: Advancing frontier cyber defense with Gemini Titanium",
-     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+     "label": "Anthropic: Introducing Claude Conjectures",
+     "url": "https://www.anthropic.com/conjectures"
     }
    ]
   },
   {
    "lab": "OpenAI",
-   "headline": "OpenAI: a model-driven exploit hit an NGINX bug in every run where a conventional exploit failed",
-   "body": "In a research post on 15 December, OpenAI's Dave Aitel describes 'dynamic weird machine programming', in which a model stays in the loop during an attack and adapts its payload to the live target, for example to the heap memory a bug discloses. On a heavily loaded Rocky Linux test server, a hard-coded exploit for an NGINX HTTP/2 vulnerability stopped in every run observed, while an agentic exploit using GPT-6 Cyber reached code execution in every run without being told the operating system in advance. The bug was reported by the Japanese firm Ikotas Labs, is tracked as CVE-2026-123007, and F5 has released fixes in NGINX Open Source 1.31.9 and 1.30.7. OpenAI says some bugs once judged too hard to exploit may now be reliably exploitable, and recommends AI-assisted testing in vulnerability triage and higher CVSS scores where the evidence supports them.",
+   "headline": "OpenAI's 2026 election report: nearly 10,000 accounts banned worldwide and more than 1 million election images turned into cartoons",
+   "body": "OpenAI published its global post-election report on 17 December, covering the 2026 election cycle. ChatGPT answered more than 20 million voter registration and process questions with vetted information from Democracy Works and nearly 15 million questions around election day with live vote counts from The Associated Press, for the United States and Brazil. In the week before and after the US midterms it stylised, or 'cartoonified', more than 1 million images of sensitive election scenes to stop them passing as photographs, nearly 3 million since the safeguard launched. Attempts to use its products for election interference or related cyber activity led to nearly 10,000 account bans, most of them outside the US; OpenAI says much of the deceptive activity it disrupted looked like commercially motivated clickbait.",
    "sources": [
     {
-     "label": "OpenAI: Dynamic Weird Machine Programming",
-     "url": "https://openai.com/index/dynamic-weird-machine-programming"
+     "label": "OpenAI: Global post-election report",
+     "url": "https://openai.com/index/global-post-election-report"
     }
    ]
   },
   {
-   "lab": "Google DeepMind",
-   "headline": "Gemini Live Duplex 1 can listen, watch and talk at the same time; it debuts at number one on the Artificial Analysis speech-to-speech index",
-   "body": "Google DeepMind released two real-time voice models on 16 December. Gemini Live Duplex 1 is its first full-duplex model: it keeps listening and watching the camera or screen while it speaks, gives short listening cues and can interrupt to catch a mistake; it is optimised mainly for English and scores an 88.4% average on Full-Duplex-Bench v1.5. Gemini Live 1 is the production model for voice agents in more than 70 languages and 2,000 voices, raising task completion on Tau-Bench 3.0 Voice to 88.0% from 79.2% for the previous model. Google says Duplex 1 ranks first and Live 1 third on the Artificial Analysis Speech-to-Speech Index; both are in Google AI Studio and the Live Interactions API, cached input tokens are 95% cheaper, and every audio stream carries a SynthID watermark.",
+   "lab": "Microsoft",
+   "headline": "Microsoft: openly AI-generated 'propatainment' now reaches more people than covert state influence operations",
+   "body": "The Microsoft Threat Analysis Center (MTAC) reported on 17 December that the most effective AI-enabled influence efforts it sees are no longer disguised fakes but openly AI-generated entertainment. It calls satirical LEGO-style videos made by the Iran-based group Explosive Media during the 2026 Iran war, which drew millions of views, the most impactful use of generative AI by a nation-state influence actor it has observed to date. MTAC also tracks commercially motivated 'engagement farming', such as Storm-3260, a network of more than 50 YouTube accounts with over 7 million followers whose AI music videos praised Burkina Faso's leader, and an operator in Pakistan running more than 40 channels on UK politics. Four years after generative AI became widely available, MTAC says it has not seen the widespread harm from realistic deepfakes that many expected.",
    "sources": [
     {
-     "label": "Google: Gemini Live 1 and Gemini Live Duplex 1",
-     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+     "label": "Microsoft On the Issues: When propaganda becomes entertainment",
+     "url": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/"
     }
    ]
   },
   {
-   "lab": "Meta",
-   "headline": "Meta launches its Muse personal agent in India on iOS and WhatsApp, with nearly 20 local brands as connectors",
-   "body": "Meta made Muse, the personal AI agent it introduced in September, available in India on 16 December to anyone aged 18 or over, on iOS and inside WhatsApp, with Android to follow. Muse can carry out tasks such as sending email, booking travel or filling in forms, keeps working after the app is closed, and asks for approval before actions such as sending an email or making a purchase. At launch it has nearly 20 Indian partners as connectors, including Zomato, Swiggy, Blinkit, BookMyShow, MakeMyTrip, Paytm Travel, Urban Company and BigBasket, alongside Gmail, Google Calendar and Instagram. Meta says Muse runs on a dedicated cloud machine, Muse Secure VM, that has no visibility into passwords or payment methods, and that it is free for most uses, with paid plans for more.",
+   "lab": "Google",
+   "headline": "Google releases EmbeddingGemma for Biomedicine, an open embedding model for medical images, clinical text and single-cell data that runs offline",
+   "body": "Google released EmbeddingGemma for Biomedicine on 17 December, an open multimodal embedding model built on the Gemma 4 architecture that maps medical images, clinical text and single-cell gene expression profiles into one 768-dimensional space. The text encoder has 270 million parameters and the text-and-image version 440 million, needing about 550 MB and 880 MB of memory, with compressed on-device versions under 200 MB, so patient data can stay inside a hospital network or on a phone. Google says it beats baselines on 32 of 33 primary biomedical benchmarks in its model card. Paired with MedGemma 2, it reached 95.0% accuracy on a synthetic health-record question set using only the top five retrieved records, against 97.4% when given all relevant records.",
    "sources": [
     {
-     "label": "Meta: Muse is now available in India",
-     "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+     "label": "Google: Introducing EmbeddingGemma for Biomedicine",
+     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     }
    ]
   },
   {
-   "lab": "Anthropic",
-   "headline": "Anthropic and Arm take the Model Hardware Standard for AI-operated devices from single machines to fleets and low-power chips, and plan to open-source it",
-   "body": "Anthropic said on 16 December that it has spent the past year working with Arm and HHMI Janelia Research Campus on the Model Hardware Standard (MHS), a specification in research preview that lets AI agents operate physical devices through one interface, with safety limits set for each device. Arm, a leading co-developer, built its networking features so authorised agents can find and run many devices across a network, and made it run on constrained chips such as the one inside a temperature sensor. Infineon is making its chips MHS-compatible, Universal Robots has used it to let agents program its robot arms, AWS is adding support to its open-source Strands Agents toolkit, and NXP and Oracle are exploring it. Anthropic says it, Arm and HHMI Janelia are preparing to release the standard as open source.",
+   "lab": "IBM",
+   "headline": "IBM's Granite Switch 4.1.2 routes AskIBM chats in 3.65 seconds, against 8.5 seconds for a frontier-model call, and agrees with it 85% of the time",
+   "body": "IBM released Granite Switch 4.1.2 on 17 December, an update to its modular models in which small adapters for decisions, guardrails and agent functions are composed onto a Granite base model without retraining it. The retrained Decision adapter raised the 30B model's score on the Jev Decision Index from 53.8 to 67.6 and the 8B model's from 48.2 to 64.4. In a lab test on AskIBM, IBM's internal agent that handles about 20,000 chats a day for more than 250,000 employees, three adapters on an 8B model running on one GPU took 3.65 seconds per turn at the median, against 8.5 seconds for the Claude Sonnet 5 routing call used today, and matched its answer-or-route decision on 85% of 1,000 unseen turns. IBM also exposes Switch functions such as hallucination checks and citation generation as an MCP server that any tool-calling model can use.",
    "sources": [
     {
-     "label": "Anthropic: Advancing the Model Hardware Standard with Arm",
-     "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
-    }
-   ]
-  },
-  {
-   "lab": "Google DeepMind",
-   "headline": "Lyria 4 plans a song before generating it and can rewrite one section or instrument while leaving the rest unchanged",
-   "body": "Google DeepMind released Lyria 4, its newest music model, on 15 December. Before generating audio it drafts a timestamped plan of sections, tempo, instruments and lyrics for tracks from 45 seconds to five minutes, rendered at 48 kHz. Users can upload a single stem, a hummed melody or a 5-to-20-second style clip as a starting point, rework one window of a song, swap or re-orchestrate individual instruments, move a track into another genre, and translate lyrics between languages including English, Spanish, French, Italian, Portuguese and Japanese while keeping the singer's timbre. It is rolling out in Google Flow Music, the Gemini API and Google AI Studio, as an early preview in the Gemini app for eligible Google AI Ultra subscribers, and in YouTube's Dream Track.",
-   "sources": [
-    {
-     "label": "Google DeepMind: Lyria 4",
-     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+     "label": "IBM Granite on Hugging Face: Granite Switch 4.1.2",
+     "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
     }
    ]
   }
  ],
  "number": {
-  "value": "100+",
-  "label": "zero-day vulnerabilities in critical internet systems that five outside security researchers and groups reported after 48 hours of early access to Google DeepMind's Gemini Titanium",
+  "value": "$100M",
+  "label": "the most Anthropic will pay out in grants to scientists who test the biology conjectures Claude agents found in public genome and protein data, at $120,000 in cash plus $100,000 in Claude credits per project",
   "source": {
-   "label": "Google DeepMind: Advancing frontier cyber defense with Gemini Titanium",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+   "label": "Anthropic: Introducing Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures"
   }
  },
  "scoreboard": {
@@ -167,117 +156,74 @@
   "intro": "What the people who build, study and cover this said today, in their own words. Quotes are verbatim and linked; our context is in grey.",
   "items": [
    {
+    "who": "Dr Abeba Birhane",
+    "role": "Cognitive scientist, Trinity College Dublin",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-17",
+    "quote": "as always, claims about how great AI is travels at the speed of light while meticulous work that actually examines its validity barely makes it into the public discourse",
+    "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n4uyig37vk25"
+   },
+   {
     "who": "Epoch AI",
     "role": "Research institute",
     "where": "Bluesky",
     "kind": "post",
-    "date": "2026-12-16",
-    "quote": "Does AI capability keep improving as you spend more on inference? On research math, yes, at least up to $9,600 per problem.",
-    "url": "https://bsky.app/profile/epochai.bsky.social/post/3n4syb5g3wp2o"
+    "date": "2026-12-17",
+    "quote": "GPT-6.3 Astra beats Slay the Spire 2’s ultra-difficult Dread Mode about half as often as the top human player we found: 17% of runs vs. 35%. Astra does win more often than average human players who share their stats online (6%).",
+    "url": "https://bsky.app/profile/epochai.bsky.social/post/3n4vbbc5xs72r"
    },
    {
-    "who": "Brian Krebs",
-    "role": "Reporter, KrebsOnSecurity",
-    "where": "KrebsOnSecurity",
-    "kind": "report",
-    "date": "2026-12-16",
-    "quote": "Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
-    "note": "The counterpoint to this week's zero-day headlines: most AI-assisted break-ins chain old misconfigurations and exposed credentials. More than 500 points on Hacker News.",
-    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "more": {
-     "label": "Hacker News discussion",
-     "url": "https://news.ycombinator.com/item?id=50914441"
-    }
-   },
-   {
-    "who": "Azeem Azhar",
-    "role": "Founder, Exponential View",
-    "where": "Exponential View",
-    "kind": "essay",
-    "date": "2026-12-16",
-    "quote": "Here is one I wouldn’t have expected two years ago. Last week, I asked Marija Gavrilov, the managing director, to start printing out our bank statements.",
-    "note": "His notes on the wave of AI-assisted cyberattacks, including Canada's advice to keep offline backups and cash on hand.",
-    "url": "https://www.exponentialview.co/p/the-cyber-siren"
-   },
-   {
-    "who": "Ai2",
-    "role": "Allen Institute for AI",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-16",
-    "quote": "Want to try a web agent without sending browser screenshots to an AI provider? Our new 2B version of MolmoWeb 2 needs only 8 GB of GPU memory and runs locally via our Chrome extension.",
-    "url": "https://bsky.app/profile/ai2.bsky.social/post/3n4shiceaks2j"
-   },
-   {
-    "who": "Nathan Lambert",
-    "role": "Researcher, Ai2; writer, Interconnects",
-    "where": "Interconnects",
-    "kind": "essay",
-    "date": "2026-12-15",
-    "quote": "This has made analytics fairly muddled recently, but it tells some interesting stories about how people are using open models.",
-    "note": "On Hugging Face downloads as an adoption metric: he sees an overall slowdown tied to tooling changes and a surge in local models in the GGUF format.",
-    "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads"
-   },
-   {
-    "who": "Ethan Mollick",
-    "role": "Professor, Wharton; writer, One Useful Thing",
+    "who": "Mark Riedl",
+    "role": "Professor, Georgia Tech",
     "where": "Bluesky",
     "kind": "post",
     "date": "2026-12-17",
-    "quote": "It is increasingly clear that our conventional views of privacy are dead. Ubiquitous recording was already everywhere, but LLMs can sort through it to find meaning.",
-    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4t7fvmn5k2t"
+    "quote": "If we are to apply the law of human agency, then liability for errors goes to the principal (the person who “hired” the agent) when the agent actions are deemed a reasonable interpretation of the principal’s implied authority.",
+    "note": "Part of this week's debate on who is liable when AI agents make mistakes on a user's behalf.",
+    "url": "https://bsky.app/profile/markriedl.bsky.social/post/3n4ve3y7f2s23"
    },
    {
-    "who": "Paris Marx",
-    "role": "Writer and host, Tech Won't Save Us",
+    "who": "Ethan Mollick",
+    "role": "Professor, Wharton",
     "where": "Bluesky",
     "kind": "post",
-    "date": "2026-12-15",
-    "quote": "AI companies can run rampant because slowing them down might threaten their inflated valuations, meaning the responsibility gets placed on individuals to protect themselves from something governments should be aggressively addressing.",
-    "note": "Commenting on Canada's federal checklist advising people to prepare for major cyberattacks with offline backups and cash.",
-    "url": "https://bsky.app/profile/parismarx.com/post/3n4qjvaf6w227"
-   }
-  ]
- },
- "evening": {
-  "time": "18:07",
-  "items": [
-   {
-    "lab": "Mistral AI",
-    "headline": "Mistral releases open-weight previews of Mistral 5 Flash and Mistral 5 Nano, both with 1M-token context and pretrained jointly with NVIDIA",
-    "body": "Mistral published the weights of Mistral 5 Flash Preview and Mistral 5 Nano Preview on Hugging Face on 17 December, under its new Mistral 5 Ecosystem Open-Weight License. Flash is a mixture-of-experts model with 422.1B total and 24.1B active parameters; Nano has 95.2B total and 6.7B active and runs on a single H100 or H200. Both take text and image input, have a 1M-token context window and three reasoning-effort settings, and were pretrained jointly with NVIDIA through the Nemotron Coalition. On Mistral's model cards, Flash scores 40.4 on the Artificial Analysis Intelligence Index against 40.6 for DeepSeek V4.1 Flash, and Nano scores 35.7.",
-    "sources": [
-     {
-      "label": "Mistral AI on Hugging Face: Mistral 5 Flash Preview",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
-     },
-     {
-      "label": "Mistral AI on Hugging Face: Mistral 5 Nano Preview",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
-     }
-    ]
+    "date": "2026-12-17",
+    "quote": "I think a lot of companies continue believe their own data is a bigger source of competitive advantage than it actually is in the age of LLMs",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4th73waqk2h"
    },
    {
-    "lab": "Hugging Face",
-    "headline": "Hugging Face's SmolSwarm: four agents trained on their own collaborations match the accuracy of sixteen untrained ones",
-    "body": "Hugging Face published SmolSwarm on 17 December, an open recipe for training agents to work together through a shared message board. It fine-tuned Qwen3.5-9B on examples of its own successful collaborations and tested swarms of up to 16 agents on two maths benchmarks. A team of four trained agents reached accuracy comparable to sixteen base-model agents while using substantially fewer tokens, and on the hardest AoPS problems the gap between trained and base models grew to 11.2 percentage points. Training on individual solutions improved solo accuracy but reduced team performance; the model, datasets and code are released.",
-    "sources": [
-     {
-      "label": "Hugging Face: SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm"
-     }
-    ]
+    "who": "Celia Ford",
+    "role": "Reporter, Transformer",
+    "where": "Transformer",
+    "kind": "essay",
+    "date": "2026-12-17",
+    "quote": "In public, both Anthropic and OpenAI insist on democracy and the preservation of human agency. They’re less likely to mention that their vision of AI isn’t what most people want. Left to a vote, it would not pass.",
+    "url": "https://www.transformernews.ai/p/ais-best-case-scenario-is-unpopular-utopia-dystopia-democracy"
    },
    {
-    "lab": "Hugging Face",
-    "headline": "Hugging Face maps 72 outside AI evaluators: 31 had pre-release or embedded access, 25 of them based in the US or UK",
-    "body": "Hugging Face's policy team published a directory of 72 organisations that evaluate frontier AI models from outside the developers, drawn from system cards, evaluator reports and public announcements. Of these, 31 had documented pre-release or embedded access, including six with embedded access through arrangements with Anthropic or OpenAI, and 25 of the 31 are headquartered in the US or UK. Organisations specialising in safeguards and monitoring received access more often than those focused on consumer safety, societal harms, fairness or regional and linguistic contexts. The post also sets out guidance on openness and disclosure for evaluators and developers.",
-    "sources": [
-     {
-      "label": "Hugging Face: Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
-     }
-    ]
+    "who": "Hamel Husain",
+    "role": "AI engineer and writer",
+    "where": "hamel.dev",
+    "kind": "essay",
+    "date": "2026-12-17",
+    "quote": "Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race.",
+    "note": "An essay on flaws in popular AI benchmarks and composite indices.",
+    "url": "https://hamel.dev/blog/posts/benchmarks/"
+   },
+   {
+    "who": "WIRED",
+    "role": "Technology magazine",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-17",
+    "quote": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
+    "note": "The Claude Conjectures announcement also drew more than 500 points on Hacker News.",
+    "url": "https://bsky.app/profile/wired.com/post/3n4uxshpo662x",
+    "more": {
+     "label": "Hacker News discussion",
+     "url": "https://news.ycombinator.com/item?id=50938868"
+    }
    }
   ]
  }

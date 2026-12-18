@@ -1,11 +1,19 @@
 {
- "generated": "2026-12-17T17:06:46Z",
+ "generated": "2026-12-18T05:06:38Z",
  "labs": [
   {
    "id": "anthropic",
    "name": "Anthropic",
    "home": "https://www.anthropic.com/news",
    "items": [
+    {
+     "source": "anthropic",
+     "source_name": "Anthropic",
+     "title": "Introducing Claude Conjectures",
+     "url": "https://www.anthropic.com/news/announcements",
+     "date": "2026-12-17",
+     "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising…"
+    },
     {
      "source": "anthropic",
      "source_name": "Anthropic",
@@ -37,14 +45,6 @@
      "url": "https://www.anthropic.com/news/risk-report-updates",
      "date": "2026-12-10",
      "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
-    },
-    {
-     "source": "anthropic",
-     "source_name": "Anthropic",
-     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-     "date": "2026-12-05",
-     "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to…"
     }
    ]
   },
@@ -53,6 +53,14 @@
    "name": "OpenAI",
    "home": "https://openai.com/news",
    "items": [
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "Global post-election report",
+     "url": "https://openai.com/index/global-post-election-report",
+     "date": "2026-12-17",
+     "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+    },
     {
      "source": "openai",
      "source_name": "OpenAI",
@@ -84,14 +92,6 @@
      "url": "https://openai.com/index/the-judgement-bubble",
      "date": "2026-12-15",
      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "Dynamic Weird Machine Programming",
-     "url": "https://openai.com/index/dynamic-weird-machine-programming",
-     "date": "2026-12-15",
-     "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
     }
    ]
   },
@@ -150,6 +150,14 @@
     {
      "source": "google",
      "source_name": "Google",
+     "title": "Introducing EmbeddingGemma for Biomedicine",
+     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+     "date": "2026-12-17",
+     "summary": "EmbeddingGemma for Biomedicine"
+    },
+    {
+     "source": "google",
+     "source_name": "Google",
      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
      "date": "2026-12-17",
@@ -162,14 +170,6 @@
      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
      "date": "2026-12-17",
      "summary": "Scrolling collage of various artistic works"
-    },
-    {
-     "source": "google",
-     "source_name": "Google",
-     "title": "Introducing EmbeddingGemma for Biomedicine",
-     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-     "date": "2026-12-16",
-     "summary": "EmbeddingGemma for Biomedicine"
     },
     {
      "source": "google",
@@ -212,6 +212,22 @@
     {
      "source": "microsoft",
      "source_name": "Microsoft",
+     "title": "When propaganda becomes entertainment: How AI is changing foreign influence operations",
+     "url": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/",
+     "date": "2026-12-17",
+     "summary": ""
+    },
+    {
+     "source": "microsoft",
+     "source_name": "Microsoft",
+     "title": "Five concerns about AI and work, and what the evidence shows so far",
+     "url": "https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work",
+     "date": "2026-12-17",
+     "summary": ""
+    },
+    {
+     "source": "microsoft",
+     "source_name": "Microsoft",
      "title": "Small AI models sharpen video on Windows PCs, even with limited bandwidth",
      "url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
      "date": "2026-12-14",
@@ -232,14 +248,6 @@
      "url": "https://microsoft.github.io/nfw-reader/infinite-workday",
      "date": "2026-12-11",
      "summary": ""
-    },
-    {
-     "source": "microsoft",
-     "source_name": "Microsoft",
-     "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
-     "url": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake/",
-     "date": "2026-12-10",
-     "summary": ""
     }
    ]
   },
@@ -251,18 +259,18 @@
     {
      "source": "nvidia",
      "source_name": "NVIDIA",
-     "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-     "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-     "date": "2026-12-14",
-     "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA…"
+     "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+     "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+     "date": "2026-12-17",
+     "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA…"
     },
     {
      "source": "nvidia",
      "source_name": "NVIDIA",
-     "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-     "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-     "date": "2026-12-10",
-     "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA…"
+     "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+     "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+     "date": "2026-12-14",
+     "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA…"
     },
     {
      "source": "nvidia",
@@ -298,6 +306,14 @@
     {
      "source": "mistral",
      "source_name": "Mistral AI",
+     "title": "Mistral 5. Nano and Flash",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "date": "2026-12-17",
+     "summary": ""
+    },
+    {
+     "source": "mistral",
+     "source_name": "Mistral AI",
      "title": "Introducing Mistral Crash Dynamics.",
      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
      "date": "2026-12-03",
@@ -326,14 +342,6 @@
      "url": "https://mistral.ai/news/glm-5-4/",
      "date": "2026-12-02",
      "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window."
-    },
-    {
-     "source": "mistral",
-     "source_name": "Mistral AI",
-     "title": "Voxtral Transcribe 3: Under the hood.",
-     "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
-     "date": "2026-12-01",
-     "summary": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience."
     }
    ]
   },
@@ -342,6 +350,30 @@
    "name": "Hugging Face",
    "home": "https://huggingface.co/blog",
    "items": [
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
+     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+     "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+     "date": "2026-12-18",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
+     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+     "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+     "date": "2026-12-17",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
+     "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+     "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+     "date": "2026-12-17",
+     "summary": ""
+    },
     {
      "source": "huggingface",
      "source_name": "Hugging Face",
@@ -356,30 +388,6 @@
      "title": "SmolSwarm: learning to collaborate through self-distillation",
      "url": "https://huggingface.co/blog/smolswarm",
      "date": "2026-12-17",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "Hugging Face Memo Series",
-     "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-     "date": "2026-12-16",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-     "url": "https://huggingface.co/blog/tokenizers-v1-release",
-     "date": "2026-12-16",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-     "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-     "date": "2026-12-15",
      "summary": ""
     }
    ]
