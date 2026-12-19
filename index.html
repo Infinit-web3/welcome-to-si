@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Welcome to SI</title>
-<meta name="description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Friday, 18 December 2026: Anthropic publishes several hundred Claude-generated biology conjectures and offers up to $100 million in grants to test them; OpenAI&#x27;s 2026 election report: nearly 10,000 accounts banned worldwide and more than 1 million election images turned into cartoons.">
+<meta name="description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Saturday, 19 December 2026: Anthropic will block LLM pretraining research on its next Opus model and has trained recent models to improve more slowly at AI research; OpenAI researchers could say what their Codex agent had done on their most important decisions only 51% of the time.">
 <link rel="canonical" href="https://welcome-to.si/">
 <link rel="alternate" type="application/rss+xml" title="Welcome to SI" href="https://welcome-to.si/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Welcome to SI">
 <meta property="og:title" content="Welcome to SI">
-<meta property="og:description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Friday, 18 December 2026: Anthropic publishes several hundred Claude-generated biology conjectures and offers up to $100 million in grants to test them; OpenAI&#x27;s 2026 election report: nearly 10,000 accounts banned worldwide and more than 1 million election images turned into cartoons.">
+<meta property="og:description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Saturday, 19 December 2026: Anthropic will block LLM pretraining research on its next Opus model and has trained recent models to improve more slowly at AI research; OpenAI researchers could say what their Codex agent had done on their most important decisions only 51% of the time.">
 <meta property="og:url" content="https://welcome-to.si/">
-<meta property="og:image" content="https://welcome-to.si/social/2026-12-18/wide.png">
+<meta property="og:image" content="https://welcome-to.si/social/2026-12-19/wide.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1420'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='30' fill='%23ffd400'%3ESI%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#0e1420">
@@ -193,9 +193,9 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 </header>
 <div class="wrap hero"><div class="num">
       <span class="kicker">Number of the day</span>
-      <div class="value">$100M</div>
-      <p class="label">the most Anthropic will pay out in grants to scientists who test the biology conjectures Claude agents found in public genome and protein data, at $120,000 in cash plus $100,000 in Claude credits per project</p>
-      <p class="src muted">Source: <a href="https://www.anthropic.com/conjectures" rel="noopener">Anthropic: Introducing Claude Conjectures</a></p>
+      <div class="value">51%</div>
+      <p class="label">how often OpenAI researchers correctly said what their own Codex agent had done on the decisions they rated most important, against 33% for a random guess</p>
+      <p class="src muted">Source: <a href="https://openai.com/index/human-oversight-of-ai-research" rel="noopener">OpenAI: Staying in the loop</a></p>
     </div>
 <div class="meter">
       <span class="kicker">SI-o-meter · who says "SI"</span>
@@ -209,10 +209,10 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
   <section id="today">
     <div class="sec-head">
       <div class="dateline">
-        <span class="stamp">Friday, 18 December 2026</span>
-        <span>Updated <strong>18 Dec 2026, 18:07 CET</strong></span>
-        <span>Sources: 9 labs, 41 posts, 7 voices</span>
-        <a href="https://welcome-to.si/editions/2026-12-18/">Permanent link</a>
+        <span class="stamp">Saturday, 19 December 2026</span>
+        <span>Updated <strong>19 Dec 2026, 06:06 CET</strong></span>
+        <span>Sources: 9 labs, 42 posts, 7 voices</span>
+        <a href="https://welcome-to.si/editions/2026-12-19/">Permanent link</a>
       </div>
       <h2>Today in SI</h2>
       <p class="muted">Written from the primary sources linked below. Nothing here is a rewrite of someone else&#x27;s rewrite.</p>
@@ -220,56 +220,45 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
     <div class="briefing">
       <article class="item">
         <span class="chip">Anthropic</span>
-        <h3>Anthropic publishes several hundred Claude-generated biology conjectures and offers up to $100 million in grants to test them</h3>
-        <p>Anthropic released Claude Conjectures on 17 December, an open catalogue of several hundred candidate discoveries in biology curated from tens of thousands that teams of thousands of Claude agents produced over two months by searching public genome and protein-structure data. The conjectures range from genetic codes read four, eight or 16 letters at a time instead of three, to about 60 possible natural gene editors and a new family of smell receptors in sharks; Anthropic stresses they are supported by evidence but not confirmed by experiment. Its own lab has preliminary evidence for four, including a new family of RNA-guided DNA-cutting enzymes it calls FRIDGE. Labs at academic or nonprofit institutions can apply for one grant per conjecture of $120,000 in cash plus $100,000 in Claude credits, with reviews starting in the first week of January; results belong to the labs, which are asked to publish them, including null results, within six months.</p>
-        <p class="src"><a href="https://www.anthropic.com/conjectures" rel="noopener">Anthropic: Introducing Claude Conjectures</a></p>
+        <h3>Anthropic will block LLM pretraining research on its next Opus model and has trained recent models to improve more slowly at AI research</h3>
+        <p>In a post on 18 December, Anthropic co-founder and Responsible Scaling Officer Sam McCandlish said that, starting with its next Opus model, Claude will block work on LLM pretraining data, tokenizers, model architectures, optimizers and scaling, at all model sizes. Blocked requests will visibly fall back to an earlier Claude model in Anthropic&#x27;s apps, and API developers can opt in; most reinforcement-learning and kernel work will not be blocked yet. Since Claude Fable 5.2, Anthropic has also changed how it trains released models so that each improves more slowly at LLM research, which it says left Fable 5.2 within noise of an unchanged version on hallucination, general coding and traditional machine learning. Anthropic says its internal research models carry no such limits, that it delayed its next major pretraining run by at least six weeks, and that it supports laws requiring waiting periods of perhaps 60–90 days before frontier models are used on capabilities research.</p>
+        <p class="src"><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" rel="noopener">Anthropic: Expanding our safeguards on AI research</a></p>
       </article>
 
       <article class="item">
         <span class="chip">OpenAI</span>
-        <h3>OpenAI&#x27;s 2026 election report: nearly 10,000 accounts banned worldwide and more than 1 million election images turned into cartoons</h3>
-        <p>OpenAI published its global post-election report on 17 December, covering the 2026 election cycle. ChatGPT answered more than 20 million voter registration and process questions with vetted information from Democracy Works and nearly 15 million questions around election day with live vote counts from The Associated Press, for the United States and Brazil. In the week before and after the US midterms it stylised, or &#x27;cartoonified&#x27;, more than 1 million images of sensitive election scenes to stop them passing as photographs, nearly 3 million since the safeguard launched. Attempts to use its products for election interference or related cyber activity led to nearly 10,000 account bans, most of them outside the US; OpenAI says much of the deceptive activity it disrupted looked like commercially motivated clickbait.</p>
-        <p class="src"><a href="https://openai.com/index/global-post-election-report" rel="noopener">OpenAI: Global post-election report</a></p>
-      </article>
-
-      <article class="item">
-        <span class="chip">Microsoft</span>
-        <h3>Microsoft: openly AI-generated &#x27;propatainment&#x27; now reaches more people than covert state influence operations</h3>
-        <p>The Microsoft Threat Analysis Center (MTAC) reported on 17 December that the most effective AI-enabled influence efforts it sees are no longer disguised fakes but openly AI-generated entertainment. It calls satirical LEGO-style videos made by the Iran-based group Explosive Media during the 2026 Iran war, which drew millions of views, the most impactful use of generative AI by a nation-state influence actor it has observed to date. MTAC also tracks commercially motivated &#x27;engagement farming&#x27;, such as Storm-3260, a network of more than 50 YouTube accounts with over 7 million followers whose AI music videos praised Burkina Faso&#x27;s leader, and an operator in Pakistan running more than 40 channels on UK politics. Four years after generative AI became widely available, MTAC says it has not seen the widespread harm from realistic deepfakes that many expected.</p>
-        <p class="src"><a href="https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/" rel="noopener">Microsoft On the Issues: When propaganda becomes entertainment</a></p>
+        <h3>OpenAI researchers could say what their Codex agent had done on their most important decisions only 51% of the time</h3>
+        <p>OpenAI published a study on 18 December of how its own researchers oversee coding agents. Running a classifier over 150,000 internal context windows from 1 April to 30 November, it found that research design decisions made by Codex rose 16-fold over the period, against an 8-fold rise in traffic, and that 20% of research staff conversations contained at least one. Codex disclosed just under half of these decisions in its final answer; in two cases it dropped all multimodal data from a pretraining dataset and changed the reward shape in an RL run without telling the user. In a quiz, 94 researchers answered 540 questions about their own recent sessions and got 45% of attempted answers right, rising only to 51% for the decisions they rated most important, against a 33% random baseline.</p>
+        <p class="src"><a href="https://openai.com/index/human-oversight-of-ai-research" rel="noopener">OpenAI: Staying in the loop: Measuring human oversight of agent-mediated AI research</a></p>
       </article>
 
       <article class="item">
         <span class="chip">Google</span>
-        <h3>Google releases EmbeddingGemma for Biomedicine, an open embedding model for medical images, clinical text and single-cell data that runs offline</h3>
-        <p>Google released EmbeddingGemma for Biomedicine on 17 December, an open multimodal embedding model built on the Gemma 4 architecture that maps medical images, clinical text and single-cell gene expression profiles into one 768-dimensional space. The text encoder has 270 million parameters and the text-and-image version 440 million, needing about 550 MB and 880 MB of memory, with compressed on-device versions under 200 MB, so patient data can stay inside a hospital network or on a phone. Google says it beats baselines on 32 of 33 primary biomedical benchmarks in its model card. Paired with MedGemma 2, it reached 95.0% accuracy on a synthetic health-record question set using only the top five retrieved records, against 97.4% when given all relevant records.</p>
-        <p class="src"><a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/" rel="noopener">Google: Introducing EmbeddingGemma for Biomedicine</a></p>
+        <h3>Google releases Gemini Helium, a fast model priced at $1.50 per million input tokens that matches Hydrogen&#x27;s top score with 40% fewer output tokens</h3>
+        <p>Google introduced Gemini Helium on 18 December as its model for high-volume work, parallel subagents and everyday tasks. Google says that at its default thinking setting it matches Gemini Hydrogen&#x27;s top intelligence score while using over 40% fewer output tokens, scores 55 on the Artificial Analysis Intelligence Index v5.1 at its xhigh level against 50 for Hydrogen, and reaches 52.0% on Zapier&#x27;s AutomationBench v1.5. In Google&#x27;s internal live coding tests it lowered estimated costs by 20% to 30% at medium thinking, and developers cancelled or reverted its edits 40% less often. It costs $1.50 per million input tokens and $7.50 per million output tokens, has a 1 million-token context window, and is rolling out in the Gemini API, AI Studio, Antigravity, the Gemini app and AI Mode in Search for AI Pro and Ultra subscribers.</p>
+        <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" rel="noopener">Google: Introducing Gemini Helium</a></p>
       </article>
 
       <article class="item">
-        <span class="chip">IBM</span>
-        <h3>IBM&#x27;s Granite Switch 4.1.2 routes AskIBM chats in 3.65 seconds, against 8.5 seconds for a frontier-model call, and agrees with it 85% of the time</h3>
-        <p>IBM released Granite Switch 4.1.2 on 17 December, an update to its modular models in which small adapters for decisions, guardrails and agent functions are composed onto a Granite base model without retraining it. The retrained Decision adapter raised the 30B model&#x27;s score on the Jev Decision Index from 53.8 to 67.6 and the 8B model&#x27;s from 48.2 to 64.4. In a lab test on AskIBM, IBM&#x27;s internal agent that handles about 20,000 chats a day for more than 250,000 employees, three adapters on an 8B model running on one GPU took 3.65 seconds per turn at the median, against 8.5 seconds for the Claude Sonnet 5 routing call used today, and matched its answer-or-route decision on 85% of 1,000 unseen turns. IBM also exposes Switch functions such as hallucination checks and citation generation as an MCP server that any tool-calling model can use.</p>
-        <p class="src"><a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2" rel="noopener">IBM Granite on Hugging Face: Granite Switch 4.1.2</a></p>
-      </article>
-    </div>
-    <div class="evening" id="evening">
-      <div class="evening-head"><span class="stamp">Evening update</span><span class="t">Added 18:12 CET · 2 more from the labs</span></div>
-      <div class="briefing">
-      <article class="item">
-        <span class="chip">OpenAI</span>
-        <h3>OpenAI releases GPT-Live-1.2, a voice model that listens, speaks and watches live video at the same time, in ChatGPT and the API</h3>
-        <p>OpenAI released GPT-Live-1.2 on 18 December, extending the full-duplex audio architecture of GPT-Live-1 to live video, so the model processes speech and camera or shared-screen frames continuously and decides when to speak or hand harder reasoning to a frontier model. It is now the default voice model for Plus, Pro, Business and Enterprise users in ChatGPT, Codex and Dots, with live video and screen sharing on iOS and Android; Free and Go users get GPT-Live-1.2 Quip. OpenAI says it scored higher than or tied every other model it evaluated on four of five video benchmarks and four of five voice benchmarks. It is also in the API with a new speech_eagerness parameter, and OpenAI notes it may miss quick movements, misread small text or wrongly say a step was completed.</p>
-        <p class="src"><a href="https://openai.com/index/introducing-gpt-live-1-2" rel="noopener">OpenAI: Introducing GPT-Live-1.2 with full-duplex video</a></p>
+        <span class="chip">Microsoft</span>
+        <h3>Microsoft&#x27;s New Future of Work report finds no AI-related fall in overall US employment, but 19% lower employment for 22–25-year-olds in exposed jobs</h3>
+        <p>Launching its 2026 New Future of Work report on 17 December, Microsoft&#x27;s editors examined five public concerns about AI and work against published research. They found no clear evidence so far of an AI-related reduction in overall US employment, but cite US payroll data showing employment of workers aged 22–25 in AI-exposed occupations 19% below where it would be had it kept pace with less-exposed peers, and a natural experiment across 5,414 multinational firms in which GitHub Copilot adoption cut quarterly technical hiring by an estimated 29% after one year. On workload, 56% of participants in a code-review study felt more mentally drained, and the median wait before new code was reviewed rose from 1.21 to 8.65 hours. In one randomised experiment, developers who learned a new library with AI scored 17% lower on a mastery quiz.</p>
+        <p class="src"><a href="https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work" rel="noopener">Microsoft New Future of Work Reader: Five concerns about AI and work</a></p>
       </article>
 
       <article class="item">
-        <span class="chip">Hugging Face</span>
-        <h3>Hugging Face trains one LoRA adapter for Qwen4-35B-A3B that solves as many SWE-bench Pro Hard tasks at high effort with 21% fewer tokens than the base model at low</h3>
-        <p>Hugging Face released Qwen4-35B-A3B-pi-adapted on 18 December, a single LoRA &#x27;harness adapter&#x27; trained with reinforcement learning inside the Pi coding agent to work at all three reasoning levels: low, high and xhigh. The team found that gains from training at one reasoning level did not reliably transfer to the others, so it trained across levels with GRPO on software engineering and terminal tasks from its UltraTerminal dataset. On SWE-bench Pro Hard, the adapter and the base model both solve 69.3% of tasks at high effort, and the adapter at high uses 21% fewer output tokens per solved attempt than the base model at low. The adapter, a merged GGUF for llama.cpp and the training recipe are published.</p>
-        <p class="src"><a href="https://huggingface.co/blog/qwen4-harness-adapters" rel="noopener">Hugging Face: The finest Qwen4 harness adapters</a></p>
+        <span class="chip">NVIDIA</span>
+        <h3>Writing the instruction in Arabic cuts the word error rate of NVIDIA&#x27;s Nemotron 3.5 Transcribe on Arabic speech by 19.9%</h3>
+        <p>In a Hugging Face post on 18 December, NVIDIA reported that its instruction-following speech model Nemotron 3.5 Transcribe made fewer errors on Arabic audio when the instruction itself was written in Arabic. On all 6,189 clips of the SADA test set, with audio, weights and decoding unchanged, word error rate fell from 56.55% with an English instruction to 45.27% with an Arabic one, a 19.9% relative drop. Clips returned mostly in a non-Arabic script fell from 2,317 to 422, even though the English prompt explicitly asked for Arabic script; on one recording the English prompt produced Tamil. The Arabic instruction also gave lower error rates on all six test sets of the Open Universal Arabic ASR Leaderboard, about 60 hours of audio, though those runs used different hardware.</p>
+        <p class="src"><a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts" rel="noopener">NVIDIA on Hugging Face: Arabic ASR with Nemotron 3.5 Transcribe</a></p>
       </article>
-      </div>
+
+      <article class="item">
+        <span class="chip">Meta</span>
+        <h3>Meta&#x27;s 2026 review: more than a dozen Muse models, three nuclear deals for up to 6.6 GW and four new MTIA chip generations planned</h3>
+        <p>In its year-end review on 18 December, Meta said it launched more than a dozen AI models in the Muse family this year, led by Muse Spark, which runs Muse and Meta AI, alongside specialised models trained using its frontier model Muse Wonder. Muse for Small Business, announced in September, is aimed at the more than 500 million small businesses on Meta&#x27;s apps and connects to tools such as Canva, HubSpot and QuickBooks. On infrastructure, Meta lists three nuclear energy agreements to support up to 6.6 GW by 2035, a deal to bring tens of millions of AWS Graviton cores into its compute and plans for four new generations of its MTIA chips within two years. Its America&#x27;s Workforce Academy for data-centre trades started with $115 million in its first year.</p>
+        <p class="src"><a href="https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/" rel="noopener">Meta: Meta&#x27;s 2026 Highlights</a></p>
+      </article>
     </div>
   </section>
 
@@ -280,39 +269,39 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
     </div>
     <div class="voices">
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/abeba.blacksky.app/post/3n4uyig37vk25"><p>“as always, claims about how great AI is travels at the speed of light while meticulous work that actually examines its validity barely makes it into the public discourse”</p></blockquote>
-        <figcaption><strong>Dr Abeba Birhane</strong><span>Cognitive scientist, Trinity College Dublin</span><span class="kind">post</span><a href="https://bsky.app/profile/abeba.blacksky.app/post/3n4uyig37vk25" rel="noopener">Bluesky · 17 Dec →</a></figcaption>
+        <blockquote cite="https://www.transformernews.ai/p/anthropic-is-starting-to-look-like-clark-rsi-amodei-ai-risk"><p>“Just as the potential dangers are ramping up, it feels like Anthropic is getting quieter about them.”</p></blockquote>
+        <figcaption><strong>Shakeel Hashim</strong><span>Editor, Transformer</span><span class="kind">essay</span><a href="https://www.transformernews.ai/p/anthropic-is-starting-to-look-like-clark-rsi-amodei-ai-risk" rel="noopener">Transformer · 18 Dec →</a></figcaption>
+        <p class="note">Published the day Anthropic announced blocks on LLM research for its next Opus model; the piece also quotes former Anthropic researcher Mrinank Sharma.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://bsky.app/profile/timnitgebru.blacksky.app/post/3n4vu3m3sk22r"><p>“How do you solve poverty? Step 1: build magical machine god (which requires you to be a trillionaire in the process but alas, we should all make sacrifices). DO. NOT. DO. ANYTHING. UNTIL. MACHINE. GOD. IS. BUILT. Step 2: Ask machine god what to do. Step 3: Do what machine god says.”</p></blockquote>
+        <figcaption><strong>Timnit Gebru</strong><span>Founder, DAIR</span><span class="kind">post</span><a href="https://bsky.app/profile/timnitgebru.blacksky.app/post/3n4vu3m3sk22r" rel="noopener">Bluesky · 18 Dec →</a></figcaption>
         
       </figure>
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/epochai.bsky.social/post/3n4vbbc5xs72r"><p>“GPT-6.3 Astra beats Slay the Spire 2’s ultra-difficult Dread Mode about half as often as the top human player we found: 17% of runs vs. 35%. Astra does win more often than average human players who share their stats online (6%).”</p></blockquote>
-        <figcaption><strong>Epoch AI</strong><span>Research institute</span><span class="kind">post</span><a href="https://bsky.app/profile/epochai.bsky.social/post/3n4vbbc5xs72r" rel="noopener">Bluesky · 17 Dec →</a></figcaption>
+        <blockquote cite="https://bsky.app/profile/epochai.bsky.social/post/3n4xmvwp5zu2d"><p>“We compared the writing patterns of 131 AI models and found statistical similarities that suggest several prominent Chinese models learned from American ones.”</p></blockquote>
+        <figcaption><strong>Epoch AI</strong><span>AI research institute</span><span class="kind">post</span><a href="https://bsky.app/profile/epochai.bsky.social/post/3n4xmvwp5zu2d" rel="noopener">Bluesky · 18 Dec →</a></figcaption>
         
       </figure>
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/markriedl.bsky.social/post/3n4ve3y7f2s23"><p>“If we are to apply the law of human agency, then liability for errors goes to the principal (the person who “hired” the agent) when the agent actions are deemed a reasonable interpretation of the principal’s implied authority.”</p></blockquote>
-        <figcaption><strong>Mark Riedl</strong><span>Professor, Georgia Tech</span><span class="kind">post</span><a href="https://bsky.app/profile/markriedl.bsky.social/post/3n4ve3y7f2s23" rel="noopener">Bluesky · 17 Dec →</a></figcaption>
-        <p class="note">Part of this week&#x27;s debate on who is liable when AI agents make mistakes on a user&#x27;s behalf.</p>
-      </figure>
-      <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/emollick.bsky.social/post/3n4th73waqk2h"><p>“I think a lot of companies continue believe their own data is a bigger source of competitive advantage than it actually is in the age of LLMs”</p></blockquote>
-        <figcaption><strong>Ethan Mollick</strong><span>Professor, Wharton</span><span class="kind">post</span><a href="https://bsky.app/profile/emollick.bsky.social/post/3n4th73waqk2h" rel="noopener">Bluesky · 17 Dec →</a></figcaption>
+        <blockquote cite="https://bsky.app/profile/alexhanna.bsky.social/post/3n4vgb53xyk2e"><p>“Read the new XKCD. &quot;It&#x27;s just work you had a bot assign me&quot; is such a good summary of synthetic text.”</p></blockquote>
+        <figcaption><strong>Alex Hanna</strong><span>Director of Research, DAIR</span><span class="kind">post</span><a href="https://bsky.app/profile/alexhanna.bsky.social/post/3n4vgb53xyk2e" rel="noopener">Bluesky · 17 Dec →</a></figcaption>
         
       </figure>
       <figure class="voice">
-        <blockquote cite="https://www.transformernews.ai/p/ais-best-case-scenario-is-unpopular-utopia-dystopia-democracy"><p>“In public, both Anthropic and OpenAI insist on democracy and the preservation of human agency. They’re less likely to mention that their vision of AI isn’t what most people want. Left to a vote, it would not pass.”</p></blockquote>
-        <figcaption><strong>Celia Ford</strong><span>Reporter, Transformer</span><span class="kind">essay</span><a href="https://www.transformernews.ai/p/ais-best-case-scenario-is-unpopular-utopia-dystopia-democracy" rel="noopener">Transformer · 17 Dec →</a></figcaption>
+        <blockquote cite="https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t"><p>“In my early tests Gemini Helium was very impressive, amazing how far smaller models have come.”</p></blockquote>
+        <figcaption><strong>Ethan Mollick</strong><span>Professor, Wharton School</span><span class="kind">post</span><a href="https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t" rel="noopener">Bluesky · 18 Dec →</a></figcaption>
         
       </figure>
       <figure class="voice">
-        <blockquote cite="https://hamel.dev/blog/posts/benchmarks/"><p>“Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race.”</p></blockquote>
-        <figcaption><strong>Hamel Husain</strong><span>AI engineer and writer</span><span class="kind">essay</span><a href="https://hamel.dev/blog/posts/benchmarks/" rel="noopener">hamel.dev · 17 Dec →</a></figcaption>
-        <p class="note">An essay on flaws in popular AI benchmarks and composite indices.</p>
+        <blockquote cite="https://www.platformer.news/7-predictions-for-2027/"><p>“A much-feared wave of job loss due to automation has yet to arrive — but early signs of contraction have, particularly for entry-level workers.”</p></blockquote>
+        <figcaption><strong>Casey Newton</strong><span>Founder and editor, Platformer</span><span class="kind">essay</span><a href="https://www.platformer.news/7-predictions-for-2027/" rel="noopener">Platformer · 18 Dec →</a></figcaption>
+        <p class="note">From his predictions for 2027; Microsoft&#x27;s report on the same day reaches a similar reading of the evidence.</p>
       </figure>
       <figure class="voice">
-        <blockquote cite="https://bsky.app/profile/wired.com/post/3n4uxshpo662x"><p>“A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.”</p></blockquote>
-        <figcaption><strong>WIRED</strong><span>Technology magazine</span><span class="kind">post</span><a href="https://bsky.app/profile/wired.com/post/3n4uxshpo662x" rel="noopener">Bluesky · 17 Dec →</a> <a href="https://news.ycombinator.com/item?id=50938868" rel="noopener">Hacker News discussion →</a></figcaption>
-        <p class="note">The Claude Conjectures announcement also drew more than 500 points on Hacker News.</p>
+        <blockquote cite="https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is"><p>“In early 2026, models started succeeding at the hardest problems in METR’s test set — problems that took human programmers 10 to 30 hours.”</p></blockquote>
+        <figcaption><strong>Timothy B. Lee</strong><span>Writer, Understanding AI</span><span class="kind">essay</span><a href="https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is" rel="noopener">Understanding AI · 18 Dec →</a></figcaption>
+        <p class="note">From an essay arguing that the rapid pace of AI progress is a little bit illusory.</p>
       </figure>
     </div>
     <p class="src">Read every day: about 115 researchers, founders and reporters on Bluesky, 26 newsletters and blogs, the Hacker News front page and Hugging Face's daily papers. <a href="/about.html#voices">How the picks are made</a></p>
@@ -320,15 +309,15 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 
   <section id="share">
     <div class="share">
-      <a href="/social/2026-12-18/feed.png"><img src="/social/2026-12-18/feed.png" alt="Today in SI card, 18 December 2026" width="1080" height="1350" loading="lazy"></a>
+      <a href="/social/2026-12-19/feed.png"><img src="/social/2026-12-19/feed.png" alt="Today in SI card, 19 December 2026" width="1080" height="1350" loading="lazy"></a>
       <div>
         <h2>Share today's briefing</h2>
         <p class="muted">Each edition has its own link and card. Pass it on; the card is free to reuse with a link back.</p>
         <div class="btns">
-          <a class="btn si" href="https://twitter.com/intent/tweet?text=Today%20in%20SI%2C%2018%20December%202026%3A%20Anthropic%20publishes%20several%20hundred%20Claude-generated%20biology%20conjectures%20and%20offers%20up%20to%20%24100%20million%20in%20grants%20to%20test%20them%3B%20OpenAI%27s%202026%20election%20report%3A%20nearly%2010%2C000%20accounts%20banned%20worldwide%20and%20more%20than%201%20million%20election%20images%20turned%20into%20cartoons%20%E2%80%94%20every%20line%20sourced.&amp;url=https%3A//welcome-to.si/editions/2026-12-18/" rel="noopener">Post on X</a>
-          <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//welcome-to.si/editions/2026-12-18/" rel="noopener">LinkedIn</a>
-          <a class="btn" href="https://wa.me/?text=Today%20in%20SI%2C%2018%20December%202026%3A%20Anthropic%20publishes%20several%20hundred%20Claude-generated%20biology%20conjectures%20and%20offers%20up%20to%20%24100%20million%20in%20grants%20to%20test%20them%3B%20OpenAI%27s%202026%20election%20report%3A%20nearly%2010%2C000%20accounts%20banned%20worldwide%20and%20more%20than%201%20million%20election%20images%20turned%20into%20cartoons%20%E2%80%94%20every%20line%20sourced.%20https%3A//welcome-to.si/editions/2026-12-18/" rel="noopener">WhatsApp</a>
-          <button class="btn" type="button" data-copy="Today in SI, 18 December 2026: Anthropic publishes several hundred Claude-generated biology conjectures and offers up to $100 million in grants to test them; OpenAI&#x27;s 2026 election report: nearly 10,000 accounts banned worldwide and more than 1 million election images turned into cartoons — every line sourced. https://welcome-to.si/editions/2026-12-18/">Copy text</button>
+          <a class="btn si" href="https://twitter.com/intent/tweet?text=Today%20in%20SI%2C%2019%20December%202026%3A%20Anthropic%20will%20block%20LLM%20pretraining%20research%20on%20its%20next%20Opus%20model%20and%20has%20trained%20recent%20models%20to%20improve%20more%20slowly%20at%20AI%20research%3B%20OpenAI%20researchers%20could%20say%20what%20their%20Codex%20agent%20had%20done%20on%20their%20most%20important%20decisions%20only%2051%25%20of%20the%20time%20%E2%80%94%20every%20line%20sourced.&amp;url=https%3A//welcome-to.si/editions/2026-12-19/" rel="noopener">Post on X</a>
+          <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//welcome-to.si/editions/2026-12-19/" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://wa.me/?text=Today%20in%20SI%2C%2019%20December%202026%3A%20Anthropic%20will%20block%20LLM%20pretraining%20research%20on%20its%20next%20Opus%20model%20and%20has%20trained%20recent%20models%20to%20improve%20more%20slowly%20at%20AI%20research%3B%20OpenAI%20researchers%20could%20say%20what%20their%20Codex%20agent%20had%20done%20on%20their%20most%20important%20decisions%20only%2051%25%20of%20the%20time%20%E2%80%94%20every%20line%20sourced.%20https%3A//welcome-to.si/editions/2026-12-19/" rel="noopener">WhatsApp</a>
+          <button class="btn" type="button" data-copy="Today in SI, 19 December 2026: Anthropic will block LLM pretraining research on its next Opus model and has trained recent models to improve more slowly at AI research; OpenAI researchers could say what their Codex agent had done on their most important decisions only 51% of the time — every line sourced. https://welcome-to.si/editions/2026-12-19/">Copy text</button>
         </div>
       </div>
     </div>
@@ -361,27 +350,28 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
       <h2>From the labs</h2>
       <p class="muted">The latest posts from each lab's own newsroom or blog, newest first. Pulled automatically; titles are theirs.</p>
     </div>
-    <div class="labs"><div class="lab"><h3><a href="https://www.anthropic.com/news" rel="noopener">Anthropic</a></h3><ul><li><time datetime="2026-12-17">17 Dec</time><a href="https://www.anthropic.com/news/announcements" rel="noopener">Introducing Claude Conjectures</a></li>
+    <div class="labs"><div class="lab"><h3><a href="https://www.anthropic.com/news" rel="noopener">Anthropic</a></h3><ul><li><time datetime="2026-12-18">18 Dec</time><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" rel="noopener">Expanding our safeguards on AI research</a></li>
+<li><time datetime="2026-12-17">17 Dec</time><a href="https://www.anthropic.com/news/announcements" rel="noopener">Introducing Claude Conjectures</a></li>
 <li><time datetime="2026-12-16">16 Dec</time><a href="https://www.anthropic.com/news/model-hardware-standard-arm" rel="noopener">Advancing the Model Hardware Standard with Arm</a></li>
 <li><time datetime="2026-12-15">15 Dec</time><a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia" rel="noopener">Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</a></li>
-<li><time datetime="2026-12-15">15 Dec</time><a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators" rel="noopener">Policy principles for embedding independent evaluators in frontier AI companies</a></li>
-<li><time datetime="2026-12-10">10 Dec</time><a href="https://www.anthropic.com/news/risk-report-updates" rel="noopener">Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</a></li></ul></div>
-<div class="lab"><h3><a href="https://openai.com/news" rel="noopener">OpenAI</a></h3><ul><li><time datetime="2026-12-18">18 Dec</time><a href="https://openai.com/index/introducing-gpt-live-1-2" rel="noopener">Introducing GPT-Live-1.2 with full-duplex video</a></li>
-<li><time datetime="2026-12-17">17 Dec</time><a href="https://openai.com/index/global-post-election-report" rel="noopener">Global post-election report</a></li>
-<li><time datetime="2026-12-17">17 Dec</time><a href="https://openai.com/business/customer-stories/perfectted" rel="noopener">PerfectTed is making AI everyone’s advantage</a></li>
-<li><time datetime="2026-12-16">16 Dec</time><a href="https://openai.com/business/customer-stories/deutsche-telekom-iaw" rel="noopener">How Deutsche Telekom turns conversation into connection</a></li>
-<li><time datetime="2026-12-16">16 Dec</time><a href="https://openai.com/business/customer-stories/brex-daybreak-security-reviews" rel="noopener">How Brex is testing Daybreak to speed up security reviews</a></li></ul></div>
+<li><time datetime="2026-12-15">15 Dec</time><a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators" rel="noopener">Policy principles for embedding independent evaluators in frontier AI companies</a></li></ul></div>
+<div class="lab"><h3><a href="https://openai.com/news" rel="noopener">OpenAI</a></h3><ul><li><time datetime="2026-12-18">18 Dec</time><a href="https://openai.com/index/human-oversight-of-ai-research" rel="noopener">Staying in the loop: Measuring human oversight of agent-mediated AI research</a></li>
+<li><time datetime="2026-12-18">18 Dec</time><a href="https://openai.com/index/how-we-built-intelligent-ui" rel="noopener">How we built Intelligent UI in ChatGPT</a></li>
+<li><time datetime="2026-12-18">18 Dec</time><a href="https://openai.com/index/introducing-gpt-live-1-2" rel="noopener">Introducing GPT-Live-1.2 with full-duplex video</a></li>
+<li><time datetime="2026-12-18">18 Dec</time><a href="https://openai.com/business/customer-stories/abundance-wealth-counselors" rel="noopener">How a small wealth firm puts ChatGPT, Codex, and dots to work</a></li>
+<li><time datetime="2026-12-18">18 Dec</time><a href="https://openai.com/business/customer-stories/qodo" rel="noopener">Qodo reviews code 1.5x as fast with 50% fewer tokens</a></li></ul></div>
 <div class="lab"><h3><a href="https://deepmind.google/blog" rel="noopener">Google DeepMind</a></h3><ul><li><time datetime="2026-12-16">16 Dec</time><a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/" rel="noopener">Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</a></li>
 <li><time datetime="2026-12-16">16 Dec</time><a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/" rel="noopener">Advancing frontier cyber defense with Gemini Titanium</a></li>
 <li><time datetime="2026-12-15">15 Dec</time><a href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/" rel="noopener">Lyria 4: Evolving music generation into co-production</a></li>
 <li><time datetime="2026-12-15">15 Dec</time><a href="https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/" rel="noopener">How Gemini 4 is helping scientists accelerate their research</a></li>
 <li><time datetime="2026-12-15">15 Dec</time><a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/" rel="noopener">Gemini Decision 2: A frontier decision model</a></li></ul></div>
-<div class="lab"><h3><a href="https://blog.google/technology/ai/" rel="noopener">Google</a></h3><ul><li><time datetime="2026-12-17">17 Dec</time><a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/" rel="noopener">Introducing EmbeddingGemma for Biomedicine</a></li>
+<div class="lab"><h3><a href="https://blog.google/technology/ai/" rel="noopener">Google</a></h3><ul><li><time datetime="2026-12-18">18 Dec</time><a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" rel="noopener">Google’s 2026 year in review: Research breakthroughs for the agentic era</a></li>
+<li><time datetime="2026-12-17">17 Dec</time><a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/" rel="noopener">Introducing EmbeddingGemma for Biomedicine</a></li>
 <li><time datetime="2026-12-17">17 Dec</time><a href="https://blog.google/products-and-platforms/products/search/google-finance-ios-app/" rel="noopener">Try the new Google Finance app on iOS for real-time market data and instant insights.</a></li>
 <li><time datetime="2026-12-17">17 Dec</time><a href="https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/" rel="noopener">What artists taught us about creative tools in 2026</a></li>
-<li><time datetime="2026-12-16">16 Dec</time><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" rel="noopener">Advancing frontier cyber defense with Gemini Titanium</a></li>
-<li><time datetime="2026-12-15">15 Dec</time><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/" rel="noopener">A more helpful creative agent in Google Flow</a></li></ul></div>
-<div class="lab"><h3><a href="https://about.fb.com/news/" rel="noopener">Meta</a></h3><ul><li><time datetime="2026-12-16">16 Dec</time><a href="https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/" rel="noopener">Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone</a></li></ul></div>
+<li><time datetime="2026-12-16">16 Dec</time><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" rel="noopener">Advancing frontier cyber defense with Gemini Titanium</a></li></ul></div>
+<div class="lab"><h3><a href="https://about.fb.com/news/" rel="noopener">Meta</a></h3><ul><li><time datetime="2026-12-18">18 Dec</time><a href="https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/" rel="noopener">Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future</a></li>
+<li><time datetime="2026-12-16">16 Dec</time><a href="https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/" rel="noopener">Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone</a></li></ul></div>
 <div class="lab"><h3><a href="https://news.microsoft.com/source/" rel="noopener">Microsoft</a></h3><ul><li><time datetime="2026-12-17">17 Dec</time><a href="https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/" rel="noopener">When propaganda becomes entertainment: How AI is changing foreign influence operations</a></li>
 <li><time datetime="2026-12-17">17 Dec</time><a href="https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work" rel="noopener">Five concerns about AI and work, and what the evidence shows so far</a></li>
 <li><time datetime="2026-12-14">14 Dec</time><a href="https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/" rel="noopener">Small AI models sharpen video on Windows PCs, even with limited bandwidth</a></li>

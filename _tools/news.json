@@ -1,11 +1,19 @@
 {
- "generated": "2026-12-18T17:07:05Z",
+ "generated": "2026-12-19T05:06:44Z",
  "labs": [
   {
    "id": "anthropic",
    "name": "Anthropic",
    "home": "https://www.anthropic.com/news",
    "items": [
+    {
+     "source": "anthropic",
+     "source_name": "Anthropic",
+     "title": "Expanding our safeguards on AI research",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "date": "2026-12-18",
+     "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
+    },
     {
      "source": "anthropic",
      "source_name": "Anthropic",
@@ -37,14 +45,6 @@
      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
      "date": "2026-12-15",
      "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
-    },
-    {
-     "source": "anthropic",
-     "source_name": "Anthropic",
-     "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-     "url": "https://www.anthropic.com/news/risk-report-updates",
-     "date": "2026-12-10",
-     "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
     }
    ]
   },
@@ -56,6 +56,22 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
+     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+     "url": "https://openai.com/index/human-oversight-of-ai-research",
+     "date": "2026-12-18",
+     "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "How we built Intelligent UI in ChatGPT",
+     "url": "https://openai.com/index/how-we-built-intelligent-ui",
+     "date": "2026-12-18",
+     "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
      "title": "Introducing GPT-Live-1.2 with full-duplex video",
      "url": "https://openai.com/index/introducing-gpt-live-1-2",
      "date": "2026-12-18",
@@ -64,34 +80,18 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
-     "title": "Global post-election report",
-     "url": "https://openai.com/index/global-post-election-report",
-     "date": "2026-12-17",
-     "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+     "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+     "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+     "date": "2026-12-18",
+     "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
     },
     {
      "source": "openai",
      "source_name": "OpenAI",
-     "title": "PerfectTed is making AI everyone’s advantage",
-     "url": "https://openai.com/business/customer-stories/perfectted",
-     "date": "2026-12-17",
-     "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "How Deutsche Telekom turns conversation into connection",
-     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-     "date": "2026-12-16",
-     "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "How Brex is testing Daybreak to speed up security reviews",
-     "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-     "date": "2026-12-16",
-     "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+     "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+     "url": "https://openai.com/business/customer-stories/qodo",
+     "date": "2026-12-18",
+     "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
     }
    ]
   },
@@ -150,6 +150,14 @@
     {
      "source": "google",
      "source_name": "Google",
+     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+     "date": "2026-12-18",
+     "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+    },
+    {
+     "source": "google",
+     "source_name": "Google",
      "title": "Introducing EmbeddingGemma for Biomedicine",
      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
      "date": "2026-12-17",
@@ -178,14 +186,6 @@
      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
      "date": "2026-12-16",
      "summary": "Gemini Titanium logo on a metallic blue background"
-    },
-    {
-     "source": "google",
-     "source_name": "Google",
-     "title": "A more helpful creative agent in Google Flow",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-     "date": "2026-12-15",
-     "summary": "a video showing the flow launch film"
     }
    ]
   },
@@ -194,6 +194,14 @@
    "name": "Meta",
    "home": "https://about.fb.com/news/",
    "items": [
+    {
+     "source": "meta",
+     "source_name": "Meta",
+     "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+     "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+     "date": "2026-12-18",
+     "summary": ""
+    },
     {
      "source": "meta",
      "source_name": "Meta",

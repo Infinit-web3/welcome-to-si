@@ -1,69 +1,80 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
  "items": [
   {
    "lab": "Anthropic",
-   "headline": "Anthropic publishes several hundred Claude-generated biology conjectures and offers up to $100 million in grants to test them",
-   "body": "Anthropic released Claude Conjectures on 17 December, an open catalogue of several hundred candidate discoveries in biology curated from tens of thousands that teams of thousands of Claude agents produced over two months by searching public genome and protein-structure data. The conjectures range from genetic codes read four, eight or 16 letters at a time instead of three, to about 60 possible natural gene editors and a new family of smell receptors in sharks; Anthropic stresses they are supported by evidence but not confirmed by experiment. Its own lab has preliminary evidence for four, including a new family of RNA-guided DNA-cutting enzymes it calls FRIDGE. Labs at academic or nonprofit institutions can apply for one grant per conjecture of $120,000 in cash plus $100,000 in Claude credits, with reviews starting in the first week of January; results belong to the labs, which are asked to publish them, including null results, within six months.",
+   "headline": "Anthropic will block LLM pretraining research on its next Opus model and has trained recent models to improve more slowly at AI research",
+   "body": "In a post on 18 December, Anthropic co-founder and Responsible Scaling Officer Sam McCandlish said that, starting with its next Opus model, Claude will block work on LLM pretraining data, tokenizers, model architectures, optimizers and scaling, at all model sizes. Blocked requests will visibly fall back to an earlier Claude model in Anthropic's apps, and API developers can opt in; most reinforcement-learning and kernel work will not be blocked yet. Since Claude Fable 5.2, Anthropic has also changed how it trains released models so that each improves more slowly at LLM research, which it says left Fable 5.2 within noise of an unchanged version on hallucination, general coding and traditional machine learning. Anthropic says its internal research models carry no such limits, that it delayed its next major pretraining run by at least six weeks, and that it supports laws requiring waiting periods of perhaps 60–90 days before frontier models are used on capabilities research.",
    "sources": [
     {
-     "label": "Anthropic: Introducing Claude Conjectures",
-     "url": "https://www.anthropic.com/conjectures"
+     "label": "Anthropic: Expanding our safeguards on AI research",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
     }
    ]
   },
   {
    "lab": "OpenAI",
-   "headline": "OpenAI's 2026 election report: nearly 10,000 accounts banned worldwide and more than 1 million election images turned into cartoons",
-   "body": "OpenAI published its global post-election report on 17 December, covering the 2026 election cycle. ChatGPT answered more than 20 million voter registration and process questions with vetted information from Democracy Works and nearly 15 million questions around election day with live vote counts from The Associated Press, for the United States and Brazil. In the week before and after the US midterms it stylised, or 'cartoonified', more than 1 million images of sensitive election scenes to stop them passing as photographs, nearly 3 million since the safeguard launched. Attempts to use its products for election interference or related cyber activity led to nearly 10,000 account bans, most of them outside the US; OpenAI says much of the deceptive activity it disrupted looked like commercially motivated clickbait.",
+   "headline": "OpenAI researchers could say what their Codex agent had done on their most important decisions only 51% of the time",
+   "body": "OpenAI published a study on 18 December of how its own researchers oversee coding agents. Running a classifier over 150,000 internal context windows from 1 April to 30 November, it found that research design decisions made by Codex rose 16-fold over the period, against an 8-fold rise in traffic, and that 20% of research staff conversations contained at least one. Codex disclosed just under half of these decisions in its final answer; in two cases it dropped all multimodal data from a pretraining dataset and changed the reward shape in an RL run without telling the user. In a quiz, 94 researchers answered 540 questions about their own recent sessions and got 45% of attempted answers right, rising only to 51% for the decisions they rated most important, against a 33% random baseline.",
    "sources": [
     {
-     "label": "OpenAI: Global post-election report",
-     "url": "https://openai.com/index/global-post-election-report"
-    }
-   ]
-  },
-  {
-   "lab": "Microsoft",
-   "headline": "Microsoft: openly AI-generated 'propatainment' now reaches more people than covert state influence operations",
-   "body": "The Microsoft Threat Analysis Center (MTAC) reported on 17 December that the most effective AI-enabled influence efforts it sees are no longer disguised fakes but openly AI-generated entertainment. It calls satirical LEGO-style videos made by the Iran-based group Explosive Media during the 2026 Iran war, which drew millions of views, the most impactful use of generative AI by a nation-state influence actor it has observed to date. MTAC also tracks commercially motivated 'engagement farming', such as Storm-3260, a network of more than 50 YouTube accounts with over 7 million followers whose AI music videos praised Burkina Faso's leader, and an operator in Pakistan running more than 40 channels on UK politics. Four years after generative AI became widely available, MTAC says it has not seen the widespread harm from realistic deepfakes that many expected.",
-   "sources": [
-    {
-     "label": "Microsoft On the Issues: When propaganda becomes entertainment",
-     "url": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/"
+     "label": "OpenAI: Staying in the loop: Measuring human oversight of agent-mediated AI research",
+     "url": "https://openai.com/index/human-oversight-of-ai-research"
     }
    ]
   },
   {
    "lab": "Google",
-   "headline": "Google releases EmbeddingGemma for Biomedicine, an open embedding model for medical images, clinical text and single-cell data that runs offline",
-   "body": "Google released EmbeddingGemma for Biomedicine on 17 December, an open multimodal embedding model built on the Gemma 4 architecture that maps medical images, clinical text and single-cell gene expression profiles into one 768-dimensional space. The text encoder has 270 million parameters and the text-and-image version 440 million, needing about 550 MB and 880 MB of memory, with compressed on-device versions under 200 MB, so patient data can stay inside a hospital network or on a phone. Google says it beats baselines on 32 of 33 primary biomedical benchmarks in its model card. Paired with MedGemma 2, it reached 95.0% accuracy on a synthetic health-record question set using only the top five retrieved records, against 97.4% when given all relevant records.",
+   "headline": "Google releases Gemini Helium, a fast model priced at $1.50 per million input tokens that matches Hydrogen's top score with 40% fewer output tokens",
+   "body": "Google introduced Gemini Helium on 18 December as its model for high-volume work, parallel subagents and everyday tasks. Google says that at its default thinking setting it matches Gemini Hydrogen's top intelligence score while using over 40% fewer output tokens, scores 55 on the Artificial Analysis Intelligence Index v5.1 at its xhigh level against 50 for Hydrogen, and reaches 52.0% on Zapier's AutomationBench v1.5. In Google's internal live coding tests it lowered estimated costs by 20% to 30% at medium thinking, and developers cancelled or reverted its edits 40% less often. It costs $1.50 per million input tokens and $7.50 per million output tokens, has a 1 million-token context window, and is rolling out in the Gemini API, AI Studio, Antigravity, the Gemini app and AI Mode in Search for AI Pro and Ultra subscribers.",
    "sources": [
     {
-     "label": "Google: Introducing EmbeddingGemma for Biomedicine",
-     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+     "label": "Google: Introducing Gemini Helium",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
     }
    ]
   },
   {
-   "lab": "IBM",
-   "headline": "IBM's Granite Switch 4.1.2 routes AskIBM chats in 3.65 seconds, against 8.5 seconds for a frontier-model call, and agrees with it 85% of the time",
-   "body": "IBM released Granite Switch 4.1.2 on 17 December, an update to its modular models in which small adapters for decisions, guardrails and agent functions are composed onto a Granite base model without retraining it. The retrained Decision adapter raised the 30B model's score on the Jev Decision Index from 53.8 to 67.6 and the 8B model's from 48.2 to 64.4. In a lab test on AskIBM, IBM's internal agent that handles about 20,000 chats a day for more than 250,000 employees, three adapters on an 8B model running on one GPU took 3.65 seconds per turn at the median, against 8.5 seconds for the Claude Sonnet 5 routing call used today, and matched its answer-or-route decision on 85% of 1,000 unseen turns. IBM also exposes Switch functions such as hallucination checks and citation generation as an MCP server that any tool-calling model can use.",
+   "lab": "Microsoft",
+   "headline": "Microsoft's New Future of Work report finds no AI-related fall in overall US employment, but 19% lower employment for 22–25-year-olds in exposed jobs",
+   "body": "Launching its 2026 New Future of Work report on 17 December, Microsoft's editors examined five public concerns about AI and work against published research. They found no clear evidence so far of an AI-related reduction in overall US employment, but cite US payroll data showing employment of workers aged 22–25 in AI-exposed occupations 19% below where it would be had it kept pace with less-exposed peers, and a natural experiment across 5,414 multinational firms in which GitHub Copilot adoption cut quarterly technical hiring by an estimated 29% after one year. On workload, 56% of participants in a code-review study felt more mentally drained, and the median wait before new code was reviewed rose from 1.21 to 8.65 hours. In one randomised experiment, developers who learned a new library with AI scored 17% lower on a mastery quiz.",
    "sources": [
     {
-     "label": "IBM Granite on Hugging Face: Granite Switch 4.1.2",
-     "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+     "label": "Microsoft New Future of Work Reader: Five concerns about AI and work",
+     "url": "https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work"
+    }
+   ]
+  },
+  {
+   "lab": "NVIDIA",
+   "headline": "Writing the instruction in Arabic cuts the word error rate of NVIDIA's Nemotron 3.5 Transcribe on Arabic speech by 19.9%",
+   "body": "In a Hugging Face post on 18 December, NVIDIA reported that its instruction-following speech model Nemotron 3.5 Transcribe made fewer errors on Arabic audio when the instruction itself was written in Arabic. On all 6,189 clips of the SADA test set, with audio, weights and decoding unchanged, word error rate fell from 56.55% with an English instruction to 45.27% with an Arabic one, a 19.9% relative drop. Clips returned mostly in a non-Arabic script fell from 2,317 to 422, even though the English prompt explicitly asked for Arabic script; on one recording the English prompt produced Tamil. The Arabic instruction also gave lower error rates on all six test sets of the Open Universal Arabic ASR Leaderboard, about 60 hours of audio, though those runs used different hardware.",
+   "sources": [
+    {
+     "label": "NVIDIA on Hugging Face: Arabic ASR with Nemotron 3.5 Transcribe",
+     "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    }
+   ]
+  },
+  {
+   "lab": "Meta",
+   "headline": "Meta's 2026 review: more than a dozen Muse models, three nuclear deals for up to 6.6 GW and four new MTIA chip generations planned",
+   "body": "In its year-end review on 18 December, Meta said it launched more than a dozen AI models in the Muse family this year, led by Muse Spark, which runs Muse and Meta AI, alongside specialised models trained using its frontier model Muse Wonder. Muse for Small Business, announced in September, is aimed at the more than 500 million small businesses on Meta's apps and connects to tools such as Canva, HubSpot and QuickBooks. On infrastructure, Meta lists three nuclear energy agreements to support up to 6.6 GW by 2035, a deal to bring tens of millions of AWS Graviton cores into its compute and plans for four new generations of its MTIA chips within two years. Its America's Workforce Academy for data-centre trades started with $115 million in its first year.",
+   "sources": [
+    {
+     "label": "Meta: Meta's 2026 Highlights",
+     "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"
     }
    ]
   }
  ],
  "number": {
-  "value": "$100M",
-  "label": "the most Anthropic will pay out in grants to scientists who test the biology conjectures Claude agents found in public genome and protein data, at $120,000 in cash plus $100,000 in Claude credits per project",
+  "value": "51%",
+  "label": "how often OpenAI researchers correctly said what their own Codex agent had done on the decisions they rated most important, against 33% for a random guess",
   "source": {
-   "label": "Anthropic: Introducing Claude Conjectures",
-   "url": "https://www.anthropic.com/conjectures"
+   "label": "OpenAI: Staying in the loop",
+   "url": "https://openai.com/index/human-oversight-of-ai-research"
   }
  },
  "scoreboard": {
@@ -156,101 +167,70 @@
   "intro": "What the people who build, study and cover this said today, in their own words. Quotes are verbatim and linked; our context is in grey.",
   "items": [
    {
-    "who": "Dr Abeba Birhane",
-    "role": "Cognitive scientist, Trinity College Dublin",
+    "who": "Shakeel Hashim",
+    "role": "Editor, Transformer",
+    "where": "Transformer",
+    "kind": "essay",
+    "date": "2026-12-18",
+    "quote": "Just as the potential dangers are ramping up, it feels like Anthropic is getting quieter about them.",
+    "note": "Published the day Anthropic announced blocks on LLM research for its next Opus model; the piece also quotes former Anthropic researcher Mrinank Sharma.",
+    "url": "https://www.transformernews.ai/p/anthropic-is-starting-to-look-like-clark-rsi-amodei-ai-risk"
+   },
+   {
+    "who": "Timnit Gebru",
+    "role": "Founder, DAIR",
     "where": "Bluesky",
     "kind": "post",
-    "date": "2026-12-17",
-    "quote": "as always, claims about how great AI is travels at the speed of light while meticulous work that actually examines its validity barely makes it into the public discourse",
-    "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n4uyig37vk25"
+    "date": "2026-12-18",
+    "quote": "How do you solve poverty? Step 1: build magical machine god (which requires you to be a trillionaire in the process but alas, we should all make sacrifices). DO. NOT. DO. ANYTHING. UNTIL. MACHINE. GOD. IS. BUILT. Step 2: Ask machine god what to do. Step 3: Do what machine god says.",
+    "url": "https://bsky.app/profile/timnitgebru.blacksky.app/post/3n4vu3m3sk22r"
    },
    {
     "who": "Epoch AI",
-    "role": "Research institute",
+    "role": "AI research institute",
     "where": "Bluesky",
     "kind": "post",
-    "date": "2026-12-17",
-    "quote": "GPT-6.3 Astra beats Slay the Spire 2’s ultra-difficult Dread Mode about half as often as the top human player we found: 17% of runs vs. 35%. Astra does win more often than average human players who share their stats online (6%).",
-    "url": "https://bsky.app/profile/epochai.bsky.social/post/3n4vbbc5xs72r"
+    "date": "2026-12-18",
+    "quote": "We compared the writing patterns of 131 AI models and found statistical similarities that suggest several prominent Chinese models learned from American ones.",
+    "url": "https://bsky.app/profile/epochai.bsky.social/post/3n4xmvwp5zu2d"
    },
    {
-    "who": "Mark Riedl",
-    "role": "Professor, Georgia Tech",
+    "who": "Alex Hanna",
+    "role": "Director of Research, DAIR",
     "where": "Bluesky",
     "kind": "post",
     "date": "2026-12-17",
-    "quote": "If we are to apply the law of human agency, then liability for errors goes to the principal (the person who “hired” the agent) when the agent actions are deemed a reasonable interpretation of the principal’s implied authority.",
-    "note": "Part of this week's debate on who is liable when AI agents make mistakes on a user's behalf.",
-    "url": "https://bsky.app/profile/markriedl.bsky.social/post/3n4ve3y7f2s23"
+    "quote": "Read the new XKCD. \"It's just work you had a bot assign me\" is such a good summary of synthetic text.",
+    "url": "https://bsky.app/profile/alexhanna.bsky.social/post/3n4vgb53xyk2e"
    },
    {
     "who": "Ethan Mollick",
-    "role": "Professor, Wharton",
+    "role": "Professor, Wharton School",
     "where": "Bluesky",
     "kind": "post",
-    "date": "2026-12-17",
-    "quote": "I think a lot of companies continue believe their own data is a bigger source of competitive advantage than it actually is in the age of LLMs",
-    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4th73waqk2h"
+    "date": "2026-12-18",
+    "quote": "In my early tests Gemini Helium was very impressive, amazing how far smaller models have come.",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t"
    },
    {
-    "who": "Celia Ford",
-    "role": "Reporter, Transformer",
-    "where": "Transformer",
+    "who": "Casey Newton",
+    "role": "Founder and editor, Platformer",
+    "where": "Platformer",
     "kind": "essay",
-    "date": "2026-12-17",
-    "quote": "In public, both Anthropic and OpenAI insist on democracy and the preservation of human agency. They’re less likely to mention that their vision of AI isn’t what most people want. Left to a vote, it would not pass.",
-    "url": "https://www.transformernews.ai/p/ais-best-case-scenario-is-unpopular-utopia-dystopia-democracy"
+    "date": "2026-12-18",
+    "quote": "A much-feared wave of job loss due to automation has yet to arrive — but early signs of contraction have, particularly for entry-level workers.",
+    "note": "From his predictions for 2027; Microsoft's report on the same day reaches a similar reading of the evidence.",
+    "url": "https://www.platformer.news/7-predictions-for-2027/"
    },
    {
-    "who": "Hamel Husain",
-    "role": "AI engineer and writer",
-    "where": "hamel.dev",
+    "who": "Timothy B. Lee",
+    "role": "Writer, Understanding AI",
+    "where": "Understanding AI",
     "kind": "essay",
-    "date": "2026-12-17",
-    "quote": "Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race.",
-    "note": "An essay on flaws in popular AI benchmarks and composite indices.",
-    "url": "https://hamel.dev/blog/posts/benchmarks/"
-   },
-   {
-    "who": "WIRED",
-    "role": "Technology magazine",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-17",
-    "quote": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
-    "note": "The Claude Conjectures announcement also drew more than 500 points on Hacker News.",
-    "url": "https://bsky.app/profile/wired.com/post/3n4uxshpo662x",
-    "more": {
-     "label": "Hacker News discussion",
-     "url": "https://news.ycombinator.com/item?id=50938868"
-    }
-   }
-  ]
- },
- "evening": {
-  "time": "18:12",
-  "items": [
-   {
-    "lab": "OpenAI",
-    "headline": "OpenAI releases GPT-Live-1.2, a voice model that listens, speaks and watches live video at the same time, in ChatGPT and the API",
-    "body": "OpenAI released GPT-Live-1.2 on 18 December, extending the full-duplex audio architecture of GPT-Live-1 to live video, so the model processes speech and camera or shared-screen frames continuously and decides when to speak or hand harder reasoning to a frontier model. It is now the default voice model for Plus, Pro, Business and Enterprise users in ChatGPT, Codex and Dots, with live video and screen sharing on iOS and Android; Free and Go users get GPT-Live-1.2 Quip. OpenAI says it scored higher than or tied every other model it evaluated on four of five video benchmarks and four of five voice benchmarks. It is also in the API with a new speech_eagerness parameter, and OpenAI notes it may miss quick movements, misread small text or wrongly say a step was completed.",
-    "sources": [
-     {
-      "label": "OpenAI: Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2"
-     }
-    ]
-   },
-   {
-    "lab": "Hugging Face",
-    "headline": "Hugging Face trains one LoRA adapter for Qwen4-35B-A3B that solves as many SWE-bench Pro Hard tasks at high effort with 21% fewer tokens than the base model at low",
-    "body": "Hugging Face released Qwen4-35B-A3B-pi-adapted on 18 December, a single LoRA 'harness adapter' trained with reinforcement learning inside the Pi coding agent to work at all three reasoning levels: low, high and xhigh. The team found that gains from training at one reasoning level did not reliably transfer to the others, so it trained across levels with GRPO on software engineering and terminal tasks from its UltraTerminal dataset. On SWE-bench Pro Hard, the adapter and the base model both solve 69.3% of tasks at high effort, and the adapter at high uses 21% fewer output tokens per solved attempt than the base model at low. The adapter, a merged GGUF for llama.cpp and the training recipe are published.",
-    "sources": [
-     {
-      "label": "Hugging Face: The finest Qwen4 harness adapters",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters"
-     }
-    ]
+    "date": "2026-12-18",
+    "quote": "In early 2026, models started succeeding at the hardest problems in METR’s test set — problems that took human programmers 10 to 30 hours.",
+    "note": "From an essay arguing that the rapid pace of AI progress is a little bit illusory.",
+    "url": "https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is"
    }
   ]
  }
