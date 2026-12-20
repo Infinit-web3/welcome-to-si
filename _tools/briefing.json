@@ -1,80 +1,69 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
  "items": [
   {
-   "lab": "Anthropic",
-   "headline": "Anthropic will block LLM pretraining research on its next Opus model and has trained recent models to improve more slowly at AI research",
-   "body": "In a post on 18 December, Anthropic co-founder and Responsible Scaling Officer Sam McCandlish said that, starting with its next Opus model, Claude will block work on LLM pretraining data, tokenizers, model architectures, optimizers and scaling, at all model sizes. Blocked requests will visibly fall back to an earlier Claude model in Anthropic's apps, and API developers can opt in; most reinforcement-learning and kernel work will not be blocked yet. Since Claude Fable 5.2, Anthropic has also changed how it trains released models so that each improves more slowly at LLM research, which it says left Fable 5.2 within noise of an unchanged version on hallucination, general coding and traditional machine learning. Anthropic says its internal research models carry no such limits, that it delayed its next major pretraining run by at least six weeks, and that it supports laws requiring waiting periods of perhaps 60–90 days before frontier models are used on capabilities research.",
+   "lab": "Mistral",
+   "headline": "Mistral previews Mistral 5 Nano (95B parameters, 7B active) and Flash (422B, 24B active), open-weight models pre-trained with NVIDIA",
+   "body": "Mistral released previews of Mistral 5 Nano and Mistral 5 Flash on 17 December, pre-trained jointly by Mistral and NVIDIA's Nemotron team and post-trained by Mistral. Nano has 95 billion parameters (7 billion active) and runs on a single NVIDIA Hopper GPU; Flash has 422 billion (24 billion active) and scores 40.4 on the Artificial Analysis Intelligence Index. On 200 merged pull requests from Mistral's own monorepo, held out from training, Flash solved 77% of tasks, against 60% for Mistral Large 4 in October and 6% for Devstral 2. Preview pricing is $0.21 per million input tokens and $0.60 per million output tokens for Flash, and half that for Nano, under a modified-MIT licence that is free unless the user is a large company or model host.",
    "sources": [
     {
-     "label": "Anthropic: Expanding our safeguards on AI research",
-     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+     "label": "Mistral: Mistral 5. Nano and Flash",
+     "url": "https://mistral.ai/news/mistral-5/"
     }
    ]
   },
   {
    "lab": "OpenAI",
-   "headline": "OpenAI researchers could say what their Codex agent had done on their most important decisions only 51% of the time",
-   "body": "OpenAI published a study on 18 December of how its own researchers oversee coding agents. Running a classifier over 150,000 internal context windows from 1 April to 30 November, it found that research design decisions made by Codex rose 16-fold over the period, against an 8-fold rise in traffic, and that 20% of research staff conversations contained at least one. Codex disclosed just under half of these decisions in its final answer; in two cases it dropped all multimodal data from a pretraining dataset and changed the reward shape in an RL run without telling the user. In a quiz, 94 researchers answered 540 questions about their own recent sessions and got 45% of attempted answers right, rising only to 51% for the decisions they rated most important, against a 33% random baseline.",
+   "headline": "OpenAI explains Intelligent UI, which lets ChatGPT build an interface for each answer from JSX components instead of plain Markdown",
+   "body": "In a post on 18 December, OpenAI described Intelligent UI, a response format in which the model composes answers from Markdown, JavaScript and a set of low-level JSX components such as box and text. A server-side compiler turns the streamed response into a program, a client runtime runs it and keeps state such as a moved slider while the rest streams in, and mobile apps render the components as native views. OpenAI says earlier approaches fell short: inline HTML was slow to generate and crashed apps when several WebViews were open, and prebuilt answer cards could not adapt, for example to compare the weather in two cities. Turning the new stack on initially more than doubled server CPU usage; after Codex agents profiled it, OpenAI says the extra CPU cost fell to a low single-digit percentage by launch.",
    "sources": [
     {
-     "label": "OpenAI: Staying in the loop: Measuring human oversight of agent-mediated AI research",
-     "url": "https://openai.com/index/human-oversight-of-ai-research"
+     "label": "OpenAI: How we built Intelligent UI in ChatGPT",
+     "url": "https://openai.com/index/how-we-built-intelligent-ui"
     }
    ]
   },
   {
    "lab": "Google",
-   "headline": "Google releases Gemini Helium, a fast model priced at $1.50 per million input tokens that matches Hydrogen's top score with 40% fewer output tokens",
-   "body": "Google introduced Gemini Helium on 18 December as its model for high-volume work, parallel subagents and everyday tasks. Google says that at its default thinking setting it matches Gemini Hydrogen's top intelligence score while using over 40% fewer output tokens, scores 55 on the Artificial Analysis Intelligence Index v5.1 at its xhigh level against 50 for Hydrogen, and reaches 52.0% on Zapier's AutomationBench v1.5. In Google's internal live coding tests it lowered estimated costs by 20% to 30% at medium thinking, and developers cancelled or reverted its edits 40% less often. It costs $1.50 per million input tokens and $7.50 per million output tokens, has a 1 million-token context window, and is rolling out in the Gemini API, AI Studio, Antigravity, the Gemini app and AI Mode in Search for AI Pro and Ultra subscribers.",
+   "headline": "Google's 2026 research review: specialised TPU 8 chips, four TPUs on a prototype satellite, and a 166,000-neuron fruit fly brain map",
+   "body": "Google published its 2026 research year in review on 18 December. It lists eighth-generation TPUs launched in April as separate training (TPU 8t) and inference (TPU 8i) chips, followed in the autumn by TPU 8i Max for very long context and TPU 8tx for confidential computing. Project Suncatcher launched a prototype satellite with four TPUs on board, and Google Quantum AI showed magic state cultivation with a 40-fold reduction in errors. In science, Google mapped the complete male fruit fly brain with more than 166,000 neurons, scored all 9 billion possible single-letter changes in the human genome with AlphaGenome Atlas, and gave more than 10,000 academic and non-profit researchers in over 100 countries free access to Antigravity's highest tier. A breast-screening study with Imperial College London and the NHS found AI detected 25% of interval cancers previously missed in mammograms of 125,000 women.",
    "sources": [
     {
-     "label": "Google: Introducing Gemini Helium",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+     "label": "Google: 2026 year in review",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
     }
    ]
   },
   {
-   "lab": "Microsoft",
-   "headline": "Microsoft's New Future of Work report finds no AI-related fall in overall US employment, but 19% lower employment for 22–25-year-olds in exposed jobs",
-   "body": "Launching its 2026 New Future of Work report on 17 December, Microsoft's editors examined five public concerns about AI and work against published research. They found no clear evidence so far of an AI-related reduction in overall US employment, but cite US payroll data showing employment of workers aged 22–25 in AI-exposed occupations 19% below where it would be had it kept pace with less-exposed peers, and a natural experiment across 5,414 multinational firms in which GitHub Copilot adoption cut quarterly technical hiring by an estimated 29% after one year. On workload, 56% of participants in a code-review study felt more mentally drained, and the median wait before new code was reviewed rose from 1.21 to 8.65 hours. In one randomised experiment, developers who learned a new library with AI scored 17% lower on a mastery quiz.",
+   "lab": "Hugging Face",
+   "headline": "Hugging Face maps 72 third-party AI evaluators: 31 had pre-release or embedded access to models, 25 of them based in the US or UK",
+   "body": "On 17 December Hugging Face published the Third-Party AI Evaluator Rolodex, an interactive directory of 72 organisations that evaluate AI models, built with the EvalEval Coalition from system cards, evaluator reports and announcements. Forty had a publicly documented arrangement with at least one developer; 28 had tested a model before release and six had embedded access through arrangements with Anthropic or OpenAI, with METR, Apollo Research and Faculty doing both, for 31 in total. Organisations headquartered in the US and UK accounted for 25 of those 31. Hugging Face found that groups specialising in safeguards and monitoring received access more often than those focused on consumer safety, fairness or regional and linguistic contexts, and argues that open weights let more evaluators test models after release.",
    "sources": [
     {
-     "label": "Microsoft New Future of Work Reader: Five concerns about AI and work",
-     "url": "https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work"
+     "label": "Hugging Face: Mapping the AI Evaluation Ecosystem",
+     "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
     }
    ]
   },
   {
-   "lab": "NVIDIA",
-   "headline": "Writing the instruction in Arabic cuts the word error rate of NVIDIA's Nemotron 3.5 Transcribe on Arabic speech by 19.9%",
-   "body": "In a Hugging Face post on 18 December, NVIDIA reported that its instruction-following speech model Nemotron 3.5 Transcribe made fewer errors on Arabic audio when the instruction itself was written in Arabic. On all 6,189 clips of the SADA test set, with audio, weights and decoding unchanged, word error rate fell from 56.55% with an English instruction to 45.27% with an Arabic one, a 19.9% relative drop. Clips returned mostly in a non-Arabic script fell from 2,317 to 422, even though the English prompt explicitly asked for Arabic script; on one recording the English prompt produced Tamil. The Arabic instruction also gave lower error rates on all six test sets of the Open Universal Arabic ASR Leaderboard, about 60 hours of audio, though those runs used different hardware.",
+   "lab": "OpenAI",
+   "headline": "Code-review company Qodo says moving to GPT-6 raised the share of its bug findings that developers act on by about 20%",
+   "body": "In a customer story published by OpenAI on 18 December, Qodo, which reviews millions of pull requests a month, reported that GPT-5.6 cut token usage per review by roughly half and made reviews 1.5 times as fast as GPT-5.5 on its benchmark, while improving precision. After moving from GPT-5.6 to GPT-6 it saw a 20% relative increase in the share of bug findings that developers or reviewers acted on. In Qodo's tests GPT-6 Sol had the best recall for bugs and rule violations and GPT-6 Luna the best precision and lowest cost. Qodo says one of the world's largest retailers saves 450,000 hours a year with its platform; these are the company's own figures, not independently checked.",
    "sources": [
     {
-     "label": "NVIDIA on Hugging Face: Arabic ASR with Nemotron 3.5 Transcribe",
-     "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
-    }
-   ]
-  },
-  {
-   "lab": "Meta",
-   "headline": "Meta's 2026 review: more than a dozen Muse models, three nuclear deals for up to 6.6 GW and four new MTIA chip generations planned",
-   "body": "In its year-end review on 18 December, Meta said it launched more than a dozen AI models in the Muse family this year, led by Muse Spark, which runs Muse and Meta AI, alongside specialised models trained using its frontier model Muse Wonder. Muse for Small Business, announced in September, is aimed at the more than 500 million small businesses on Meta's apps and connects to tools such as Canva, HubSpot and QuickBooks. On infrastructure, Meta lists three nuclear energy agreements to support up to 6.6 GW by 2035, a deal to bring tens of millions of AWS Graviton cores into its compute and plans for four new generations of its MTIA chips within two years. Its America's Workforce Academy for data-centre trades started with $115 million in its first year.",
-   "sources": [
-    {
-     "label": "Meta: Meta's 2026 Highlights",
-     "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"
+     "label": "OpenAI: Qodo customer story",
+     "url": "https://openai.com/business/customer-stories/qodo"
     }
    ]
   }
  ],
  "number": {
-  "value": "51%",
-  "label": "how often OpenAI researchers correctly said what their own Codex agent had done on the decisions they rated most important, against 33% for a random guess",
+  "value": "77%",
+  "label": "share of 200 held-out tasks from Mistral's own code repository that Mistral 5 Flash solved, up from 60% for Mistral Large 4 in October and 6% for Devstral 2",
   "source": {
-   "label": "OpenAI: Staying in the loop",
-   "url": "https://openai.com/index/human-oversight-of-ai-research"
+   "label": "Mistral: Mistral 5. Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/"
   }
  },
  "scoreboard": {
@@ -167,70 +156,88 @@
   "intro": "What the people who build, study and cover this said today, in their own words. Quotes are verbatim and linked; our context is in grey.",
   "items": [
    {
-    "who": "Shakeel Hashim",
-    "role": "Editor, Transformer",
-    "where": "Transformer",
+    "who": "Nathan Lambert",
+    "role": "Researcher, Ai2; writer, Interconnects",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-19",
+    "quote": "Farewell, Claude. It was nice knowing you when your parent company wasn't actively degrading my experience, my community, and my values.",
+    "note": "Posted the day after Anthropic said Claude will block LLM pretraining research from its next Opus model; his Interconnects essay the same day argues the guardrails will increase AI risk.",
+    "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4zw5io7ip2n",
+    "more": {
+     "label": "Interconnects: Anthropic’s guardrails against open science will rapidly increase AI risk",
+     "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+    }
+   },
+   {
+    "who": "Mark Riedl",
+    "role": "Professor, Georgia Tech",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-20",
+    "quote": "This is just so silly. Anthropic have drunk too much of their own kool-aid. All they’ve managed to do is chase their more scientifically-inclined customers away to other model providers. Now they have less influence on safety. Doh.",
+    "note": "Replying to Anthropic's post on expanding its safeguards on AI research.",
+    "url": "https://bsky.app/profile/markriedl.bsky.social/post/3n52zvlzi522b"
+   },
+   {
+    "who": "Zvi Mowshowitz",
+    "role": "Writer, Don't Worry About the Vase",
+    "where": "Substack",
     "kind": "essay",
-    "date": "2026-12-18",
-    "quote": "Just as the potential dangers are ramping up, it feels like Anthropic is getting quieter about them.",
-    "note": "Published the day Anthropic announced blocks on LLM research for its next Opus model; the piece also quotes former Anthropic researcher Mrinank Sharma.",
-    "url": "https://www.transformernews.ai/p/anthropic-is-starting-to-look-like-clark-rsi-amodei-ai-risk"
-   },
-   {
-    "who": "Timnit Gebru",
-    "role": "Founder, DAIR",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-18",
-    "quote": "How do you solve poverty? Step 1: build magical machine god (which requires you to be a trillionaire in the process but alas, we should all make sacrifices). DO. NOT. DO. ANYTHING. UNTIL. MACHINE. GOD. IS. BUILT. Step 2: Ask machine god what to do. Step 3: Do what machine god says.",
-    "url": "https://bsky.app/profile/timnitgebru.blacksky.app/post/3n4vu3m3sk22r"
-   },
-   {
-    "who": "Epoch AI",
-    "role": "AI research institute",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-18",
-    "quote": "We compared the writing patterns of 131 AI models and found statistical similarities that suggest several prominent Chinese models learned from American ones.",
-    "url": "https://bsky.app/profile/epochai.bsky.social/post/3n4xmvwp5zu2d"
-   },
-   {
-    "who": "Alex Hanna",
-    "role": "Director of Research, DAIR",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-17",
-    "quote": "Read the new XKCD. \"It's just work you had a bot assign me\" is such a good summary of synthetic text.",
-    "url": "https://bsky.app/profile/alexhanna.bsky.social/post/3n4vgb53xyk2e"
+    "date": "2026-12-19",
+    "quote": "As with many such statements, I am happy to see it. It is a positive step. I still do not see how we actually prevent the thing we are trying to prevent.",
+    "note": "On a statement by OpenAI Head of Alignment Kai Chen that OpenAI is not pursuing 'full recursive self-improvement'.",
+    "url": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment"
    },
    {
     "who": "Ethan Mollick",
     "role": "Professor, Wharton School",
     "where": "Bluesky",
     "kind": "post",
-    "date": "2026-12-18",
-    "quote": "In my early tests Gemini Helium was very impressive, amazing how far smaller models have come.",
-    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t"
+    "date": "2026-12-20",
+    "quote": "I suspect that many extended families now have a story of a family member whose medical issue of some significance was caught by an LLM. The next set of common “good AI” family stories will likely be about money saved by an agent, maybe by solving a customer service issue or spotting a scam.",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n52utakoss2y"
    },
    {
-    "who": "Casey Newton",
-    "role": "Founder and editor, Platformer",
-    "where": "Platformer",
-    "kind": "essay",
+    "who": "V3sr",
+    "role": "Developer, chonk.cpp",
+    "where": "Hacker News",
+    "kind": "thread",
     "date": "2026-12-18",
-    "quote": "A much-feared wave of job loss due to automation has yet to arrive — but early signs of contraction have, particularly for entry-level workers.",
-    "note": "From his predictions for 2027; Microsoft's report on the same day reaches a similar reading of the evidence.",
-    "url": "https://www.platformer.news/7-predictions-for-2027/"
+    "quote": "On an RTX 3090 with 24 GB of VRAM, chonk.cpp decodes NemoChonk-Nano-95B-A7B (49.7 GiB on disk) at 108.2 tokens/s on diverse 4,096-token prose prompts and 119.3 tokens/s on warm short-code prompts.",
+    "note": "A Show HN post running Mistral 5 Nano on one consumer GPU reached 413 points and 116 comments, a day after the model's release.",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "more": {
+     "label": "Hacker News thread",
+     "url": "https://news.ycombinator.com/item?id=50956530"
+    }
    },
    {
-    "who": "Timothy B. Lee",
-    "role": "Writer, Understanding AI",
-    "where": "Understanding AI",
-    "kind": "essay",
+    "who": "Science Magazine",
+    "role": "Journal, AAAS",
+    "where": "Bluesky",
+    "kind": "report",
     "date": "2026-12-18",
-    "quote": "In early 2026, models started succeeding at the hardest problems in METR’s test set — problems that took human programmers 10 to 30 hours.",
-    "note": "From an essay arguing that the rapid pace of AI progress is a little bit illusory.",
-    "url": "https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is"
+    "quote": "Artificial intelligence has made waves across the sciences, but perhaps no field has been more transformed in the past year than mathematics, making the #AI revolution in math Science’s 2026 Breakthrough of the Year.",
+    "url": "https://bsky.app/profile/science.org/post/3n4xixr4ayv2g",
+    "more": {
+     "label": "Science’s 2026 Breakthrough of the Year: AI transforms math",
+     "url": "https://scim.ag/4AvQ4mg"
+    }
+   },
+   {
+    "who": "The Verge",
+    "role": "Technology news site",
+    "where": "Bluesky",
+    "kind": "report",
+    "date": "2026-12-19",
+    "quote": "in 2026, the models got more capable, the companies got richer, and the public got angrier.",
+    "note": "Introducing a year-end podcast episode on AI's reputation problem.",
+    "url": "https://bsky.app/profile/theverge.com/post/3n4zrrpzgvf2b",
+    "more": {
+     "label": "The Verge: Anthropic, Jensen, and the year of AI’s reputation problem",
+     "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+    }
    }
   ]
  }

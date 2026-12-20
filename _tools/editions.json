@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-20",
+  "title": "Today in SI, Sunday, 20 December 2026",
+  "summary": "Mistral previews Mistral 5 Nano (95B parameters, 7B active) and Flash (422B, 24B active), open-weight models pre-trained with NVIDIA; OpenAI explains Intelligent UI, which lets ChatGPT build an interface for each answer from JSX components instead of plain Markdown; Google's 2026 research review: specialised TPU 8 chips, four TPUs on a prototype satellite, and a 166,000-neuron fruit fly brain map",
+  "url": "https://welcome-to.si/editions/2026-12-20/",
+  "description": "Today in SI, Sunday, 20 December 2026.\n\n• Mistral: Mistral previews Mistral 5 Nano (95B parameters, 7B active) and Flash (422B, 24B active), open-weight models pre-trained with NVIDIA\n• OpenAI: OpenAI explains Intelligent UI, which lets ChatGPT build an interface for each answer from JSX components instead of plain Markdown\n• Google: Google's 2026 research review: specialised TPU 8 chips, four TPUs on a prototype satellite, and a 166,000-neuron fruit fly brain map\n• Hugging Face: Hugging Face maps 72 third-party AI evaluators: 31 had pre-release or embedded access to models, 25 of them based in the US or UK\n• OpenAI: Code-review company Qodo says moving to GPT-6 raised the share of its bug findings that developers act on by about 20%\n\nNumber of the day: 77% – share of 200 held-out tasks from Mistral's own code repository that Mistral 5 Flash solved, up from 60% for Mistral Large 4 in October and 6% for Devstral 2\n\nSix items a day, every line linked to the organisation that said it. Scoreboard of who actually says \"SI\": https://welcome-to.si/editions/2026-12-20/",
+  "image": "https://welcome-to.si/social/2026-12-20/wide.png"
+ },
+ {
   "date": "2026-12-19",
   "title": "Today in SI, Saturday, 19 December 2026",
   "summary": "Anthropic will block LLM pretraining research on its next Opus model and has trained recent models to improve more slowly at AI research; OpenAI researchers could say what their Codex agent had done on their most important decisions only 51% of the time; Google releases Gemini Helium, a fast model priced at $1.50 per million input tokens that matches Hydrogen's top score with 40% fewer output tokens",

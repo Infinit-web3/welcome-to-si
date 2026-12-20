@@ -5,8 +5,26 @@
 <link>https://welcome-to.si/</link>
 <description>Daily briefing on superintelligence (SI), read straight from the labs.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 05:09:28 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 05:08:49 GMT</lastBuildDate>
 <atom:link href="https://welcome-to.si/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Today in SI, Sunday, 20 December 2026</title>
+<link>https://welcome-to.si/editions/2026-12-20/</link>
+<guid isPermaLink="false">welcome-to-si-2026-12-20</guid>
+<pubDate>Sun, 20 Dec 2026 06:30:00 GMT</pubDate>
+<description>Today in SI, Sunday, 20 December 2026.
+
+• Mistral: Mistral previews Mistral 5 Nano (95B parameters, 7B active) and Flash (422B, 24B active), open-weight models pre-trained with NVIDIA
+• OpenAI: OpenAI explains Intelligent UI, which lets ChatGPT build an interface for each answer from JSX components instead of plain Markdown
+• Google: Google&#x27;s 2026 research review: specialised TPU 8 chips, four TPUs on a prototype satellite, and a 166,000-neuron fruit fly brain map
+• Hugging Face: Hugging Face maps 72 third-party AI evaluators: 31 had pre-release or embedded access to models, 25 of them based in the US or UK
+• OpenAI: Code-review company Qodo says moving to GPT-6 raised the share of its bug findings that developers act on by about 20%
+
+Number of the day: 77% – share of 200 held-out tasks from Mistral&#x27;s own code repository that Mistral 5 Flash solved, up from 60% for Mistral Large 4 in October and 6% for Devstral 2
+
+Six items a day, every line linked to the organisation that said it. Scoreboard of who actually says &quot;SI&quot;: https://welcome-to.si/editions/2026-12-20/</description>
+<enclosure url="https://welcome-to.si/social/2026-12-20/wide.png" type="image/png" length="0"/>
+</item>
 <item>
 <title>Today in SI, Saturday, 19 December 2026</title>
 <link>https://welcome-to.si/editions/2026-12-19/</link>
