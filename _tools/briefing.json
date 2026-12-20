@@ -240,5 +240,25 @@
     }
    }
   ]
+ },
+ "evening": {
+  "time": "18:08",
+  "items": [
+   {
+    "lab": "OpenAI",
+    "headline": "OpenAI posts manuscripts claiming the Birch and Swinnerton-Dyer rank conjecture for every elliptic curve over ℚ, a Millennium Prize problem",
+    "body": "OpenAI added four manuscripts, produced by an unnamed internal model, to its public mathematics repository on 19 December and announced them on X overnight. They claim that for every elliptic curve over ℚ the rank of its rational points equals the order of vanishing of its L-function at 1, the conjecture's Millennium Prize formulation, together with the Riemann hypothesis for these curves and their symmetric powers and finiteness of Tate–Shafarevich groups for abelian varieties over number fields. OpenAI notes that the leading coefficient of the full formula stays undetermined in general over ℚ. The repository says some unformalised results could have issues and that it defers to mathematicians on verification; the claim has not been independently checked.",
+    "sources": [
+     {
+      "label": "OpenAI: math repository, December 19 update",
+      "url": "https://github.com/openai/math/blob/main/history.md#december-19-2026"
+     },
+     {
+      "label": "OpenAI: manuscript on the Birch and Swinnerton-Dyer conjecture",
+      "url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf"
+     }
+    ]
+   }
+  ]
  }
 }
