@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T05:06:52Z",
+ "generated": "2026-12-21T17:06:56Z",
  "labs": [
   {
    "id": "anthropic",
@@ -56,6 +56,30 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
+     "title": "Introducing OpenAI Voyager",
+     "url": "https://openai.com/index/voyager",
+     "date": "2026-12-21",
+     "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "GPT-Ada helps physicists make progress on decades-old problems",
+     "url": "https://openai.com/index/gpt-ada-physics",
+     "date": "2026-12-21",
+     "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "The next generation of game development",
+     "url": "https://openai.com/index/next-generation-game-development",
+     "date": "2026-12-21",
+     "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
      "url": "https://openai.com/index/human-oversight-of-ai-research",
      "date": "2026-12-18",
@@ -68,30 +92,6 @@
      "url": "https://openai.com/index/how-we-built-intelligent-ui",
      "date": "2026-12-18",
      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "Introducing GPT-Live-1.2 with full-duplex video",
-     "url": "https://openai.com/index/introducing-gpt-live-1-2",
-     "date": "2026-12-18",
-     "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-     "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-     "date": "2026-12-18",
-     "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-     "url": "https://openai.com/business/customer-stories/qodo",
-     "date": "2026-12-18",
-     "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
     }
    ]
   },

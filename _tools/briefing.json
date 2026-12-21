@@ -226,5 +226,32 @@
     }
    }
   ]
+ },
+ "evening": {
+  "time": "18:07",
+  "items": [
+   {
+    "lab": "OpenAI",
+    "headline": "OpenAI opens Voyager, an early-access programme for selected companies and researchers, starting with GPT-Ada, a model it rates 'Critical' for cybersecurity",
+    "body": "OpenAI announced Voyager on 21 December, a programme that gives a small group of companies and research organisations, chosen by use case through an application form, early access to new capabilities, some developed with individual partners. The first model is GPT-Ada, available in Codex, the API and partner platforms. OpenAI reports that 90% of GPT-Ada's 64-bit RISC-V CPU core designs at maximum reasoning effort met all criteria, at an average of 5.0 times the reference core's estimated throughput against 2.1 times for GPT-6.3 Astra, and that an engineer used about 70 parallel agents and over 3,000 agent-hours to build a JavaScript engine with over 98% conformance in two days. Under its Preparedness Framework OpenAI rates GPT-Ada 'Critical' for cybersecurity and 'High' for biological and chemical capabilities and for AI self-improvement, and will gate robotics and physical-engineering capabilities by use case.",
+    "sources": [
+     {
+      "label": "OpenAI: Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager"
+     }
+    ]
+   },
+   {
+    "lab": "OpenAI",
+    "headline": "Two physics preprints credit GPT-Ada with a simpler M-theory model of an accelerating universe and a proof for simulating the Standard Model in real time",
+    "body": "OpenAI said on 21 December that physicists used GPT-Ada in two new preprints. G. Bruno De Luca, Eva Silverstein and Gonzalo Torroba describe what OpenAI calls the simplest model yet of stable, accelerating expansion in M-theory, combining their earlier Casimir-force work with ideas from earlier groups, and used the model to run stability checks on the extra dimensions. Nathaniel Craig used GPT-Ada to build a method that puts the Standard Model on a spatial lattice with continuous time, avoiding the unwanted right-handed partner that the simplest grid rules give a left-handed particle; GPT-Ada produced a proof that this is possible in principle. OpenAI says the method could let physicists study real-time Standard Model dynamics on classical and quantum computers.",
+    "sources": [
+     {
+      "label": "OpenAI: GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics"
+     }
+    ]
+   }
+  ]
  }
 }
