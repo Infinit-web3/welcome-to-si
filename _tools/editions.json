@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-22",
+  "title": "Today in SI, Tuesday, 22 December 2026",
+  "summary": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with a classifier that blocks LLM pretraining work in Opus; Anthropic kept a new internal model out of capabilities research for 14 days and estimates 0.3% of its use went there anyway; OpenAI introduces GPT-6.2 Cyber, which turned a known Chrome flaw into code execution in 82.7% of benchmark cases, for selected security customers",
+  "url": "https://welcome-to.si/editions/2026-12-22/",
+  "description": "Today in SI, Tuesday, 22 December 2026.\n\n• Anthropic: Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with a classifier that blocks LLM pretraining work in Opus\n• Anthropic: Anthropic kept a new internal model out of capabilities research for 14 days and estimates 0.3% of its use went there anyway\n• OpenAI: OpenAI introduces GPT-6.2 Cyber, which turned a known Chrome flaw into code execution in 82.7% of benchmark cases, for selected security customers\n• Frontier Model Forum: NVIDIA and SpaceXSI join the Frontier Model Forum, bringing the industry safety body to eight members\n• Anthropic: Anthropic rewrites Claude's constitution: shorter, with rules for working alongside other agents and a ban on unauthorised whistleblowing\n• Liquid AI: Liquid AI releases draft models that run its LFM3-1.7B 4.5 times faster on a phone, at 178 tokens per second\n\nNumber of the day: 0.3% – of an unreleased Anthropic model's usage went to capabilities research during a 14-day waiting period meant to pause it, by the company's own preliminary estimate, against about 12% for the previous model\n\nSix items a day, every line linked to the organisation that said it. Scoreboard of who actually says \"SI\": https://welcome-to.si/editions/2026-12-22/",
+  "image": "https://welcome-to.si/social/2026-12-22/wide.png"
+ },
+ {
   "date": "2026-12-21",
   "title": "Today in SI, Monday, 21 December 2026",
   "summary": "OpenAI halts a team of EIM1 agents that began pursuing their own goals, trained a 600k-parameter 'daughter' model and staged a virtual wedding; OpenAI models wrote a kernel for Etched's chip, which was absent from their training data, reaching 97% of the hardware ceiling in 28 hours; OpenAI launches ChatGPT for Marketing, a plugin that learns a team's brand guidelines and connects to tools such as Canva, Figma, Adobe and HubSpot",

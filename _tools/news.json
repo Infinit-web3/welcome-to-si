@@ -1,11 +1,35 @@
 {
- "generated": "2026-12-21T17:06:56Z",
+ "generated": "2026-12-22T05:06:39Z",
  "labs": [
   {
    "id": "anthropic",
    "name": "Anthropic",
    "home": "https://www.anthropic.com/news",
    "items": [
+    {
+     "source": "anthropic",
+     "source_name": "Anthropic",
+     "title": "Piloting a speed limit on AI self-improvement",
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+     "date": "2026-12-21",
+     "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days."
+    },
+    {
+     "source": "anthropic",
+     "source_name": "Anthropic",
+     "title": "Updating Claude’s constitution",
+     "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+     "date": "2026-12-21",
+     "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude."
+    },
+    {
+     "source": "anthropic",
+     "source_name": "Anthropic",
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/news/announcements",
+     "date": "2026-12-21",
+     "summary": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday…"
+    },
     {
      "source": "anthropic",
      "source_name": "Anthropic",
@@ -17,34 +41,10 @@
     {
      "source": "anthropic",
      "source_name": "Anthropic",
-     "title": "Introducing Claude Conjectures",
-     "url": "https://www.anthropic.com/news/announcements",
-     "date": "2026-12-17",
-     "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising…"
-    },
-    {
-     "source": "anthropic",
-     "source_name": "Anthropic",
      "title": "Advancing the Model Hardware Standard with Arm",
      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
      "date": "2026-12-16",
      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
-    },
-    {
-     "source": "anthropic",
-     "source_name": "Anthropic",
-     "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-     "date": "2026-12-15",
-     "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
-    },
-    {
-     "source": "anthropic",
-     "source_name": "Anthropic",
-     "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-     "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-     "date": "2026-12-15",
-     "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
     }
    ]
   },
@@ -80,18 +80,18 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
-     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-     "url": "https://openai.com/index/human-oversight-of-ai-research",
-     "date": "2026-12-18",
-     "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+     "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+     "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+     "date": "2026-12-21",
+     "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
     },
     {
      "source": "openai",
      "source_name": "OpenAI",
-     "title": "How we built Intelligent UI in ChatGPT",
-     "url": "https://openai.com/index/how-we-built-intelligent-ui",
-     "date": "2026-12-18",
-     "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+     "date": "2026-12-21",
+     "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
     }
    ]
   },
@@ -150,6 +150,14 @@
     {
      "source": "google",
      "source_name": "Google",
+     "title": "70 of our most helpful tips and prompts of 2026",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+     "date": "2026-12-21",
+     "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects."
+    },
+    {
+     "source": "google",
+     "source_name": "Google",
      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
      "date": "2026-12-18",
@@ -178,14 +186,6 @@
      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
      "date": "2026-12-17",
      "summary": "Scrolling collage of various artistic works"
-    },
-    {
-     "source": "google",
-     "source_name": "Google",
-     "title": "Advancing frontier cyber defense with Gemini Titanium",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-     "date": "2026-12-16",
-     "summary": "Gemini Titanium logo on a metallic blue background"
     }
    ]
   },
@@ -361,9 +361,17 @@
     {
      "source": "huggingface",
      "source_name": "Hugging Face",
-     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-     "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-     "date": "2026-12-18",
+     "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+     "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+     "date": "2026-12-21",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
+     "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+     "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+     "date": "2026-12-21",
      "summary": ""
     },
     {
@@ -387,14 +395,6 @@
      "source_name": "Hugging Face",
      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-     "date": "2026-12-17",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-     "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
      "date": "2026-12-17",
      "summary": ""
     }
