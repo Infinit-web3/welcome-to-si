@@ -261,5 +261,32 @@
     }
    }
   ]
+ },
+ "evening": {
+  "time": "18:07",
+  "items": [
+   {
+    "lab": "Mistral AI",
+    "headline": "Mistral launches Mistral Discovery, a team of a dozen scientists working on physics, chemistry and mathematics with open models",
+    "body": "Mistral AI announced Mistral Discovery on 22 December, a research team that has been operating for a few months, numbers a dozen scientists and is due to grow significantly in the coming year. It will build simulation tools for the physical world, work on scientific reasoning with Mistral's model teams, and create an open mathematical dataset with CNRS, INRIA and mathematicians worldwide. Mistral has also signed a statement of intent with CERN to build a model trained on billions of simulated Large Hadron Collider collisions. In its own tests, Mistral 5 Flash scored 42 out of 42 on this year's International Mathematical Olympiad problems for less than $1, against $51 for Claude Fable 5 with the same score; the answers were judged by another AI model.",
+    "sources": [
+     {
+      "label": "Mistral AI: Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/"
+     }
+    ]
+   },
+   {
+    "lab": "Google DeepMind",
+    "headline": "Google DeepMind details a security agent that checks what AI agents do before they act, and lets nearly 99% of internal actions through",
+    "body": "Google DeepMind published an early assessment and a white paper on a security oversight agent that inspects an AI agent's actions before they run, to defend against prompt injection; the post is dated 21 December. It makes most decisions in code and calls on AI only for targeted tasks. In Google's tests with an open-source attack framework, attacks got through four times less often than with a purely AI-based monitor, and in Gray Swan AI evaluations of an agent using Gemini 3.8 Flash, adding it to existing safeguards cut successful prompt injections by nearly three times. Google says it already covers tens of millions of internal developer actions and has begun rolling out in Google Antigravity's Auto mode and for code execution in the Gemini app.",
+    "sources": [
+     {
+      "label": "Google DeepMind: Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+     }
+    ]
+   }
+  ]
  }
 }
