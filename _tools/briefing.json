@@ -255,5 +255,37 @@
     "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
    }
   ]
+ },
+ "evening": {
+  "time": "18:07",
+  "items": [
+   {
+    "lab": "Z.ai",
+    "headline": "Z.ai releases the weights of GLM-5.4, a 744-billion-parameter model that runs 28 of its layers twice",
+    "body": "Z.ai published the weights of GLM-5.4 on Hugging Face on 23 December, a month after announcing the model on 23 November. It has 744 billion parameters, of which 40 billion are active at a time, and a context window of 1 million tokens. It is the company's first flagship built as a Loop Transformer: 28 layers of the GLM-5 base model run for two iterations, which Z.ai says brings it to the level of models with 2 to 3 trillion parameters, though it also tends to get caught in overly long thinking loops. The licence allows free use, modification and sale, but companies that offer models as a service and have revenue above $1 billion over 12 months must pass a Z.ai security review before commercial use.",
+    "sources": [
+     {
+      "label": "Z.ai: GLM-5.4 weights on Hugging Face",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+     },
+     {
+      "label": "Z.ai: GLM-5.4 licence",
+      "url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE"
+     },
+     {
+      "label": "Z.ai: GLM-5.4 announcement",
+      "url": "https://z.ai/blog/glm-5.4"
+     },
+     {
+      "label": "Z.ai: GLM-5.4 documentation",
+      "url": "https://docs.z.ai/guides/llm/glm-5.4"
+     },
+     {
+      "label": "Z.ai: GLM-5 series on GitHub",
+      "url": "https://github.com/zai-org/GLM-5"
+     }
+    ]
+   }
+  ]
  }
 }
