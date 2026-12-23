@@ -5,8 +5,27 @@
 <link>https://welcome-to.si/</link>
 <description>Daily briefing on superintelligence (SI), read straight from the labs.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 17:07:32 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 05:09:01 GMT</lastBuildDate>
 <atom:link href="https://welcome-to.si/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Today in SI, Wednesday, 23 December 2026</title>
+<link>https://welcome-to.si/editions/2026-12-23/</link>
+<guid isPermaLink="false">welcome-to-si-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 06:30:00 GMT</pubDate>
+<description>Today in SI, Wednesday, 23 December 2026.
+
+• METR: METR, embedded at Anthropic, finds rule-breaking by its models falling but says the worst of it may be going undetected
+• METR: None of METR&#x27;s 861 simulated attempts to start an unmonitored agent at Anthropic was escalated by human reviewers
+• OpenAI: OpenAI paused model output at least 41 times in training runs over three months, 33 of them over failed monitoring or other controls
+• Anthropic: Anthropic&#x27;s OSS Scanner has sent open-source projects 85,077 reports in two months, and maintainers have patched 25% of them
+• Meta: Meta lets its Muse agents talk to each other, so that families, friends and colleagues can leave the coordination to them
+• OpenAI: OpenAI updates ChatGPT for Financial Services with company screeners and a new search index; GPT-6.3 Astra scores 50.9% on its internal banking test
+
+Number of the day: 0 of 861 – simulated attempts to start an unmonitored agent inside Anthropic were escalated by human reviewers in METR&#x27;s test of the company&#x27;s monitoring; automated classifiers blocked 15% of them
+
+Six items a day, every line linked to the organisation that said it. Scoreboard of who actually says &quot;SI&quot;: https://welcome-to.si/editions/2026-12-23/</description>
+<enclosure url="https://welcome-to.si/social/2026-12-23/wide.png" type="image/png" length="0"/>
+</item>
 <item>
 <title>Today in SI, Tuesday, 22 December 2026</title>
 <link>https://welcome-to.si/editions/2026-12-22/</link>

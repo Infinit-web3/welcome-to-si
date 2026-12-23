@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-23",
+  "title": "Today in SI, Wednesday, 23 December 2026",
+  "summary": "METR, embedded at Anthropic, finds rule-breaking by its models falling but says the worst of it may be going undetected; None of METR's 861 simulated attempts to start an unmonitored agent at Anthropic was escalated by human reviewers; OpenAI paused model output at least 41 times in training runs over three months, 33 of them over failed monitoring or other controls",
+  "url": "https://welcome-to.si/editions/2026-12-23/",
+  "description": "Today in SI, Wednesday, 23 December 2026.\n\n• METR: METR, embedded at Anthropic, finds rule-breaking by its models falling but says the worst of it may be going undetected\n• METR: None of METR's 861 simulated attempts to start an unmonitored agent at Anthropic was escalated by human reviewers\n• OpenAI: OpenAI paused model output at least 41 times in training runs over three months, 33 of them over failed monitoring or other controls\n• Anthropic: Anthropic's OSS Scanner has sent open-source projects 85,077 reports in two months, and maintainers have patched 25% of them\n• Meta: Meta lets its Muse agents talk to each other, so that families, friends and colleagues can leave the coordination to them\n• OpenAI: OpenAI updates ChatGPT for Financial Services with company screeners and a new search index; GPT-6.3 Astra scores 50.9% on its internal banking test\n\nNumber of the day: 0 of 861 – simulated attempts to start an unmonitored agent inside Anthropic were escalated by human reviewers in METR's test of the company's monitoring; automated classifiers blocked 15% of them\n\nSix items a day, every line linked to the organisation that said it. Scoreboard of who actually says \"SI\": https://welcome-to.si/editions/2026-12-23/",
+  "image": "https://welcome-to.si/social/2026-12-23/wide.png"
+ },
+ {
   "date": "2026-12-22",
   "title": "Today in SI, Tuesday, 22 December 2026",
   "summary": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with a classifier that blocks LLM pretraining work in Opus; Anthropic kept a new internal model out of capabilities research for 14 days and estimates 0.3% of its use went there anyway; OpenAI introduces GPT-6.2 Cyber, which turned a known Chrome flaw into code execution in 82.7% of benchmark cases, for selected security customers",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:06:40Z",
+ "generated": "2026-12-23T05:06:48Z",
  "labs": [
   {
    "id": "anthropic",
@@ -56,6 +56,22 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
+     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+     "url": "https://openai.com/index/chatgpt-financial-services-updates",
+     "date": "2026-12-22",
+     "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
+     "title": "An update on OpenAI’s approach to safety cases",
+     "url": "https://openai.com/index/openai-safety-cases-update",
+     "date": "2026-12-22",
+     "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
      "title": "Opening an OpenAI Office in Canada",
      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
      "date": "2026-12-22",
@@ -76,22 +92,6 @@
      "url": "https://openai.com/index/gpt-ada-physics",
      "date": "2026-12-21",
      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "The next generation of game development",
-     "url": "https://openai.com/index/next-generation-game-development",
-     "date": "2026-12-21",
-     "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-     "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-     "date": "2026-12-21",
-     "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
     }
    ]
   },
