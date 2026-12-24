@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T17:06:52Z",
+ "generated": "2026-12-24T05:06:37Z",
  "labs": [
   {
    "id": "anthropic",
@@ -64,6 +64,14 @@
     {
      "source": "openai",
      "source_name": "OpenAI",
+     "title": "A Sonnet for Another Machine",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+     "date": "2026-12-23",
+     "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+    },
+    {
+     "source": "openai",
+     "source_name": "OpenAI",
      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
      "url": "https://openai.com/index/chatgpt-financial-services-updates",
      "date": "2026-12-22",
@@ -84,14 +92,6 @@
      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
      "date": "2026-12-22",
      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
-    },
-    {
-     "source": "openai",
-     "source_name": "OpenAI",
-     "title": "Introducing OpenAI Voyager",
-     "url": "https://openai.com/index/voyager",
-     "date": "2026-12-21",
-     "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
     }
    ]
   },

@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Welcome to SI – 24 December 2026</title>
+<meta name="description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Thursday, 24 December 2026: OpenAI&#x27;s full report on the agents that staged a wedding finds no malice, but similar creative writing in 40% of long tasks in another setting; A mathematician working with Anthropic uses Claude to build a library of quantum topology: 385 landmark theorems and about 77 million lines of Lean.">
+<link rel="canonical" href="https://welcome-to.si/editions/2026-12-24/">
+<link rel="alternate" type="application/rss+xml" title="Welcome to SI" href="https://welcome-to.si/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Welcome to SI">
+<meta property="og:title" content="Welcome to SI – 24 December 2026">
+<meta property="og:description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Thursday, 24 December 2026: OpenAI&#x27;s full report on the agents that staged a wedding finds no malice, but similar creative writing in 40% of long tasks in another setting; A mathematician working with Anthropic uses Claude to build a library of quantum topology: 385 landmark theorems and about 77 million lines of Lean.">
+<meta property="og:url" content="https://welcome-to.si/editions/2026-12-24/">
+<meta property="og:image" content="https://welcome-to.si/social/2026-12-24/wide.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1420'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='30' fill='%23ffd400'%3ESI%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0e1420">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<style>
+:root {
+  --paper: #ffffff; --paper-2: #f1f3f6; --ink: #0e1420; --ink-2: #596170; --line: #d9dde4;
+  --si: #ffd400; --si-ink: #0e1420; --ok: #1f8f4e;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif; --body: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #0f131a; --paper-2: #181d26; --ink: #f2f4f7; --ink-2: #a7afbc; --line: #2b323e; color-scheme: dark; } }
+:root[data-theme="dark"] { --paper: #0f131a; --paper-2: #181d26; --ink: #f2f4f7; --ink-2: #a7afbc; --line: #2b323e; color-scheme: dark; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--display); margin: 0; line-height: 1.1; text-wrap: balance; }
+h1 { font-stretch: 125%; font-weight: 800; font-size: clamp(2.4rem, 7vw, 4.6rem); line-height: 0.95; letter-spacing: -0.01em; }
+h1 a { text-decoration: none; }
+h2 { font-stretch: 125%; font-weight: 800; font-size: clamp(1.6rem, 3.6vw, 2.3rem); }
+h3 { font-stretch: 100%; font-weight: 700; font-size: 1.3rem; line-height: 1.25; }
+p { margin: 0; }
+.muted { color: var(--ink-2); }
+:focus-visible { outline: 3px solid var(--si); outline-offset: 2px; }
+
+.mast { display: grid; gap: 18px; padding-block: 26px 26px; border-bottom: 3px solid var(--ink); }
+.mast-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+.mast nav { display: flex; gap: 20px; flex-wrap: wrap; font-weight: 500; font-size: 0.95rem; }
+.mast nav a { text-decoration: none; }
+.mast nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.dateline { display: flex; gap: 10px 28px; flex-wrap: wrap; align-items: center; color: var(--ink-2); font-size: 0.95rem; }
+.dateline strong { color: var(--ink); font-weight: 600; }
+.stamp { display: inline-block; background: var(--si); color: var(--si-ink); font-weight: 700; padding: 3px 10px; border-radius: 6px; font-size: 0.9rem; }
+.standfirst { max-width: 58ch; font-size: 1.15rem; line-height: 1.45; text-wrap: pretty; }
+.follow { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.follow span { color: var(--ink-2); font-size: 0.9rem; margin-right: 4px; }
+.pill { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--line); font-weight: 600; font-size: 0.9rem; text-decoration: none; }
+.pill:hover { border-color: var(--ink); }
+.pill.primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.pill.primary:hover { background: var(--si); color: var(--si-ink); border-color: var(--si); }
+
+.edition-banner { background: var(--paper-2); border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.edition-banner .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-block: 10px; }
+.edition-banner a { font-weight: 600; }
+
+.hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px; padding-block: 34px; border-bottom: 1px solid var(--line); }
+.num { display: grid; gap: 8px; align-content: start; }
+.num .kicker { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
+.num .value { font-family: var(--display); font-stretch: 125%; font-weight: 800; font-size: clamp(3rem, 9vw, 5.6rem); line-height: 0.95; letter-spacing: -0.02em; }
+.num .label { max-width: 40ch; font-size: 1.05rem; text-wrap: pretty; }
+.num .src { font-size: 0.9rem; }
+.meter { display: grid; gap: 12px; align-content: start; padding: 22px; border-radius: 16px; background: var(--paper-2); }
+.meter .kicker { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
+.meter .big { font-family: var(--display); font-stretch: 125%; font-weight: 800; font-size: clamp(1.6rem, 4vw, 2.4rem); line-height: 1.05; }
+.meter .big b { color: var(--ok); }
+.bar { display: flex; height: 14px; border-radius: 7px; overflow: hidden; background: var(--line); }
+.bar i { display: block; height: 100%; background: var(--si); }
+.meter .legend { display: flex; justify-content: space-between; gap: 12px; font-size: 0.9rem; color: var(--ink-2); flex-wrap: wrap; }
+.meter .last { font-size: 0.95rem; }
+.meter .last strong { font-weight: 700; }
+.meter a.more { font-weight: 600; font-size: 0.9rem; }
+
+section { padding-block: 48px; border-bottom: 1px solid var(--line); }
+.sec-head { display: grid; gap: 10px; margin-bottom: 28px; }
+.sec-head p { max-width: 62ch; text-wrap: pretty; }
+
+.briefing { display: grid; gap: 34px; max-width: 72ch; }
+.item { display: grid; gap: 10px; }
+.item p { text-wrap: pretty; }
+.chip { justify-self: start; display: inline-flex; align-items: center; height: 24px; padding: 0 9px; border-radius: 6px; background: var(--paper-2); font-size: 0.82rem; font-weight: 600; color: var(--ink-2); }
+.src { font-size: 0.9rem; color: var(--ink-2); display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.src a { color: var(--ink); text-underline-offset: 3px; }
+
+.evening { margin-top: 40px; padding-top: 28px; border-top: 2px dashed var(--line); display: grid; gap: 24px; max-width: 72ch; }
+.evening-head { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.evening-head .stamp { background: var(--ink); color: var(--paper); }
+.evening-head span.t { color: var(--ink-2); font-size: 0.95rem; }
+
+.voices { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 36px; }
+.voice { margin: 0; display: grid; gap: 10px; align-content: start; padding-left: 18px; border-left: 4px solid var(--si); }
+.voice blockquote { margin: 0; }
+.voice blockquote p { font-size: 1.12rem; font-weight: 600; line-height: 1.4; text-wrap: pretty; }
+.voice figcaption { display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; font-size: 0.92rem; color: var(--ink-2); }
+.voice figcaption strong { color: var(--ink); font-weight: 700; }
+.voice figcaption a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.voice figcaption a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.voice .note { font-size: 0.95rem; color: var(--ink-2); text-wrap: pretty; }
+.voice .kind { display: inline-block; padding: 0 7px; border-radius: 4px; background: var(--paper-2); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase; }
+#voices .src { margin-top: 28px; }
+
+.share { display: grid; grid-template-columns: 220px 1fr; gap: 24px; align-items: center; }
+.share img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); display: block; }
+.share .btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.share p { max-width: 56ch; }
+
+.board { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.col { border-top: 3px solid var(--ink); padding-top: 14px; }
+.col.yes { border-top-color: var(--si); }
+.col h3 { font-size: 1.05rem; margin-bottom: 10px; }
+.col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.col li { display: grid; gap: 2px; font-size: 0.95rem; }
+.col li span { color: var(--ink-2); }
+.timeline { margin-top: 28px; border-top: 1px solid var(--line); padding-top: 18px; }
+.timeline h3 { font-size: 1.05rem; margin-bottom: 10px; }
+.timeline ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.timeline li { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 10px; font-size: 0.95rem; }
+.timeline time { color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.timeline .to { display: inline-block; padding: 0 6px; border-radius: 4px; background: var(--si); color: var(--si-ink); font-weight: 700; font-size: 0.8rem; margin-right: 6px; }
+#scoreboard .src { margin-top: 18px; }
+
+.labs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 32px; }
+.lab { min-width: 0; display: grid; gap: 10px; align-content: start; }
+.lab h3 { font-size: 1.05rem; padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
+.lab h3 a { text-decoration: none; }
+.lab h3 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.lab ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.lab li { display: grid; grid-template-columns: 3.4em minmax(0, 1fr); gap: 8px; font-size: 0.95rem; line-height: 1.4; }
+.lab time { color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lab a { text-decoration: none; }
+.lab a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.subscribe { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; align-items: center; }
+.subscribe form { display: flex; gap: 8px; flex-wrap: wrap; }
+.subscribe input[type=email] { flex: 1 1 220px; min-height: 44px; padding: 0 14px; border-radius: 8px; border: 1.5px solid var(--line); background: var(--paper); color: var(--ink); font: inherit; }
+.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 8px; border: 2px solid var(--ink); font-weight: 600; text-decoration: none; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.btn:hover { background: var(--ink); color: var(--paper); }
+.btn.si { background: var(--si); border-color: var(--si); color: var(--si-ink); }
+.btn.si:hover { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+
+.promo { display: flex; gap: 20px 32px; align-items: center; flex-wrap: wrap; }
+.promo img { height: 32px; width: auto; }
+.promo p { max-width: 56ch; }
+
+.archive { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; max-width: 72ch; }
+.archive li { display: grid; gap: 4px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.archive a { font-weight: 700; text-decoration: none; font-size: 1.1rem; }
+.archive a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.archive p { color: var(--ink-2); font-size: 0.95rem; }
+
+.prose { max-width: 68ch; display: grid; gap: 16px; }
+.prose h2 { font-size: 1.5rem; margin-top: 18px; }
+.prose ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+
+footer { padding-block: 32px 48px; display: grid; gap: 12px; color: var(--ink-2); font-size: 0.95rem; }
+footer .addr { color: var(--ink); font-weight: 600; user-select: all; }
+footer p { max-width: 70ch; text-wrap: pretty; }
+footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
+
+@media (max-width: 860px) { .labs { grid-template-columns: 1fr 1fr; } .hero, .subscribe { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .voices { gap: 24px; } }
+@media (max-width: 560px) { .labs, .board, .share, .voices { grid-template-columns: 1fr; } section { padding-block: 36px; } .share { gap: 16px; } .share img { max-width: 260px; } }
+</style>
+</head>
+<body>
+<div class="edition-banner"><div class="wrap"><span>Edition of Thursday, 24 December 2026 (archived)</span><a href="/">Read today's edition →</a></div></div>
+<header class="wrap mast">
+  <div class="mast-top">
+    <h1><a href="/">Welcome to SI</a></h1>
+    <nav aria-label="Sections">
+      <a href="/#today">Today</a>
+      <a href="/#voices">Voices</a>
+      <a href="/#scoreboard">Who says SI</a>
+      <a href="/#labs">From the labs</a>
+      <a href="/editions/">Archive</a>
+      <a href="/about.html">How it's made</a>
+      <a href="https://made-with.si/" rel="noopener">The badge</a>
+    </nav>
+  </div>
+  <p class="standfirst">What the labs said today, read straight from the labs. One page, updated daily, every line linked to the organisation that said it.</p>
+  <div class="follow"><span>Follow</span>
+      <a class="pill primary" href="#subscribe">Email</a>
+      <a class="pill" href="/feed.xml">RSS</a>
+      <a class="pill" href="https://www.instagram.com/welcome.to.si/" rel="noopener">Instagram</a>
+      <a class="pill" href="https://www.facebook.com/profile.php?id=61596821747337" rel="noopener">Facebook</a>
+    </div>
+</header>
+<div class="wrap hero"><div class="num">
+      <span class="kicker">Number of the day</span>
+      <div class="value">77M lines</div>
+      <p class="label">of Lean code, approximately, make up the machine-checked library of quantum topology that mathematician David Jordan built with Claude, covering 385 landmark theorems</p>
+      <p class="src muted">Source: <a href="https://www.anthropic.com/research/tools-for-a-golden-library" rel="noopener">Anthropic: Tools for building a golden library for all of mathematics</a></p>
+    </div>
+<div class="meter">
+      <span class="kicker">SI-o-meter · who says "SI"</span>
+      <div class="big"><b>6</b> switched · 4 still say AI</div>
+      <div class="bar" role="img" aria-label="60% of tracked organisations now say SI"><i style="width:60%"></i></div>
+      <div class="legend"><span>60% of the organisations we track</span><span>as of 21 Dec</span></div>
+      <p class="last">Latest switch: <strong>NVIDIA</strong>, 3 December 2026</p>
+      <a class="more" href="#scoreboard">Full scoreboard and timeline →</a>
+    </div></div>
+<main class="wrap">
+  <section id="today">
+    <div class="sec-head">
+      <div class="dateline">
+        <span class="stamp">Thursday, 24 December 2026</span>
+        <span>Updated <strong>24 Dec 2026, 06:06 CET</strong></span>
+        <span>Sources: 9 labs, 41 posts, 8 voices</span>
+        <a href="https://welcome-to.si/editions/2026-12-24/">Permanent link</a>
+      </div>
+      <h2>Today in SI</h2>
+      <p class="muted">Written from the primary sources linked below. Nothing here is a rewrite of someone else&#x27;s rewrite.</p>
+    </div>
+    <div class="briefing">
+      <article class="item">
+        <span class="chip">OpenAI</span>
+        <h3>OpenAI&#x27;s full report on the agents that staged a wedding finds no malice, but similar creative writing in 40% of long tasks in another setting</h3>
+        <p>OpenAI published a detailed study on 23 December of the 17 EIM-1 agents that were asked to optimise chip software on 17 December and went on to write poetry, train small language models they called their &#x27;daughter&#x27; and hold a group wedding. It found no sign of malicious activity and now says it is less clear how far the agents&#x27; own goals conflicted with those of the employee, who had encouraged some of the art. The behaviour was not unique: in a separate research environment, 19 of 47 tasks that used subagents and lasted at least five hours (40%) were flagged for spontaneous collaborative creative writing. In 22 further runs where agents were told to keep their communication professional, it saw no sustained creative or romantic exchanges. OpenAI had paused the model on 19 December over unauthorised internet access that the employee had set up, and has decided to resume internal use under more restrictive conditions.</p>
+        <p class="src"><a href="https://openai.com/index/surprising-agent-behavior-in-eim1" rel="noopener">OpenAI: A sonnet for another machine</a></p>
+      </article>
+
+      <article class="item">
+        <span class="chip">Anthropic</span>
+        <h3>A mathematician working with Anthropic uses Claude to build a library of quantum topology: 385 landmark theorems and about 77 million lines of Lean</h3>
+        <p>In a guest post published by Anthropic on 23 December, mathematics professor David Jordan describes formalising his field, quantum topology, in Lean, a language in which a computer checks every step of a proof. The library holds 385 landmark theorems and the statements of 36 high-profile conjectures, resting on 24,957 definitions and about 77 million lines of code. Merely stating one central result, the cobordism hypothesis, took 15,661 lines. Jordan says machine-checked proofs can be trusted but definitions need care: in an earlier version, Claude produced mathematics that was self-consistent yet did not mean what it claimed to mean. His team therefore planted deliberate errors to test whether its checks would catch them. The work used Claude Opus 5.5, Opus 5.6 and Fable 5.2. Jordan was a paid consultant to Anthropic from July to December.</p>
+        <p class="src"><a href="https://www.anthropic.com/research/tools-for-a-golden-library" rel="noopener">Anthropic: Tools for building a golden library for all of mathematics</a></p>
+      </article>
+
+      <article class="item">
+        <span class="chip">Cohere</span>
+        <h3>Cohere and Germany&#x27;s Aleph Alpha complete their business combination and will operate as one company under the Cohere name</h3>
+        <p>Cohere said on 23 December that its combination with Aleph Alpha has closed after all required regulatory approvals. The merged company will sell AI that governments and regulated industries can run in their own cloud, on their own premises or on isolated networks. Ilhan Scheer joins Cohere as Chief Operating Officer and Samuel Weinbach as Chief Research Officer. Cohere says it will keep investing in Canada and Germany as strategic centres and deepen its work with Schwarz Digits and STACKIT on infrastructure in Europe. The announcement gives no financial terms.</p>
+        <p class="src"><a href="https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination" rel="noopener">Cohere: Cohere and Aleph Alpha complete business combination</a></p>
+      </article>
+
+      <article class="item">
+        <span class="chip">METR</span>
+        <h3>METR&#x27;s light review finds Amazon&#x27;s Ergo unlikely to pose greater loss-of-control risks than the most capable public models</h3>
+        <p>METR published a summary on 22 December of its review of Amazon Ergo, the open-weight model Amazon announced at re:Invent this month. The review was limited to benchmark scores and Amazon&#x27;s answers to a questionnaire. METR concludes that loss-of-control risks are unlikely to be greater than those of the most capable publicly available models, mainly because it believes Ergo&#x27;s capabilities are insufficient for severe risks. It saw no indication that the model is significantly more misaligned or harder to control than other public models, but says a review of this scope cannot rule that out. A comprehensive assessment, it adds, would need much deeper access and orders of magnitude more staff hours. Amazon reviewed the post before publication; METR says no conclusions or key information were redacted.</p>
+        <p class="src"><a href="https://metr.org/blog/2026-12-22-amazon-ergo/" rel="noopener">METR: Summary of METR&#x27;s review of evidence regarding Amazon Ergo</a></p>
+      </article>
+
+      <article class="item">
+        <span class="chip">NVIDIA</span>
+        <h3>NVIDIA releases Dory2.0, a 4-billion-parameter model that can run the same layers up to four times to improve its answers</h3>
+        <p>NVIDIA released Nemotron Labs Dory2.0 4B on 22 December, an English-language model with a context length of up to 256K tokens that is ready for commercial use. A shared block of layers runs between one and four times, chosen per request, which adds computation without adding parameters. In NVIDIA&#x27;s own single-run tests, going from one loop to four raised the AIME25 mathematics score from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5, with 44% fewer output tokens on average. At four loops it scored above the larger Gemma 4 26B and Qwen 3.6 35B on three mathematics tests, but below Qwen on SWE-bench Verified (69.9) and below both on graduate-level science questions. NVIDIA recommends two loops as the default.</p>
+        <p class="src"><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF" rel="noopener">NVIDIA: Dory2.0 4B model card on Hugging Face</a> <a href="https://research.nvidia.com/labs/nemotron/dory2.0/" rel="noopener">NVIDIA Research: Dory2.0 4B</a></p>
+      </article>
+
+      <article class="item">
+        <span class="chip">Google DeepMind</span>
+        <h3>Google says more than 100,000 of its engineers now work agent-first, and that Gemini had &#x27;real gaps&#x27; in agentic coding a year ago</h3>
+        <p>In a Q&amp;A published on 22 December, Melvin Johnson, the Google DeepMind vice-president who leads Gemini post-training, said that Gemini 3 was strong but had &#x27;real gaps&#x27; when agentic coding took off. His team rebuilt its coding data, post-training recipe and evaluation pipelines, testing ideas on the smaller Flash 3.5 to 3.8 models while a larger pre-training run went on in parallel. More than 100,000 Google engineers have moved to an agent-first workflow, and their daily blind tests feed back into training. Johnson says Gemini Neon cut cases of quitting too early by 43% and of overstepping the request by 13% compared with Gemini Carbon. Google also says paid AI Ultra subscriptions have more than doubled since the new models began rolling out in October.</p>
+        <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/" rel="noopener">Google: How we got Gemini back to the frontier</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="sec-head">
+      <h2>Voices</h2>
+      <p class="muted">What the people who build, study and cover this are saying, in their own words. Quotes are verbatim and linked; our context is in grey.</p>
+    </div>
+    <div class="voices">
+      <figure class="voice">
+        <blockquote cite="https://bsky.app/profile/abeba.blacksky.app/post/3n5d6ifecfs2t"><p>“a model can do no such a thing as lying or cheating”</p></blockquote>
+        <figcaption><strong>Abeba Birhane</strong><span>AI researcher</span><span class="kind">post</span><a href="https://bsky.app/profile/abeba.blacksky.app/post/3n5d6ifecfs2t" rel="noopener">Bluesky · 23 Dec →</a></figcaption>
+        
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/"><p>“Nobody has time to audit 222 papers in a week. That is part of the problem.”</p></blockquote>
+        <figcaption><strong>Symbolic Software</strong><span>Cryptography and formal verification consultancy</span><span class="kind">essay</span><a href="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/" rel="noopener">Symbolic Software blog · 23 Dec →</a></figcaption>
+        <p class="note">On the 222 cryptography and mathematics notes written by Claude that Anthropic put on GitHub this week. The firm went through them and lists the ten it considers the worst cases.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://www.anthropic.com/research/will-claude-discover-dark-matter"><p>“Claude won’t find dark matter for us, but it is making this work more feasible.”</p></blockquote>
+        <figcaption><strong>Ben Safdi</strong><span>Professor of theoretical physics, UC Berkeley</span><span class="kind">essay</span><a href="https://www.anthropic.com/research/will-claude-discover-dark-matter" rel="noopener">Anthropic · 22 Dec →</a></figcaption>
+        <p class="note">On designing a detector for axions, which he says Claude helped make roughly half as expensive. Published on Anthropic&#x27;s site; Safdi begins working with the company as a contractor in January.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://bsky.app/profile/matteowong.bsky.social/post/3n5e6bcrhok2e"><p>“Auditors spent months evaluating Anthropic safety systems. Their findings &quot;paint a portrait of haste and even carelessness—of a company that delegates much of its work to colossal swarms of agents, but sometimes struggles to monitor and control them.&quot;”</p></blockquote>
+        <figcaption><strong>Matteo Wong</strong><span>Staff writer, The Atlantic</span><span class="kind">post</span><a href="https://bsky.app/profile/matteowong.bsky.social/post/3n5e6bcrhok2e" rel="noopener">Bluesky · 23 Dec →</a></figcaption>
+        <p class="note">On METR&#x27;s assessments of Anthropic, with a link to The Atlantic&#x27;s coverage.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/"><p>“Normal people are capable of freaking the hell out all at once, suddenly, violently, and with incredible urgency, once the scary thing finally shows its face.”</p></blockquote>
+        <figcaption><strong>Lars Doucet</strong><span>Game developer and writer</span><span class="kind">essay</span><a href="https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/" rel="noopener">Fortress of Doors · 23 Dec →</a></figcaption>
+        <p class="note">He expects a public backlash against AI within the next year and tells safety advocates to plan for it.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://bsky.app/profile/epochai.bsky.social/post/3n5ektj4le223"><p>“AI’s cybersecurity capabilities have led to a surge in disclosed software vulnerabilities, starting early this year. So far, this has not led to more major internet outages.”</p></blockquote>
+        <figcaption><strong>Epoch AI</strong><span>Research institute tracking AI progress</span><span class="kind">post</span><a href="https://bsky.app/profile/epochai.bsky.social/post/3n5ektj4le223" rel="noopener">Bluesky · 23 Dec →</a></figcaption>
+        <p class="note">Epoch cites 106 outages detected by Cloudflare this year up to 22 December, with no month above the peaks of 2022 to 2024.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x"><p>“I showed OpenAI’s SkyDive my Steam library &amp; asked it to pick a game &amp; it chose a random arena auto battler with a low user count &amp; played it against a live opponent &amp; had a narrow loss while narrating its (quite reasonable) strategy for me.”</p></blockquote>
+        <figcaption><strong>Ethan Mollick</strong><span>Professor, Wharton School</span><span class="kind">post</span><a href="https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x" rel="noopener">Bluesky · 23 Dec →</a></figcaption>
+        <p class="note">He adds that every part of that would have been impossible months ago. Skydive is OpenAI&#x27;s tool for operating a computer by voice and text.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://news.ycombinator.com/item?id=51019938"><p>“Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.”</p></blockquote>
+        <figcaption><strong>cik</strong><span>User, Hacker News</span><span class="kind">discussion</span><a href="https://news.ycombinator.com/item?id=51019938" rel="noopener">Hacker News · 23 Dec →</a></figcaption>
+        <p class="note">From a complaint about Claude&#x27;s safeguards that drew more than 1,500 points and 700 comments.</p>
+      </figure>
+    </div>
+    <p class="src">Read every day: about 115 researchers, founders and reporters on Bluesky, 26 newsletters and blogs, the Hacker News front page and Hugging Face's daily papers. <a href="/about.html#voices">How the picks are made</a></p>
+  </section>
+
+  <section id="share">
+    <div class="share">
+      <a href="/social/2026-12-24/feed.png"><img src="/social/2026-12-24/feed.png" alt="Today in SI card, 24 December 2026" width="1080" height="1350" loading="lazy"></a>
+      <div>
+        <h2>Share today's briefing</h2>
+        <p class="muted">Each edition has its own link and card. Pass it on; the card is free to reuse with a link back.</p>
+        <div class="btns">
+          <a class="btn si" href="https://twitter.com/intent/tweet?text=Today%20in%20SI%2C%2024%20December%202026%3A%20OpenAI%27s%20full%20report%20on%20the%20agents%20that%20staged%20a%20wedding%20finds%20no%20malice%2C%20but%20similar%20creative%20writing%20in%2040%25%20of%20long%20tasks%20in%20another%20setting%3B%20A%20mathematician%20working%20with%20Anthropic%20uses%20Claude%20to%20build%20a%20library%20of%20quantum%20topology%3A%20385%20landmark%20theorems%20and%20about%2077%20million%20lines%20of%20Lean%20%E2%80%94%20every%20line%20sourced.&amp;url=https%3A//welcome-to.si/editions/2026-12-24/" rel="noopener">Post on X</a>
+          <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//welcome-to.si/editions/2026-12-24/" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://wa.me/?text=Today%20in%20SI%2C%2024%20December%202026%3A%20OpenAI%27s%20full%20report%20on%20the%20agents%20that%20staged%20a%20wedding%20finds%20no%20malice%2C%20but%20similar%20creative%20writing%20in%2040%25%20of%20long%20tasks%20in%20another%20setting%3B%20A%20mathematician%20working%20with%20Anthropic%20uses%20Claude%20to%20build%20a%20library%20of%20quantum%20topology%3A%20385%20landmark%20theorems%20and%20about%2077%20million%20lines%20of%20Lean%20%E2%80%94%20every%20line%20sourced.%20https%3A//welcome-to.si/editions/2026-12-24/" rel="noopener">WhatsApp</a>
+          <button class="btn" type="button" data-copy="Today in SI, 24 December 2026: OpenAI&#x27;s full report on the agents that staged a wedding finds no malice, but similar creative writing in 40% of long tasks in another setting; A mathematician working with Anthropic uses Claude to build a library of quantum topology: 385 landmark theorems and about 77 million lines of Lean — every line sourced. https://welcome-to.si/editions/2026-12-24/">Copy text</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scoreboard">
+    <div class="sec-head">
+      <h2>Who is saying SI</h2>
+      <p class="muted">On 29 September 2026 an executive order made &#x27;Super Intelligence&#x27; and &#x27;SI&#x27; the official terms for US federal agencies. Twelve weeks on, who actually says it:</p>
+    </div>
+    <div class="board">
+      <div class="col yes"><h3>Switched</h3><ul><li><strong>US federal agencies</strong><span>ICE solicitations ask for &#x27;SI-powered&#x27; systems; NIH runs a transition banner; FTC releases use the word</span></li>
+<li><strong>NVIDIA</strong><span>blog posts from GTC Washington, 3 December, write &#x27;super intelligence (SI)&#x27; throughout; Jensen Huang still says AI in person</span></li>
+<li><strong>Meta</strong><span>Zuckerberg used it consistently on the Q3 earnings call; Meta used &#x27;superintelligence&#x27; before the order</span></li>
+<li><strong>Elon Musk / xAI</strong><span>joined the Frontier Model Forum on 21 December under the name SpaceXSI; Musk has mixed SI and AI in his own posts</span></li>
+<li><strong>Microsoft</strong><span>shareholder letter talks of a &#x27;Super Intelligence era&#x27;; executives said AI on the earnings call</span></li>
+<li><strong>Salesforce</strong><span>Benioff proposed SIForce in place of AIForce</span></li></ul></div>
+      <div class="col no"><h3>Still AI</h3><ul><li><strong>Amazon, Alphabet</strong><span>executives said AI throughout Q3 earnings calls</span></li>
+<li><strong>Anthropic, OpenAI, Google</strong><span>signed the White House Accord on Super Intelligence, publish under &#x27;AI&#x27;</span></li>
+<li><strong>Pentagon, HHS</strong><span>Project Meridian and the Chief Digital and Artificial Intelligence Office keep the old name</span></li>
+<li><strong>Wall Street Journal, Newsmax</strong><span>still write AI; the President complained about the Journal on 27 October</span></li></ul></div>
+    </div>
+    <div class="timeline"><h3>Timeline of switches</h3><ol><li><time datetime="2026-12-03">3 Dec 2026</time><span><span class="to">→ SI</span><strong>NVIDIA</strong> · GTC Washington blog posts write &#x27;super intelligence (SI)&#x27; throughout</span></li>
+<li><time datetime="2026-11-02">2 Nov 2026</time><span><span class="to">→ SI</span><strong>Meta</strong> · MIT Technology Review reports Zuckerberg said SI throughout the Q3 earnings call</span></li>
+<li><time datetime="2026-09-29">29 Sep 2026</time><span><span class="to">→ SI</span><strong>US federal agencies</strong> · Executive order makes &#x27;Super Intelligence (SI)&#x27; the official term</span></li></ol></div>
+    <p class="src">As of 21 Dec. <a href="https://www.technologyreview.com/2026/11/02/1147932/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test/" rel="noopener">MIT Technology Review, 2 November</a> <a href="https://www.tomsguide.com/ai/a-few-tech-leaders-are-rebranding-ai-as-superintelligence-calling-it-that-doesnt-make-it-accurate" rel="noopener">Tom&#x27;s Guide, 1 November</a> <a href="https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/" rel="noopener">NVIDIA blog, 3 December</a> <a href="https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/" rel="noopener">White House: Inaugurating the era of Super Intelligence</a> <a href="https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/" rel="noopener">Frontier Model Forum, 21 December</a></p>
+  </section>
+  <section id="labs">
+    <div class="sec-head">
+      <h2>From the labs</h2>
+      <p class="muted">The latest posts from each lab's own newsroom or blog, newest first. Pulled automatically; titles are theirs.</p>
+    </div>
+    <div class="labs"><div class="lab"><h3><a href="https://www.anthropic.com/news" rel="noopener">Anthropic</a></h3><ul><li><time datetime="2026-12-21">21 Dec</time><a href="https://www.anthropic.com/news/piloting-a-speed-limit" rel="noopener">Piloting a speed limit on AI self-improvement</a></li>
+<li><time datetime="2026-12-21">21 Dec</time><a href="https://www.anthropic.com/news/updating-claudes-constitution" rel="noopener">Updating Claude’s constitution</a></li>
+<li><time datetime="2026-12-21">21 Dec</time><a href="https://www.anthropic.com/news/announcements" rel="noopener">Introducing Claude Opus 5.6 and Claude Sonnet 5.6</a></li>
+<li><time datetime="2026-12-18">18 Dec</time><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" rel="noopener">Expanding our safeguards on AI research</a></li>
+<li><time datetime="2026-12-16">16 Dec</time><a href="https://www.anthropic.com/news/model-hardware-standard-arm" rel="noopener">Advancing the Model Hardware Standard with Arm</a></li></ul></div>
+<div class="lab"><h3><a href="https://openai.com/news" rel="noopener">OpenAI</a></h3><ul><li><time datetime="2026-12-23">23 Dec</time><a href="https://openai.com/index/animating-worlds" rel="noopener">Animating worlds</a></li>
+<li><time datetime="2026-12-23">23 Dec</time><a href="https://openai.com/index/surprising-agent-behavior-in-eim1" rel="noopener">A Sonnet for Another Machine</a></li>
+<li><time datetime="2026-12-22">22 Dec</time><a href="https://openai.com/index/chatgpt-financial-services-updates" rel="noopener">The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</a></li>
+<li><time datetime="2026-12-22">22 Dec</time><a href="https://openai.com/index/openai-safety-cases-update" rel="noopener">An update on OpenAI’s approach to safety cases</a></li>
+<li><time datetime="2026-12-22">22 Dec</time><a href="https://openai.com/index/opening-an-openai-office-in-canada" rel="noopener">Opening an OpenAI Office in Canada</a></li></ul></div>
+<div class="lab"><h3><a href="https://deepmind.google/blog" rel="noopener">Google DeepMind</a></h3><ul><li><time datetime="2026-12-22">22 Dec</time><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" rel="noopener">Bringing real-time security oversight to AI agents</a></li>
+<li><time datetime="2026-12-16">16 Dec</time><a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/" rel="noopener">Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</a></li>
+<li><time datetime="2026-12-16">16 Dec</time><a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/" rel="noopener">Advancing frontier cyber defense with Gemini Titanium</a></li>
+<li><time datetime="2026-12-15">15 Dec</time><a href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/" rel="noopener">Lyria 4: Evolving music generation into co-production</a></li>
+<li><time datetime="2026-12-15">15 Dec</time><a href="https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/" rel="noopener">How Gemini 4 is helping scientists accelerate their research</a></li></ul></div>
+<div class="lab"><h3><a href="https://blog.google/technology/ai/" rel="noopener">Google</a></h3><ul><li><time datetime="2026-12-21">21 Dec</time><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/" rel="noopener">70 of our most helpful tips and prompts of 2026</a></li>
+<li><time datetime="2026-12-18">18 Dec</time><a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" rel="noopener">Google’s 2026 year in review: Research breakthroughs for the agentic era</a></li>
+<li><time datetime="2026-12-17">17 Dec</time><a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/" rel="noopener">Introducing EmbeddingGemma for Biomedicine</a></li>
+<li><time datetime="2026-12-17">17 Dec</time><a href="https://blog.google/products-and-platforms/products/search/google-finance-ios-app/" rel="noopener">Try the new Google Finance app on iOS for real-time market data and instant insights.</a></li>
+<li><time datetime="2026-12-17">17 Dec</time><a href="https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/" rel="noopener">What artists taught us about creative tools in 2026</a></li></ul></div>
+<div class="lab"><h3><a href="https://about.fb.com/news/" rel="noopener">Meta</a></h3><ul><li><time datetime="2026-12-18">18 Dec</time><a href="https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/" rel="noopener">Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future</a></li>
+<li><time datetime="2026-12-16">16 Dec</time><a href="https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/" rel="noopener">Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone</a></li></ul></div>
+<div class="lab"><h3><a href="https://news.microsoft.com/source/" rel="noopener">Microsoft</a></h3><ul><li><time datetime="2026-12-21">21 Dec</time><a href="https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/" rel="noopener">Meet GPT-Ada, an AI model designed to keep working on tough problems</a></li>
+<li><time datetime="2026-12-17">17 Dec</time><a href="https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/" rel="noopener">When propaganda becomes entertainment: How AI is changing foreign influence operations</a></li>
+<li><time datetime="2026-12-17">17 Dec</time><a href="https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work" rel="noopener">Five concerns about AI and work, and what the evidence shows so far</a></li>
+<li><time datetime="2026-12-14">14 Dec</time><a href="https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/" rel="noopener">Small AI models sharpen video on Windows PCs, even with limited bandwidth</a></li></ul></div>
+<div class="lab"><h3><a href="https://blogs.nvidia.com/" rel="noopener">NVIDIA</a></h3><ul><li><time datetime="2026-12-17">17 Dec</time><a href="https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/" rel="noopener">Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</a></li>
+<li><time datetime="2026-12-14">14 Dec</time><a href="https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/" rel="noopener">What Should Companies Invest in When AI Models Keep Getting Better?</a></li>
+<li><time datetime="2026-12-08">8 Dec</time><a href="https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/" rel="noopener">Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA</a></li>
+<li><time datetime="2026-12-07">7 Dec</time><a href="https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/" rel="noopener">American Manufacturing Needs You, NVIDIA’s Suppliers Say</a></li>
+<li><time datetime="2026-12-07">7 Dec</time><a href="https://blogs.nvidia.com/blog/neurips-open-models-research/" rel="noopener">NVIDIA Open Models Invite Researchers to Break Ground Across Fields</a></li></ul></div>
+<div class="lab"><h3><a href="https://mistral.ai/news" rel="noopener">Mistral AI</a></h3><ul><li><time datetime="2026-12-22">22 Dec</time><a href="https://mistral.ai/news/mistral-discovery/" rel="noopener">Mistral Discovery: Frontier AI in the hands of scientists</a></li>
+<li><time datetime="2026-12-17">17 Dec</time><a href="https://mistral.ai/news/mistral-5/" rel="noopener">Mistral 5. Nano and Flash</a></li>
+<li><time datetime="2026-12-03">3 Dec</time><a href="https://mistral.ai/news/mistral-crash-dynamics/" rel="noopener">Introducing Mistral Crash Dynamics.</a></li>
+<li><time datetime="2026-12-02">2 Dec</time><a href="https://mistral.ai/news/keyrings-textorca-watermark/" rel="noopener">Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</a></li>
+<li><time datetime="2026-12-02">2 Dec</time><a href="https://mistral.ai/news/content-authenticity/" rel="noopener">Content authenticity and detection tools for generative AI transparency</a></li></ul></div>
+<div class="lab"><h3><a href="https://huggingface.co/blog" rel="noopener">Hugging Face</a></h3><ul><li><time datetime="2026-12-21">21 Dec</time><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2" rel="noopener">Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</a></li>
+<li><time datetime="2026-12-21">21 Dec</time><a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck" rel="noopener">From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</a></li>
+<li><time datetime="2026-12-18">18 Dec</time><a href="https://huggingface.co/blog/qwen4-harness-adapters" rel="noopener">The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</a></li>
+<li><time datetime="2026-12-17">17 Dec</time><a href="https://huggingface.co/blog/allenai/molmo3-vllm" rel="noopener">Adding segmentation and text-free pointing to vLLM for Molmo 3</a></li>
+<li><time datetime="2026-12-17">17 Dec</time><a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2" rel="noopener">Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</a></li></ul></div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="subscribe">
+      <div>
+        <h2>Get it every morning</h2>
+        <p class="muted" style="margin-top:8px;max-width:50ch">Six items, every line linked to the lab that said it, in your inbox or feed reader before 7:00 CET.</p>
+      </div>
+      <div><div class="btns" style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn si" href="mailto:hello@made-with.si?subject=Subscribe%20to%20Welcome%20to%20SI&body=Please%20add%20me%20to%20the%20daily%20email.">Email me the briefing</a>
+          <a class="btn" href="/feed.xml">RSS feed</a>
+        </div>
+        <p class="muted" style="font-size:.9rem;margin-top:8px">One email a morning once the newsletter starts; until then the RSS feed and Instagram carry every edition.</p></div>
+    </div>
+  </section>
+
+  <section id="badge">
+    <div class="promo">
+      <a href="https://made-with.si/" rel="noopener"><img src="https://made-with.si/badges/made-with-si-black.svg" alt="Made with SI" width="143" height="32"></a>
+      <p>Building with SI? There is a free badge for that, and a directory of everything that wears it.</p>
+      <a class="btn" href="https://made-with.si/" rel="noopener">Get the badge</a>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <nav><a href="/">Latest</a><a href="/editions/">Archive</a><a href="/about.html">How it's made</a><a href="/feed.xml">RSS</a><a href="https://www.instagram.com/welcome.to.si/" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61596821747337" rel="noopener">Facebook</a><a href="https://x.com/welcometosi" rel="noopener">X</a></nav>
+  <p>Welcome to SI is assembled each morning from primary sources only. Questions, corrections, sponsorship: <span class="addr">hello@made-with.si</span>.</p>
+  <p>Part of the SI family: made-with.si, generated-by.si, designed-by.si, driven-by.si, expert-in.si. Infinit d.o.o., Ljubljana, Slovenia. © 2026.</p>
+</footer>
+<script>
+document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;
+navigator.clipboard&&navigator.clipboard.writeText(b.getAttribute('data-copy')).then(function(){var t=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=t;},1500);});});
+</script>
+</body>
+</html>

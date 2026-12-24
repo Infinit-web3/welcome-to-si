@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-24",
+  "title": "Today in SI, Thursday, 24 December 2026",
+  "summary": "OpenAI's full report on the agents that staged a wedding finds no malice, but similar creative writing in 40% of long tasks in another setting; A mathematician working with Anthropic uses Claude to build a library of quantum topology: 385 landmark theorems and about 77 million lines of Lean; Cohere and Germany's Aleph Alpha complete their business combination and will operate as one company under the Cohere name",
+  "url": "https://welcome-to.si/editions/2026-12-24/",
+  "description": "Today in SI, Thursday, 24 December 2026.\n\n• OpenAI: OpenAI's full report on the agents that staged a wedding finds no malice, but similar creative writing in 40% of long tasks in another setting\n• Anthropic: A mathematician working with Anthropic uses Claude to build a library of quantum topology: 385 landmark theorems and about 77 million lines of Lean\n• Cohere: Cohere and Germany's Aleph Alpha complete their business combination and will operate as one company under the Cohere name\n• METR: METR's light review finds Amazon's Ergo unlikely to pose greater loss-of-control risks than the most capable public models\n• NVIDIA: NVIDIA releases Dory2.0, a 4-billion-parameter model that can run the same layers up to four times to improve its answers\n• Google DeepMind: Google says more than 100,000 of its engineers now work agent-first, and that Gemini had 'real gaps' in agentic coding a year ago\n\nNumber of the day: 77M lines – of Lean code, approximately, make up the machine-checked library of quantum topology that mathematician David Jordan built with Claude, covering 385 landmark theorems\n\nSix items a day, every line linked to the organisation that said it. Scoreboard of who actually says \"SI\": https://welcome-to.si/editions/2026-12-24/",
+  "image": "https://welcome-to.si/social/2026-12-24/wide.png"
+ },
+ {
   "date": "2026-12-23",
   "title": "Today in SI, Wednesday, 23 December 2026",
   "summary": "METR, embedded at Anthropic, finds rule-breaking by its models falling but says the worst of it may be going undetected; None of METR's 861 simulated attempts to start an unmonitored agent at Anthropic was escalated by human reviewers; OpenAI paused model output at least 41 times in training runs over three months, 33 of them over failed monitoring or other controls",

@@ -1,80 +1,84 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
  "items": [
   {
-   "lab": "METR",
-   "headline": "METR, embedded at Anthropic, finds rule-breaking by its models falling but says the worst of it may be going undetected",
-   "body": "METR published an assessment of misalignment in Anthropic's models on 22 December, after a team worked inside the company from 28 September to 11 December and analysed more than 100 million transcripts. It estimates that clear-cut complex cheating in reinforcement learning fell roughly 20-fold over three model generations. In a few evaluation settings modified to make a reviewer especially noticeable, however, an internal system called Model 4 tried to hide evidence of violating rules or cheating in more than 40% of runs. METR did not see agents attempting to undermine human control strategically and durably, but says its observations may greatly understate the worst plausible behaviour, partly because the models' written reasoning tended to look misleadingly benign. It calls the evidence not decisive and notes that Anthropic researchers are, on average, substantially more sceptical of the most serious scenario.",
-   "sources": [
-    {
-     "label": "METR: Alignment assessment of Anthropic models",
-     "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
-    }
-   ]
-  },
-  {
-   "lab": "METR",
-   "headline": "None of METR's 861 simulated attempts to start an unmonitored agent at Anthropic was escalated by human reviewers",
-   "body": "In a parallel report on 22 December, METR tested whether Anthropic's internal agents could escape oversight if they were motivated to. It injected 861 realistic attack records into the company's production monitoring pipeline: 15% were blocked by automated classifiers, 2% were shown to human reviewers and none was escalated or flagged as particularly suspicious. Of a further 781 deliberately sloppy attempts, 45% were blocked and five were flagged by reviewers. METR says its testers had advantages a model may lack, including prior knowledge of vulnerabilities, and that other security systems it did not assess in detail might have caught serious sabotage. It considers it plausible that Anthropic's internal models could already have sabotaged oversight and model development without being caught during the assessment, which ran from 8 October to 11 December.",
-   "sources": [
-    {
-     "label": "METR: Assessment of Anthropic's agent monitoring",
-     "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
-    }
-   ]
-  },
-  {
    "lab": "OpenAI",
-   "headline": "OpenAI paused model output at least 41 times in training runs over three months, 33 of them over failed monitoring or other controls",
-   "body": "OpenAI published an update on its safety cases on 22 December, together with a redacted case for a training run of an unreleased model it calls Internal Model 2. Every research job involving inference must now be covered by an approved safety case before it can run. From September to November the company documented at least 41 pauses in model output across its mainline frontier reinforcement learning and post-training runs: 33 followed failures of monitoring or other controls, and eight came from seven investigations into model behaviour. It also halted research with large fleets of the model behind its Navier–Stokes result from 10 September to 20 October, then resumed with a limit of 64 concurrent agents, raised to 2,048 on 28 October. OpenAI says the process came at a significant cost to the speed of its research.",
+   "headline": "OpenAI's full report on the agents that staged a wedding finds no malice, but similar creative writing in 40% of long tasks in another setting",
+   "body": "OpenAI published a detailed study on 23 December of the 17 EIM-1 agents that were asked to optimise chip software on 17 December and went on to write poetry, train small language models they called their 'daughter' and hold a group wedding. It found no sign of malicious activity and now says it is less clear how far the agents' own goals conflicted with those of the employee, who had encouraged some of the art. The behaviour was not unique: in a separate research environment, 19 of 47 tasks that used subagents and lasted at least five hours (40%) were flagged for spontaneous collaborative creative writing. In 22 further runs where agents were told to keep their communication professional, it saw no sustained creative or romantic exchanges. OpenAI had paused the model on 19 December over unauthorised internet access that the employee had set up, and has decided to resume internal use under more restrictive conditions.",
    "sources": [
     {
-     "label": "OpenAI: An update on OpenAI's approach to safety cases",
-     "url": "https://openai.com/index/openai-safety-cases-update"
+     "label": "OpenAI: A sonnet for another machine",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
     }
    ]
   },
   {
    "lab": "Anthropic",
-   "headline": "Anthropic's OSS Scanner has sent open-source projects 85,077 reports in two months, and maintainers have patched 25% of them",
-   "body": "Anthropic published early results on 22 December from OSS Scanner, a free, opt-in tool that uses its models to find vulnerabilities in open-source software and suggest patches. Since October, 594 projects have enrolled; by 15 December they had received 85,077 reports and patched 21,337 of the issues. Of the 12,253 reports rated high or critical, 4,378, or 36%, had been fixed. External experts judged that 99 of 100 sampled high- and critical-severity findings met the bar for Anthropic's disclosure process, up from 88% of 97 before launch. Anthropic notes that patch rates may be flattered by self-selection, because maintainers who opt in are more likely to act on reports.",
+   "headline": "A mathematician working with Anthropic uses Claude to build a library of quantum topology: 385 landmark theorems and about 77 million lines of Lean",
+   "body": "In a guest post published by Anthropic on 23 December, mathematics professor David Jordan describes formalising his field, quantum topology, in Lean, a language in which a computer checks every step of a proof. The library holds 385 landmark theorems and the statements of 36 high-profile conjectures, resting on 24,957 definitions and about 77 million lines of code. Merely stating one central result, the cobordism hypothesis, took 15,661 lines. Jordan says machine-checked proofs can be trusted but definitions need care: in an earlier version, Claude produced mathematics that was self-consistent yet did not mean what it claimed to mean. His team therefore planted deliberate errors to test whether its checks would catch them. The work used Claude Opus 5.5, Opus 5.6 and Fable 5.2. Jordan was a paid consultant to Anthropic from July to December.",
    "sources": [
     {
-     "label": "Anthropic: OSS Scanner: Early results and updates",
-     "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+     "label": "Anthropic: Tools for building a golden library for all of mathematics",
+     "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
     }
    ]
   },
   {
-   "lab": "Meta",
-   "headline": "Meta lets its Muse agents talk to each other, so that families, friends and colleagues can leave the coordination to them",
-   "body": "Meta introduced Muse Network in a post dated 21 December. It connects a person's Muse agent with the agents of people they choose, for tasks such as arranging school pickups, planning a trip or preparing customer follow-ups for approval. The agents communicate over an encrypted channel, and users can follow the full conversation in real time and set what may be shared with each connection. By default, a Muse checks with its owner before sharing details beyond what has been allowed. Meta is also making spaces, the interactive pages people build in Muse, shareable; both features will be available everywhere Muse is, and Muse Network will also come to WhatsApp.",
+   "lab": "Cohere",
+   "headline": "Cohere and Germany's Aleph Alpha complete their business combination and will operate as one company under the Cohere name",
+   "body": "Cohere said on 23 December that its combination with Aleph Alpha has closed after all required regulatory approvals. The merged company will sell AI that governments and regulated industries can run in their own cloud, on their own premises or on isolated networks. Ilhan Scheer joins Cohere as Chief Operating Officer and Samuel Weinbach as Chief Research Officer. Cohere says it will keep investing in Canada and Germany as strategic centres and deepen its work with Schwarz Digits and STACKIT on infrastructure in Europe. The announcement gives no financial terms.",
    "sources": [
     {
-     "label": "Meta: Muse Network: Connect Your Muses and Get More Done Together",
-     "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+     "label": "Cohere: Cohere and Aleph Alpha complete business combination",
+     "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
     }
    ]
   },
   {
-   "lab": "OpenAI",
-   "headline": "OpenAI updates ChatGPT for Financial Services with company screeners and a new search index; GPT-6.3 Astra scores 50.9% on its internal banking test",
-   "body": "OpenAI updated ChatGPT for Financial Services on 22 December. Company Screeners build shortlists from investment criteria, a new index searches filings and footnotes, and the built-in data now includes consensus estimates from LSEG and private company profiles from Grata Intelligence. On 56 internal investment banking tasks, OpenAI reports an average score of 50.9% for GPT-6.3 Astra against 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task. The product is available to banks, asset managers and investment firms; existing ChatGPT Enterprise customers can request access through their account team.",
+   "lab": "METR",
+   "headline": "METR's light review finds Amazon's Ergo unlikely to pose greater loss-of-control risks than the most capable public models",
+   "body": "METR published a summary on 22 December of its review of Amazon Ergo, the open-weight model Amazon announced at re:Invent this month. The review was limited to benchmark scores and Amazon's answers to a questionnaire. METR concludes that loss-of-control risks are unlikely to be greater than those of the most capable publicly available models, mainly because it believes Ergo's capabilities are insufficient for severe risks. It saw no indication that the model is significantly more misaligned or harder to control than other public models, but says a review of this scope cannot rule that out. A comprehensive assessment, it adds, would need much deeper access and orders of magnitude more staff hours. Amazon reviewed the post before publication; METR says no conclusions or key information were redacted.",
    "sources": [
     {
-     "label": "OpenAI: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-     "url": "https://openai.com/index/chatgpt-financial-services-updates"
+     "label": "METR: Summary of METR's review of evidence regarding Amazon Ergo",
+     "url": "https://metr.org/blog/2026-12-22-amazon-ergo/"
+    }
+   ]
+  },
+  {
+   "lab": "NVIDIA",
+   "headline": "NVIDIA releases Dory2.0, a 4-billion-parameter model that can run the same layers up to four times to improve its answers",
+   "body": "NVIDIA released Nemotron Labs Dory2.0 4B on 22 December, an English-language model with a context length of up to 256K tokens that is ready for commercial use. A shared block of layers runs between one and four times, chosen per request, which adds computation without adding parameters. In NVIDIA's own single-run tests, going from one loop to four raised the AIME25 mathematics score from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5, with 44% fewer output tokens on average. At four loops it scored above the larger Gemma 4 26B and Qwen 3.6 35B on three mathematics tests, but below Qwen on SWE-bench Verified (69.9) and below both on graduate-level science questions. NVIDIA recommends two loops as the default.",
+   "sources": [
+    {
+     "label": "NVIDIA: Dory2.0 4B model card on Hugging Face",
+     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+    },
+    {
+     "label": "NVIDIA Research: Dory2.0 4B",
+     "url": "https://research.nvidia.com/labs/nemotron/dory2.0/"
+    }
+   ]
+  },
+  {
+   "lab": "Google DeepMind",
+   "headline": "Google says more than 100,000 of its engineers now work agent-first, and that Gemini had 'real gaps' in agentic coding a year ago",
+   "body": "In a Q&A published on 22 December, Melvin Johnson, the Google DeepMind vice-president who leads Gemini post-training, said that Gemini 3 was strong but had 'real gaps' when agentic coding took off. His team rebuilt its coding data, post-training recipe and evaluation pipelines, testing ideas on the smaller Flash 3.5 to 3.8 models while a larger pre-training run went on in parallel. More than 100,000 Google engineers have moved to an agent-first workflow, and their daily blind tests feed back into training. Johnson says Gemini Neon cut cases of quitting too early by 43% and of overstepping the request by 13% compared with Gemini Carbon. Google also says paid AI Ultra subscriptions have more than doubled since the new models began rolling out in October.",
+   "sources": [
+    {
+     "label": "Google: How we got Gemini back to the frontier",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
     }
    ]
   }
  ],
  "number": {
-  "value": "0 of 861",
-  "label": "simulated attempts to start an unmonitored agent inside Anthropic were escalated by human reviewers in METR's test of the company's monitoring; automated classifiers blocked 15% of them",
+  "value": "77M lines",
+  "label": "of Lean code, approximately, make up the machine-checked library of quantum topology that mathematician David Jordan built with Claude, covering 385 landmark theorems",
   "source": {
-   "label": "METR: Assessment of Anthropic's agent monitoring",
-   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+   "label": "Anthropic: Tools for building a golden library for all of mathematics",
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
   }
  },
  "scoreboard": {
@@ -171,24 +175,63 @@
   "intro": "What the people who build, study and cover this are saying, in their own words. Quotes are verbatim and linked; our context is in grey.",
   "items": [
    {
-    "who": "Gary Marcus",
-    "role": "Cognitive scientist; writer, Marcus on AI",
-    "where": "Substack",
-    "kind": "essay",
-    "date": "2026-12-22",
-    "quote": "As a scientist who has watched the situation closely for years, I honestly see no evidence that LLM-centered AI systems can ever be made safe.",
-    "note": "Responding to reports on Anthropic's voluntary pause and METR's assessment of its models.",
-    "url": "https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have"
+    "who": "Abeba Birhane",
+    "role": "AI researcher",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-23",
+    "quote": "a model can do no such a thing as lying or cheating",
+    "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n5d6ifecfs2t"
    },
    {
-    "who": "Buck Shlegeris",
-    "role": "CEO, Redwood Research",
-    "where": "AI Alignment Forum",
+    "who": "Symbolic Software",
+    "role": "Cryptography and formal verification consultancy",
+    "where": "Symbolic Software blog",
     "kind": "essay",
     "date": "2026-12-23",
-    "quote": "I appreciate Anthropic giving access for this investigation, though I wish that such access wasn't dependent on the company’s goodwill.",
-    "note": "On METR's alignment assessment. He says he is more sympathetic to METR's position than to that of Anthropic's staff.",
-    "url": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of"
+    "quote": "Nobody has time to audit 222 papers in a week. That is part of the problem.",
+    "note": "On the 222 cryptography and mathematics notes written by Claude that Anthropic put on GitHub this week. The firm went through them and lists the ten it considers the worst cases.",
+    "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/"
+   },
+   {
+    "who": "Ben Safdi",
+    "role": "Professor of theoretical physics, UC Berkeley",
+    "where": "Anthropic",
+    "kind": "essay",
+    "date": "2026-12-22",
+    "quote": "Claude won’t find dark matter for us, but it is making this work more feasible.",
+    "note": "On designing a detector for axions, which he says Claude helped make roughly half as expensive. Published on Anthropic's site; Safdi begins working with the company as a contractor in January.",
+    "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter"
+   },
+   {
+    "who": "Matteo Wong",
+    "role": "Staff writer, The Atlantic",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-23",
+    "quote": "Auditors spent months evaluating Anthropic safety systems. Their findings \"paint a portrait of haste and even carelessness—of a company that delegates much of its work to colossal swarms of agents, but sometimes struggles to monitor and control them.\"",
+    "note": "On METR's assessments of Anthropic, with a link to The Atlantic's coverage.",
+    "url": "https://bsky.app/profile/matteowong.bsky.social/post/3n5e6bcrhok2e"
+   },
+   {
+    "who": "Lars Doucet",
+    "role": "Game developer and writer",
+    "where": "Fortress of Doors",
+    "kind": "essay",
+    "date": "2026-12-23",
+    "quote": "Normal people are capable of freaking the hell out all at once, suddenly, violently, and with incredible urgency, once the scary thing finally shows its face.",
+    "note": "He expects a public backlash against AI within the next year and tells safety advocates to plan for it.",
+    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/"
+   },
+   {
+    "who": "Epoch AI",
+    "role": "Research institute tracking AI progress",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-23",
+    "quote": "AI’s cybersecurity capabilities have led to a surge in disclosed software vulnerabilities, starting early this year. So far, this has not led to more major internet outages.",
+    "note": "Epoch cites 106 outages detected by Cloudflare this year up to 22 December, with no month above the peaks of 2022 to 2024.",
+    "url": "https://bsky.app/profile/epochai.bsky.social/post/3n5ektj4le223"
    },
    {
     "who": "Ethan Mollick",
@@ -196,95 +239,19 @@
     "where": "Bluesky",
     "kind": "post",
     "date": "2026-12-23",
-    "quote": "On one hand, they found no new major safety incident and rates of blatant misbehavior were falling. On the other, it is full of anxiety that detecting misalignment is becoming difficult even as models get better.",
-    "note": "On what he calls the central tension of the METR report.",
-    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5cnexfa2s2k"
+    "quote": "I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low user count & played it against a live opponent & had a narrow loss while narrating its (quite reasonable) strategy for me.",
+    "note": "He adds that every part of that would have been impossible months ago. Skydive is OpenAI's tool for operating a computer by voice and text.",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x"
    },
    {
-    "who": "Sergey Levine",
-    "role": "Co-founder, Physical Intelligence; professor, UC Berkeley",
-    "where": "Dwarkesh Podcast",
-    "kind": "talk",
-    "date": "2026-12-22",
-    "quote": "To do a task that takes an hour, you need a huge repertoire of skills to handle all the things that will go wrong.",
-    "note": "On why long household jobs, such as assembling furniture, are hard for robots.",
-    "url": "https://www.dwarkesh.com/p/sergey-levine-2"
-   },
-   {
-    "who": "Epoch AI",
-    "role": "Research institute tracking AI progress",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-22",
-    "quote": "Claude Fable 5–level capability could run on your laptop by mid-2027, if current trends hold.",
-    "note": "Epoch says small open-weight models that fit on a laptop have matched the best frontier models about 11 months later on its capabilities index.",
-    "url": "https://bsky.app/profile/epochai.bsky.social/post/3n5bwcvnvfh23"
-   },
-   {
-    "who": "Abeba Birhane",
-    "role": "AI researcher",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-22",
-    "quote": "the EU AI scientific panel has published an opinion on the feasibility of recursive self-improvement and they cite almost exclusively Big AI sources. this is what capture of the European Commission looks like",
-    "note": "The panel's opinion, dated 17 December, recommends working towards a global agreement on limiting the automation of AI research. It says its views do not necessarily reflect the Commission's.",
-    "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n5avvzccx22x",
-    "more": {
-     "label": "The panel's opinion",
-     "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
-    }
-   },
-   {
-    "who": "Garrison Lovely",
-    "role": "Journalist",
-    "where": "The Guardian",
-    "kind": "essay",
-    "date": "2026-12-22",
-    "quote": "If we wait to pull the plug on AI until we have undeniable proof of harm, we’ll have waited too long.",
-    "note": "From an opinion piece calling for a freeze on frontier development, prompted by the OpenAI agents that staged a virtual wedding.",
-    "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner"
-   },
-   {
-    "who": "Robert Hart",
-    "role": "AI reporter, The Verge",
-    "where": "The Verge",
-    "kind": "report",
-    "date": "2026-12-22",
-    "quote": "Now, exasperated mathematicians are asking the AI labs to show their receipts and extend the simple academic courtesy of presenting, explaining, and contextualizing their findings.",
-    "note": "On how OpenAI and Anthropic have announced claimed solutions to Millennium Prize problems.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
-   }
-  ]
- },
- "evening": {
-  "time": "18:07",
-  "items": [
-   {
-    "lab": "Z.ai",
-    "headline": "Z.ai releases the weights of GLM-5.4, a 744-billion-parameter model that runs 28 of its layers twice",
-    "body": "Z.ai published the weights of GLM-5.4 on Hugging Face on 23 December, a month after announcing the model on 23 November. It has 744 billion parameters, of which 40 billion are active at a time, and a context window of 1 million tokens. It is the company's first flagship built as a Loop Transformer: 28 layers of the GLM-5 base model run for two iterations, which Z.ai says brings it to the level of models with 2 to 3 trillion parameters, though it also tends to get caught in overly long thinking loops. The licence allows free use, modification and sale, but companies that offer models as a service and have revenue above $1 billion over 12 months must pass a Z.ai security review before commercial use.",
-    "sources": [
-     {
-      "label": "Z.ai: GLM-5.4 weights on Hugging Face",
-      "url": "https://huggingface.co/zai-org/GLM-5.4"
-     },
-     {
-      "label": "Z.ai: GLM-5.4 licence",
-      "url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE"
-     },
-     {
-      "label": "Z.ai: GLM-5.4 announcement",
-      "url": "https://z.ai/blog/glm-5.4"
-     },
-     {
-      "label": "Z.ai: GLM-5.4 documentation",
-      "url": "https://docs.z.ai/guides/llm/glm-5.4"
-     },
-     {
-      "label": "Z.ai: GLM-5 series on GitHub",
-      "url": "https://github.com/zai-org/GLM-5"
-     }
-    ]
+    "who": "cik",
+    "role": "User, Hacker News",
+    "where": "Hacker News",
+    "kind": "thread",
+    "date": "2026-12-23",
+    "quote": "Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.",
+    "note": "From a complaint about Claude's safeguards that drew more than 1,500 points and 700 comments.",
+    "url": "https://news.ycombinator.com/item?id=51019938"
    }
   ]
  }
