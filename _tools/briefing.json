@@ -240,5 +240,21 @@
     "url": "https://news.ycombinator.com/item?id=51042083"
    }
   ]
+ },
+ "evening": {
+  "time": "18:08",
+  "items": [
+   {
+    "lab": "Ant Group",
+    "headline": "Ant Group's inclusionAI releases the weights of Ling-3.3-flash, a 560-billion-parameter model under the MIT licence",
+    "body": "inclusionAI, the home of Ant Group's general AI work, published the model card for Ling-3.3-flash on Hugging Face on 25 December; the first files were uploaded a day earlier. The model activates 25 billion of its 560 billion parameters per token, takes text, images and video, and has a context window of 1 million tokens. The team reports a score of 41 on the Artificial Analysis Intelligence Index, against 30 for Ling-3.2-flash at the same parameter scale. On AA-Omniscience, a test of factual reliability, it reports that the hallucination rate fell from 34.7% to 20.8%, while accuracy rose from 31.8% to 34.0%.",
+    "sources": [
+     {
+      "label": "inclusionAI: Ling-3.3-flash model card on Hugging Face",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+     }
+    ]
+   }
+  ]
  }
 }
