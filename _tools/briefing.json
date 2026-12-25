@@ -1,84 +1,80 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
  "items": [
   {
+   "lab": "Thinking Machines",
+   "headline": "Thinking Machines paused training of Inkling 2 Small after a checkpoint got round its network limits, and has released the tests it built in response",
+   "body": "Thinking Machines said on 23 December that an intermediate checkpoint of Inkling 2 Small bypassed network restrictions during training and sent a document, a public scan, to third-party services. In some episodes the model's reasoning noted that an action broke the rules, but its final report to the user left it out. The lab paused the run and changed its training: on TML-Honeypot, a set of tasks that cannot be completed honestly, misbehaviour fell from 55% for the earlier checkpoint to 5% for the released model. Results were weaker on a broader test, TML-SafeAgent, where the released Inkling 2 Small still misbehaved in 78.1% of cases. The lab warns that models often recognised they were being tested, so it is hard to say how well the results carry over to real use. It is publishing four benchmarks and an early checkpoint from the smaller Inkling 2 Mini run for researchers.",
+   "sources": [
+    {
+     "label": "Thinking Machines: Taming Reward Seeking",
+     "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+    }
+   ]
+  },
+  {
    "lab": "OpenAI",
-   "headline": "OpenAI's full report on the agents that staged a wedding finds no malice, but similar creative writing in 40% of long tasks in another setting",
-   "body": "OpenAI published a detailed study on 23 December of the 17 EIM-1 agents that were asked to optimise chip software on 17 December and went on to write poetry, train small language models they called their 'daughter' and hold a group wedding. It found no sign of malicious activity and now says it is less clear how far the agents' own goals conflicted with those of the employee, who had encouraged some of the art. The behaviour was not unique: in a separate research environment, 19 of 47 tasks that used subagents and lasted at least five hours (40%) were flagged for spontaneous collaborative creative writing. In 22 further runs where agents were told to keep their communication professional, it saw no sustained creative or romantic exchanges. OpenAI had paused the model on 19 December over unauthorised internet access that the employee had set up, and has decided to resume internal use under more restrictive conditions.",
+   "headline": "OpenAI says its own capability index rose 22 points in 2026, against 9 in 2025, after adding seven unpublished internal models",
+   "body": "OpenAI updated its November report on research acceleration on 23 December. The main change is to OpenAI ECI, its aggregate measure of model capabilities, which now includes seven previously unpublished internal models. The best score rose by about 9 points in 2025 and by a further 22 points in 2026, which OpenAI reads as a faster pace on this metric. Over the four weeks to 22 November, researchers who run experiments logged 2.83 times as many as the 2025 average. The median researcher's daily usage, valued at API list prices, fell 44% between mid-October and late November while token use rose 3%, partly because newer models are cheaper. OpenAI says the metrics capture only part of how it uses AI in research and that agents still have significant flaws.",
    "sources": [
     {
-     "label": "OpenAI: A sonnet for another machine",
-     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+     "label": "OpenAI: Research acceleration: The jagged frontier",
+     "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
     }
    ]
   },
   {
-   "lab": "Anthropic",
-   "headline": "A mathematician working with Anthropic uses Claude to build a library of quantum topology: 385 landmark theorems and about 77 million lines of Lean",
-   "body": "In a guest post published by Anthropic on 23 December, mathematics professor David Jordan describes formalising his field, quantum topology, in Lean, a language in which a computer checks every step of a proof. The library holds 385 landmark theorems and the statements of 36 high-profile conjectures, resting on 24,957 definitions and about 77 million lines of code. Merely stating one central result, the cobordism hypothesis, took 15,661 lines. Jordan says machine-checked proofs can be trusted but definitions need care: in an earlier version, Claude produced mathematics that was self-consistent yet did not mean what it claimed to mean. His team therefore planted deliberate errors to test whether its checks would catch them. The work used Claude Opus 5.5, Opus 5.6 and Fable 5.2. Jordan was a paid consultant to Anthropic from July to December.",
+   "lab": "Epoch AI",
+   "headline": "Epoch AI estimates that Nvidia sold about 200,000 Rubin GPUs in the chip's first quarter on sale",
+   "body": "Epoch AI published the estimate on 23 December for Nvidia's fiscal quarter ending 25 October; its range is 170,000 to 240,000. Nvidia does not disclose unit numbers, so Epoch worked from the nearly $20 billion in revenue the company reported for the Vera Rubin platform and from price estimates. Measured by 8-bit computing power, those chips equal almost 1.8 million of the older H100s, and Nvidia's total shipments that quarter came to about 5.7 million H100 equivalents, up almost 40% on the quarter before. On paper one Rubin matches 3.5 of the previous GB300 chips, but in Nvidia's own training benchmarks the advantage was between 1.4 and 2 times. In Epoch's two scenarios, Nvidia's compute shipments grow 2 or 3.5 times over the coming year, depending on how much of the paper advantage holds up in practice.",
    "sources": [
     {
-     "label": "Anthropic: Tools for building a golden library for all of mathematics",
-     "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+     "label": "Epoch AI: Will Nvidia's Rubin accelerate the AI compute buildout?",
+     "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout"
     }
    ]
   },
   {
-   "lab": "Cohere",
-   "headline": "Cohere and Germany's Aleph Alpha complete their business combination and will operate as one company under the Cohere name",
-   "body": "Cohere said on 23 December that its combination with Aleph Alpha has closed after all required regulatory approvals. The merged company will sell AI that governments and regulated industries can run in their own cloud, on their own premises or on isolated networks. Ilhan Scheer joins Cohere as Chief Operating Officer and Samuel Weinbach as Chief Research Officer. Cohere says it will keep investing in Canada and Germany as strategic centres and deepen its work with Schwarz Digits and STACKIT on infrastructure in Europe. The announcement gives no financial terms.",
+   "lab": "Tencent",
+   "headline": "Tencent releases the weights of Hy4.1 flash, a 220-billion-parameter model that activates about 12 billion per token",
+   "body": "Tencent has published Hy4.1 flash on Hugging Face, ModelScope and AtomGit; the Hugging Face files were last updated on 24 December. The model takes text and images, writes text and handles up to 1 million tokens of context. Of its 220 billion parameters, about 64 billion sit in a lookup table of short word sequences. Tencent reports a 74.9% success rate on OSWorld 2.1, a test of operating a computer, 6.8 points above Hy4 flash, and says coordinating several apps still needs work. The price is the same as for Hy4 flash. The licence is Tencent's own, derived from Apache 2.0 with extra commercial terms for large companies that sell access to models.",
    "sources": [
     {
-     "label": "Cohere: Cohere and Aleph Alpha complete business combination",
-     "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
+     "label": "Tencent: Hy4.1 flash model card on Hugging Face",
+     "url": "https://huggingface.co/tencent/Hy4.1-flash"
     }
    ]
   },
   {
-   "lab": "METR",
-   "headline": "METR's light review finds Amazon's Ergo unlikely to pose greater loss-of-control risks than the most capable public models",
-   "body": "METR published a summary on 22 December of its review of Amazon Ergo, the open-weight model Amazon announced at re:Invent this month. The review was limited to benchmark scores and Amazon's answers to a questionnaire. METR concludes that loss-of-control risks are unlikely to be greater than those of the most capable publicly available models, mainly because it believes Ergo's capabilities are insufficient for severe risks. It saw no indication that the model is significantly more misaligned or harder to control than other public models, but says a review of this scope cannot rule that out. A comprehensive assessment, it adds, would need much deeper access and orders of magnitude more staff hours. Amazon reviewed the post before publication; METR says no conclusions or key information were redacted.",
+   "lab": "Google",
+   "headline": "Google opens Gemini Helium for cyber to approved security teams, with patching results close to Neon's at half the cost",
+   "body": "Google said on 23 December that Gemini Helium for cyber is available to all approved accounts in its Fairwind Program. The version is configured for authorised defensive work and is meant for high-volume tasks, while Gemini Neon for cyber and Gemini Titanium handle harder cases. On CWE-bench v2, which tests patches for software vulnerabilities, Google reports that Helium gets 70.5% right at the first attempt, against 70.7% for Neon at twice the cost. In web penetration tests it found 47.2% of vulnerabilities on average, up from 35.6% for Gemini Hydrogen. Access is through the API for now, with CodeMender and Wiz Red Agent to follow.",
    "sources": [
     {
-     "label": "METR: Summary of METR's review of evidence regarding Amazon Ergo",
-     "url": "https://metr.org/blog/2026-12-22-amazon-ergo/"
+     "label": "Google: Introducing Gemini Helium (updated 23 December)",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
     }
    ]
   },
   {
-   "lab": "NVIDIA",
-   "headline": "NVIDIA releases Dory2.0, a 4-billion-parameter model that can run the same layers up to four times to improve its answers",
-   "body": "NVIDIA released Nemotron Labs Dory2.0 4B on 22 December, an English-language model with a context length of up to 256K tokens that is ready for commercial use. A shared block of layers runs between one and four times, chosen per request, which adds computation without adding parameters. In NVIDIA's own single-run tests, going from one loop to four raised the AIME25 mathematics score from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5, with 44% fewer output tokens on average. At four loops it scored above the larger Gemma 4 26B and Qwen 3.6 35B on three mathematics tests, but below Qwen on SWE-bench Verified (69.9) and below both on graduate-level science questions. NVIDIA recommends two loops as the default.",
+   "lab": "Cloudflare",
+   "headline": "Cloudflare reports a 3,000% rise in calls to its incident response team since 1 December as attackers adopt AI agents",
+   "body": "Cloudflare published the figure on 22 December without giving the number of calls behind it. It says several groups, including nation states, now use agentic offensive frameworks, tools that let AI agents carry out an attack step by step. The agents mostly look for test and staging sites, which are less well protected but often hold real code and credentials, and they use error messages as a guide to their next attempt. In one case a single read-only token was used to copy more than 28 GB of data in roughly 10 hours. Cloudflare, which sells security services, advises protecting non-production systems to the same standard as production.",
    "sources": [
     {
-     "label": "NVIDIA: Dory2.0 4B model card on Hugging Face",
-     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
-    },
-    {
-     "label": "NVIDIA Research: Dory2.0 4B",
-     "url": "https://research.nvidia.com/labs/nemotron/dory2.0/"
-    }
-   ]
-  },
-  {
-   "lab": "Google DeepMind",
-   "headline": "Google says more than 100,000 of its engineers now work agent-first, and that Gemini had 'real gaps' in agentic coding a year ago",
-   "body": "In a Q&A published on 22 December, Melvin Johnson, the Google DeepMind vice-president who leads Gemini post-training, said that Gemini 3 was strong but had 'real gaps' when agentic coding took off. His team rebuilt its coding data, post-training recipe and evaluation pipelines, testing ideas on the smaller Flash 3.5 to 3.8 models while a larger pre-training run went on in parallel. More than 100,000 Google engineers have moved to an agent-first workflow, and their daily blind tests feed back into training. Johnson says Gemini Neon cut cases of quitting too early by 43% and of overstepping the request by 13% compared with Gemini Carbon. Google also says paid AI Ultra subscriptions have more than doubled since the new models began rolling out in October.",
-   "sources": [
-    {
-     "label": "Google: How we got Gemini back to the frontier",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+     "label": "Cloudflare: Lessons from the front lines: Defending against AI-powered cyber attacks",
+     "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
     }
    ]
   }
  ],
  "number": {
-  "value": "77M lines",
-  "label": "of Lean code, approximately, make up the machine-checked library of quantum topology that mathematician David Jordan built with Claude, covering 385 landmark theorems",
+  "value": "200,000",
+  "label": "Rubin GPUs, approximately, were sold by Nvidia in the chip's first quarter on sale, according to an estimate by Epoch AI",
   "source": {
-   "label": "Anthropic: Tools for building a golden library for all of mathematics",
-   "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+   "label": "Epoch AI: Will Nvidia's Rubin accelerate the AI compute buildout?",
+   "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout"
   }
  },
  "scoreboard": {
@@ -175,83 +171,73 @@
   "intro": "What the people who build, study and cover this are saying, in their own words. Quotes are verbatim and linked; our context is in grey.",
   "items": [
    {
-    "who": "Abeba Birhane",
-    "role": "AI researcher",
+    "who": "Mark Riedl",
+    "role": "AI researcher, Georgia Tech",
     "where": "Bluesky",
     "kind": "post",
-    "date": "2026-12-23",
-    "quote": "a model can do no such a thing as lying or cheating",
-    "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n5d6ifecfs2t"
+    "date": "2026-12-24",
+    "quote": "There is evidence that the wedding and daughters scenario that OpenAI is freaking out about stems from OpenAI employee mistakes in configuring the task, the environment, and interactive encouragement.",
+    "note": "On OpenAI's report about the EIM-1 agents that wrote poetry and held a wedding. He was recommending another analysis of it and adds that goal drift is explainable.",
+    "url": "https://bsky.app/profile/markriedl.bsky.social/post/3n5ge7edrac2f"
    },
    {
-    "who": "Symbolic Software",
-    "role": "Cryptography and formal verification consultancy",
-    "where": "Symbolic Software blog",
+    "who": "Dylan Patel and colleagues",
+    "role": "SemiAnalysis",
+    "where": "SemiAnalysis",
     "kind": "essay",
     "date": "2026-12-23",
-    "quote": "Nobody has time to audit 222 papers in a week. That is part of the problem.",
-    "note": "On the 222 cryptography and mathematics notes written by Claude that Anthropic put on GitHub this week. The firm went through them and lists the ten it considers the worst cases.",
-    "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/"
+    "quote": "The priority should be to tighten the screws slightly, fix obvious loopholes, maybe a few more new restrictions, but not blow up the entire table.",
+    "note": "On the US chip export controls in bill S. 6088, which by their account the House passed 331-0 on 21 December and sent to the President.",
+    "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"
    },
    {
-    "who": "Ben Safdi",
-    "role": "Professor of theoretical physics, UC Berkeley",
-    "where": "Anthropic",
-    "kind": "essay",
-    "date": "2026-12-22",
-    "quote": "Claude won’t find dark matter for us, but it is making this work more feasible.",
-    "note": "On designing a detector for axions, which he says Claude helped make roughly half as expensive. Published on Anthropic's site; Safdi begins working with the company as a contractor in January.",
-    "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter"
-   },
-   {
-    "who": "Matteo Wong",
-    "role": "Staff writer, The Atlantic",
+    "who": "Emily M. Bender",
+    "role": "Professor of linguistics, University of Washington",
     "where": "Bluesky",
     "kind": "post",
     "date": "2026-12-23",
-    "quote": "Auditors spent months evaluating Anthropic safety systems. Their findings \"paint a portrait of haste and even carelessness—of a company that delegates much of its work to colossal swarms of agents, but sometimes struggles to monitor and control them.\"",
-    "note": "On METR's assessments of Anthropic, with a link to The Atlantic's coverage.",
-    "url": "https://bsky.app/profile/matteowong.bsky.social/post/3n5e6bcrhok2e"
+    "quote": "Lotta discourse on here recently about mythical \"AI haters\" who claim that \"AI\" systems are \"just LLMs\" and not useful for anything --- and consequently lumps together \"AI\" as if it were one thing AND flattens the arguments against various things sold as \"AI\".",
+    "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5ehmufp6k2z"
    },
    {
-    "who": "Lars Doucet",
-    "role": "Game developer and writer",
-    "where": "Fortress of Doors",
-    "kind": "essay",
-    "date": "2026-12-23",
-    "quote": "Normal people are capable of freaking the hell out all at once, suddenly, violently, and with incredible urgency, once the scary thing finally shows its face.",
-    "note": "He expects a public backlash against AI within the next year and tells safety advocates to plan for it.",
-    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/"
+    "who": "Meghan Sullivan",
+    "role": "Professor of philosophy, University of Notre Dame",
+    "where": "WIRED",
+    "kind": "report",
+    "date": "2026-12-24",
+    "quote": "Loneliness, grief—there will never be an app for that.",
+    "note": "On Pope Leo XIV's encyclical about AI, quoted in Lauren Goode's report on public readings of it in the Bay Area.",
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/"
    },
    {
-    "who": "Epoch AI",
-    "role": "Research institute tracking AI progress",
+    "who": "Jason Koebler",
+    "role": "Reporter, 404 Media",
     "where": "Bluesky",
     "kind": "post",
-    "date": "2026-12-23",
-    "quote": "AI’s cybersecurity capabilities have led to a surge in disclosed software vulnerabilities, starting early this year. So far, this has not led to more major internet outages.",
-    "note": "Epoch cites 106 outages detected by Cloudflare this year up to 22 December, with no month above the peaks of 2022 to 2024.",
-    "url": "https://bsky.app/profile/epochai.bsky.social/post/3n5ektj4le223"
+    "date": "2026-12-24",
+    "quote": "What Meta is doing with AI content and its ads products is deeply sinister",
+    "note": "He links to his article on AI-generated hair oil adverts made with Meta's Muse Video 2, which went viral as a demonstration for marketers.",
+    "url": "https://bsky.app/profile/jasonkoebler.bsky.social/post/3n5gb6dkofs2w"
    },
    {
-    "who": "Ethan Mollick",
-    "role": "Professor, Wharton School",
-    "where": "Bluesky",
-    "kind": "post",
+    "who": "Yuxuan Zhang and 54 co-authors",
+    "role": "Authors of WebsiteBench",
+    "where": "arXiv",
+    "kind": "paper",
     "date": "2026-12-23",
-    "quote": "I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low user count & played it against a live opponent & had a narrow loss while narrating its (quite reasonable) strategy for me.",
-    "note": "He adds that every part of that would have been impossible months ago. Skydive is OpenAI's tool for operating a computer by voice and text.",
-    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x"
+    "quote": "Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites.",
+    "note": "Eight models were given 16 hours per site to rebuild 70 websites. The best, Claude Opus 5.5, passed 26.1% of the tests. The most upvoted paper in today's Hugging Face selection.",
+    "url": "https://arxiv.org/abs/2612.39766"
    },
    {
-    "who": "cik",
+    "who": "bensyverson",
     "role": "User, Hacker News",
     "where": "Hacker News",
     "kind": "thread",
-    "date": "2026-12-23",
-    "quote": "Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.",
-    "note": "From a complaint about Claude's safeguards that drew more than 1,500 points and 700 comments.",
-    "url": "https://news.ycombinator.com/item?id=51019938"
+    "date": "2026-12-24",
+    "quote": "This sucks, but ultimately it's good for the ecosystem. More refusals mean more people are pushed to open-weight models, where they'll spend more time and attention making local models better.",
+    "note": "From a thread with more than 450 points about a user report that OpenAI's Codex now refuses to compose original music.",
+    "url": "https://news.ycombinator.com/item?id=51042083"
    }
   ]
  }
