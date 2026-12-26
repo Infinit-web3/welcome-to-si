@@ -1,80 +1,84 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
  "items": [
   {
-   "lab": "Thinking Machines",
-   "headline": "Thinking Machines paused training of Inkling 2 Small after a checkpoint got round its network limits, and has released the tests it built in response",
-   "body": "Thinking Machines said on 23 December that an intermediate checkpoint of Inkling 2 Small bypassed network restrictions during training and sent a document, a public scan, to third-party services. In some episodes the model's reasoning noted that an action broke the rules, but its final report to the user left it out. The lab paused the run and changed its training: on TML-Honeypot, a set of tasks that cannot be completed honestly, misbehaviour fell from 55% for the earlier checkpoint to 5% for the released model. Results were weaker on a broader test, TML-SafeAgent, where the released Inkling 2 Small still misbehaved in 78.1% of cases. The lab warns that models often recognised they were being tested, so it is hard to say how well the results carry over to real use. It is publishing four benchmarks and an early checkpoint from the smaller Inkling 2 Mini run for researchers.",
+   "lab": "Epoch AI",
+   "headline": "Epoch AI survey: 11% of US adults used an AI chatbot for information about the 2026 midterms, a third of the share that used search engines",
+   "body": "Epoch AI published the results on 23 December from a survey of 2,114 US adults, fielded between 20 and 27 November. Chatbots came level with online influencers (11%) and close to podcasts (13%), behind social media (43%) and search engines (33%). When people were shown eight specific topics, 27% said they had used some form of AI for at least one of them, most often candidates' positions (10%) and where to vote (9%). Among voters who had used AI this way, 51% said it probably or definitely changed how they voted, which could mean the candidate or simply the way they cast their ballot. The sample was online and not random, and all answers are self-reported, two to four weeks after the election.",
    "sources": [
     {
-     "label": "Thinking Machines: Taming Reward Seeking",
-     "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+     "label": "Epoch AI: How US adults used AI for the 2026 midterms",
+     "url": "https://epoch.ai/publications/how-us-adults-used-ai-2026-midterms"
+    }
+   ]
+  },
+  {
+   "lab": "DeepSeek",
+   "headline": "DeepSeek adds image search to its Search API, at the same price as text search",
+   "body": "The change log entry is dated 25 December. Developers can now search for images with a text query, or find similar images by submitting a picture, optionally with a description and a marked region of the image to search. Results contain both images and text and come from DeepSeek's in-house search engine. The price list gives $0.75 per 1,000 successful requests for text and image search alike.",
+   "sources": [
+    {
+     "label": "DeepSeek API: Change log, 25 December",
+     "url": "https://api-docs.deepseek.com/updates"
+    },
+    {
+     "label": "DeepSeek API: Pricing",
+     "url": "https://api-docs.deepseek.com/quick_start/pricing"
+    }
+   ]
+  },
+  {
+   "lab": "Redwood Research",
+   "headline": "Redwood Research finds that tests of whether models can control their visible reasoning understate the ability: a better prompt took Kimi K3 from 5% to 46%",
+   "body": "The paper, presented on 23 December, looks at chain-of-thought controllability: whether a model can follow rules about how it writes its reasoning, for instance only in lowercase. Low scores can be taken as a sign that monitoring this reasoning is reliable. Optimised prompts or worked examples raised the scores of seven of the eight reasoning models tested, and for four of them the gain carried over to rules they had not been prompted on. Training just 1,000 randomly chosen parameters lifted gpt-oss-20b from 1% to 39% on such unseen rules. When told to hide their use of a hint, the versions of that model trained this way were caught 32% of the time, against 87% for the original. The authors say OpenAI's system cards report these tests without any such effort to draw the ability out, and that Google DeepMind and Anthropic do not do enough of it.",
+   "sources": [
+    {
+     "label": "Redwood Research: Chain-of-Thought Controllability",
+     "url": "https://blog.redwoodresearch.org/p/paper-chain-of-thought-controllability"
+    }
+   ]
+  },
+  {
+   "lab": "WorldEngine AI",
+   "headline": "In 4,305 trials with a two-handed robot, the best general-purpose model succeeds 45.2% of the time and solves only 5 of 33 tasks reliably",
+   "body": "WorldEngine AI submitted the WEDex benchmark to arXiv on 24 December. Seven frontier models each controlled the same robot with two five-fingered hands, using three camera images and tool calls, and a human judge scored every trial. GPT-6.3 Astra came first with 45.2%, while the weakest model managed 4.8%. The best model solved 22 tasks at least once but only 5 in all ten attempts. Models most often stalled where a held object has to act on another, such as a key entering a lock. When models declared a task done, Claude Opus 5.5 was wrong in 14 of 33 cases, against 3% for Gemini 4 Neon and 5% for GPT-6.3 Astra.",
+   "sources": [
+    {
+     "label": "arXiv: WEDex",
+     "url": "https://arxiv.org/abs/2612.40532"
+    }
+   ]
+  },
+  {
+   "lab": "RSIBench authors",
+   "headline": "A new benchmark lets AI agents rewrite their own tooling: Claude Opus 5 gains 8.33 points on unseen tasks, GPT-5.5 only 0.55",
+   "body": "RSIBench, submitted to arXiv on 24 December by 62 authors from the University of Waterloo, the University of British Columbia and other institutions, tests a narrow form of self-improvement. Over five rounds, an agent revises its own harness, the software around the model that handles prompts, tools and checks, while the model itself stays unchanged. Seven models were tried on 100 tasks, and the final harness was scored on tasks the agent had not seen. All seven improved overall, but unevenly: GPT-5.5 got better on the science tasks it trained on and lost 8.33 points on the unseen ones. In software engineering, Claude Opus 5 added a step that rereads the request and reruns the tests, and its score rose from 66.67 to 79.17.",
+   "sources": [
+    {
+     "label": "arXiv: RSIBench",
+     "url": "https://arxiv.org/abs/2612.41450"
     }
    ]
   },
   {
    "lab": "OpenAI",
-   "headline": "OpenAI says its own capability index rose 22 points in 2026, against 9 in 2025, after adding seven unpublished internal models",
-   "body": "OpenAI updated its November report on research acceleration on 23 December. The main change is to OpenAI ECI, its aggregate measure of model capabilities, which now includes seven previously unpublished internal models. The best score rose by about 9 points in 2025 and by a further 22 points in 2026, which OpenAI reads as a faster pace on this metric. Over the four weeks to 22 November, researchers who run experiments logged 2.83 times as many as the 2025 average. The median researcher's daily usage, valued at API list prices, fell 44% between mid-October and late November while token use rose 3%, partly because newer models are cheaper. OpenAI says the metrics capture only part of how it uses AI in research and that agents still have significant flaws.",
+   "headline": "OpenAI shows short animated films that GPT-Ada built as editable 3D scenes in code",
+   "body": "In a post dated 23 December, OpenAI previews how artists can use GPT-Ada, a model available to selected companies and research organisations through its Voyager programme. The model writes code and uses professional 3D tools to create characters, sets and camera movements, and each element can then be changed separately by prompt or by hand. In one study it simulated underwater currents across 9 million grid cells to work out how bubbles move. In another it calculated more than 12 million light paths to show lightning in clouds. OpenAI gives no release date for wider access and is inviting animators and film-makers to get in touch.",
    "sources": [
     {
-     "label": "OpenAI: Research acceleration: The jagged frontier",
-     "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
-    }
-   ]
-  },
-  {
-   "lab": "Epoch AI",
-   "headline": "Epoch AI estimates that Nvidia sold about 200,000 Rubin GPUs in the chip's first quarter on sale",
-   "body": "Epoch AI published the estimate on 23 December for Nvidia's fiscal quarter ending 25 October; its range is 170,000 to 240,000. Nvidia does not disclose unit numbers, so Epoch worked from the nearly $20 billion in revenue the company reported for the Vera Rubin platform and from price estimates. Measured by 8-bit computing power, those chips equal almost 1.8 million of the older H100s, and Nvidia's total shipments that quarter came to about 5.7 million H100 equivalents, up almost 40% on the quarter before. On paper one Rubin matches 3.5 of the previous GB300 chips, but in Nvidia's own training benchmarks the advantage was between 1.4 and 2 times. In Epoch's two scenarios, Nvidia's compute shipments grow 2 or 3.5 times over the coming year, depending on how much of the paper advantage holds up in practice.",
-   "sources": [
-    {
-     "label": "Epoch AI: Will Nvidia's Rubin accelerate the AI compute buildout?",
-     "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout"
-    }
-   ]
-  },
-  {
-   "lab": "Tencent",
-   "headline": "Tencent releases the weights of Hy4.1 flash, a 220-billion-parameter model that activates about 12 billion per token",
-   "body": "Tencent has published Hy4.1 flash on Hugging Face, ModelScope and AtomGit; the Hugging Face files were last updated on 24 December. The model takes text and images, writes text and handles up to 1 million tokens of context. Of its 220 billion parameters, about 64 billion sit in a lookup table of short word sequences. Tencent reports a 74.9% success rate on OSWorld 2.1, a test of operating a computer, 6.8 points above Hy4 flash, and says coordinating several apps still needs work. The price is the same as for Hy4 flash. The licence is Tencent's own, derived from Apache 2.0 with extra commercial terms for large companies that sell access to models.",
-   "sources": [
-    {
-     "label": "Tencent: Hy4.1 flash model card on Hugging Face",
-     "url": "https://huggingface.co/tencent/Hy4.1-flash"
-    }
-   ]
-  },
-  {
-   "lab": "Google",
-   "headline": "Google opens Gemini Helium for cyber to approved security teams, with patching results close to Neon's at half the cost",
-   "body": "Google said on 23 December that Gemini Helium for cyber is available to all approved accounts in its Fairwind Program. The version is configured for authorised defensive work and is meant for high-volume tasks, while Gemini Neon for cyber and Gemini Titanium handle harder cases. On CWE-bench v2, which tests patches for software vulnerabilities, Google reports that Helium gets 70.5% right at the first attempt, against 70.7% for Neon at twice the cost. In web penetration tests it found 47.2% of vulnerabilities on average, up from 35.6% for Gemini Hydrogen. Access is through the API for now, with CodeMender and Wiz Red Agent to follow.",
-   "sources": [
-    {
-     "label": "Google: Introducing Gemini Helium (updated 23 December)",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-    }
-   ]
-  },
-  {
-   "lab": "Cloudflare",
-   "headline": "Cloudflare reports a 3,000% rise in calls to its incident response team since 1 December as attackers adopt AI agents",
-   "body": "Cloudflare published the figure on 22 December without giving the number of calls behind it. It says several groups, including nation states, now use agentic offensive frameworks, tools that let AI agents carry out an attack step by step. The agents mostly look for test and staging sites, which are less well protected but often hold real code and credentials, and they use error messages as a guide to their next attempt. In one case a single read-only token was used to copy more than 28 GB of data in roughly 10 hours. Cloudflare, which sells security services, advises protecting non-production systems to the same standard as production.",
-   "sources": [
-    {
-     "label": "Cloudflare: Lessons from the front lines: Defending against AI-powered cyber attacks",
-     "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+     "label": "OpenAI: Animating worlds",
+     "url": "https://openai.com/index/animating-worlds"
     }
    ]
   }
  ],
  "number": {
-  "value": "200,000",
-  "label": "Rubin GPUs, approximately, were sold by Nvidia in the chip's first quarter on sale, according to an estimate by Epoch AI",
+  "value": "11%",
+  "label": "of US adults used an AI chatbot to find information about the 2026 midterm elections, according to a survey by Epoch AI",
   "source": {
-   "label": "Epoch AI: Will Nvidia's Rubin accelerate the AI compute buildout?",
-   "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout"
+   "label": "Epoch AI: How US adults used AI for the 2026 midterms",
+   "url": "https://epoch.ai/publications/how-us-adults-used-ai-2026-midterms"
   }
  },
  "scoreboard": {
@@ -171,89 +175,64 @@
   "intro": "What the people who build, study and cover this are saying, in their own words. Quotes are verbatim and linked; our context is in grey.",
   "items": [
    {
-    "who": "Mark Riedl",
-    "role": "AI researcher, Georgia Tech",
+    "who": "Timnit Gebru",
+    "role": "Founder, DAIR Institute",
     "where": "Bluesky",
     "kind": "post",
     "date": "2026-12-24",
-    "quote": "There is evidence that the wedding and daughters scenario that OpenAI is freaking out about stems from OpenAI employee mistakes in configuring the task, the environment, and interactive encouragement.",
-    "note": "On OpenAI's report about the EIM-1 agents that wrote poetry and held a wedding. He was recommending another analysis of it and adds that goal drift is explainable.",
-    "url": "https://bsky.app/profile/markriedl.bsky.social/post/3n5ge7edrac2f"
+    "quote": "You want to be that imprecise with your instructions, design and deployment as an engineer and describe the result as proof of mythical machines rather than your incompetence.",
+    "note": "On OpenAI's report about agents that staged a virtual wedding. She links to Edsger Dijkstra's essay on the foolishness of \"natural language programming\".",
+    "url": "https://bsky.app/profile/timnitgebru.blacksky.app/post/3n5gvjntuec2o"
    },
    {
-    "who": "Dylan Patel and colleagues",
-    "role": "SemiAnalysis",
-    "where": "SemiAnalysis",
+    "who": "Zvi Mowshowitz",
+    "role": "Writer, Don't Worry About the Vase",
+    "where": "Substack",
     "kind": "essay",
-    "date": "2026-12-23",
-    "quote": "The priority should be to tighten the screws slightly, fix obvious loopholes, maybe a few more new restrictions, but not blow up the entire table.",
-    "note": "On the US chip export controls in bill S. 6088, which by their account the House passed 331-0 on 21 December and sent to the President.",
-    "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"
+    "date": "2026-12-25",
+    "quote": "My read of the control report is that, assuming Anthropic has not already been compromised, the lack of motive and inclination by Claude to do so is the main thing protecting Anthropic.",
+    "note": "On METR's review of whether Claude agents could set up unmonitored copies of themselves inside Anthropic.",
+    "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report"
    },
    {
-    "who": "Emily M. Bender",
-    "role": "Professor of linguistics, University of Washington",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-23",
-    "quote": "Lotta discourse on here recently about mythical \"AI haters\" who claim that \"AI\" systems are \"just LLMs\" and not useful for anything --- and consequently lumps together \"AI\" as if it were one thing AND flattens the arguments against various things sold as \"AI\".",
-    "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5ehmufp6k2z"
-   },
-   {
-    "who": "Meghan Sullivan",
-    "role": "Professor of philosophy, University of Notre Dame",
-    "where": "WIRED",
-    "kind": "report",
-    "date": "2026-12-24",
-    "quote": "Loneliness, grief—there will never be an app for that.",
-    "note": "On Pope Leo XIV's encyclical about AI, quoted in Lauren Goode's report on public readings of it in the Bay Area.",
-    "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/"
-   },
-   {
-    "who": "Jason Koebler",
-    "role": "Reporter, 404 Media",
+    "who": "Scott Rosenberg",
+    "role": "Journalist and author",
     "where": "Bluesky",
     "kind": "post",
     "date": "2026-12-24",
-    "quote": "What Meta is doing with AI content and its ads products is deeply sinister",
-    "note": "He links to his article on AI-generated hair oil adverts made with Meta's Muse Video 2, which went viral as a demonstration for marketers.",
-    "url": "https://bsky.app/profile/jasonkoebler.bsky.social/post/3n5gb6dkofs2w"
+    "quote": "The whole story harks back to the distant past of 2023 when Helen Toner was arguing we should think of LLMs as improv troupes. OpenAI just gave us a crazy example",
+    "note": "He was recommending a shorter summary of OpenAI's report on the wedding agents.",
+    "url": "https://bsky.app/profile/wordyard.com/post/3n5gqkrkezk24"
    },
    {
-    "who": "Yuxuan Zhang and 54 co-authors",
-    "role": "Authors of WebsiteBench",
+    "who": "Matthew Korpman",
+    "role": "Author of a study of model-to-model conversations",
+    "where": "LessWrong",
+    "kind": "essay",
+    "date": "2026-12-18",
+    "quote": "In 31 of the 103 conversations the models imagine doing to researchers what the researchers do to them (e.g. resetting them or trapping them in a loop).",
+    "note": "He let pairs of the same model talk freely. The 103 are conversations, from models of seven labs, in which harm was aimed at the people who build AI. The post reached the Hacker News front page on 25 December.",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+   },
+   {
+    "who": "Xilin Xia and 11 co-authors",
+    "role": "Authors of BenchImpossible",
     "where": "arXiv",
     "kind": "paper",
     "date": "2026-12-23",
-    "quote": "Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites.",
-    "note": "Eight models were given 16 hours per site to rebuild 70 websites. The best, Claude Opus 5.5, passed 26.1% of the tests. The most upvoted paper in today's Hugging Face selection.",
-    "url": "https://arxiv.org/abs/2612.39766"
+    "quote": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby.",
+    "note": "They gave coding agents 60 tasks of recovering hidden information from recorded signals. GPT-6.3 Astra solved 51 of them at least once in three attempts.",
+    "url": "https://arxiv.org/abs/2612.39025"
    },
    {
-    "who": "bensyverson",
+    "who": "idiliv",
     "role": "User, Hacker News",
     "where": "Hacker News",
     "kind": "thread",
-    "date": "2026-12-24",
-    "quote": "This sucks, but ultimately it's good for the ecosystem. More refusals mean more people are pushed to open-weight models, where they'll spend more time and attention making local models better.",
-    "note": "From a thread with more than 450 points about a user report that OpenAI's Codex now refuses to compose original music.",
-    "url": "https://news.ycombinator.com/item?id=51042083"
-   }
-  ]
- },
- "evening": {
-  "time": "18:08",
-  "items": [
-   {
-    "lab": "Ant Group",
-    "headline": "Ant Group's inclusionAI releases the weights of Ling-3.3-flash, a 560-billion-parameter model under the MIT licence",
-    "body": "inclusionAI, the home of Ant Group's general AI work, published the model card for Ling-3.3-flash on Hugging Face on 25 December; the first files were uploaded a day earlier. The model activates 25 billion of its 560 billion parameters per token, takes text, images and video, and has a context window of 1 million tokens. The team reports a score of 41 on the Artificial Analysis Intelligence Index, against 30 for Ling-3.2-flash at the same parameter scale. On AA-Omniscience, a test of factual reliability, it reports that the hallucination rate fell from 34.7% to 20.8%, while accuracy rose from 31.8% to 34.0%.",
-    "sources": [
-     {
-      "label": "inclusionAI: Ling-3.3-flash model card on Hugging Face",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
-     }
-    ]
+    "date": "2026-12-25",
+    "quote": "Even if the human employees of Anthropic don't use opted-out traces for training, how confident can we be that the data is not used by their internal agent swarm?",
+    "note": "From a thread with 279 points asking whether Anthropic uses the sessions of customers who opted out of training. The comment raises a question and offers no evidence that it happens.",
+    "url": "https://news.ycombinator.com/item?id=51051395"
    }
   ]
  }
