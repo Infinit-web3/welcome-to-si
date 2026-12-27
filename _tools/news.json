@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T05:06:43Z",
+ "generated": "2026-12-27T17:06:47Z",
  "labs": [
   {
    "id": "anthropic",
@@ -103,6 +103,14 @@
     {
      "source": "deepmind",
      "source_name": "Google DeepMind",
+     "title": "Dedicated cryptanalysis safeguards for Gemini",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "date": "2026-12-27",
+     "summary": ""
+    },
+    {
+     "source": "deepmind",
+     "source_name": "Google DeepMind",
      "title": "Bringing real-time security oversight to AI agents",
      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
      "date": "2026-12-22",
@@ -129,14 +137,6 @@
      "source_name": "Google DeepMind",
      "title": "Lyria 4: Evolving music generation into co-production",
      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-     "date": "2026-12-15",
-     "summary": ""
-    },
-    {
-     "source": "deepmind",
-     "source_name": "Google DeepMind",
-     "title": "How Gemini 4 is helping scientists accelerate their research",
-     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
      "date": "2026-12-15",
      "summary": ""
     }

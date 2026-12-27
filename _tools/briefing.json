@@ -245,5 +245,40 @@
     "url": "https://news.ycombinator.com/item?id=51062875"
    }
   ]
+ },
+ "evening": {
+  "time": "18:09",
+  "items": [
+   {
+    "lab": "OpenAI",
+    "headline": "OpenAI posts manuscripts claiming the full Birch and Swinnerton-Dyer formula, a week after claiming the rank part of the conjecture",
+    "body": "OpenAI merged eight manuscripts, dated 25 December and produced by an unnamed internal model, into its public mathematics repository this morning. The 19 December set claimed that the rank of an elliptic curve over ℚ matches the behaviour of its L-function at 1, but left one number, the leading coefficient, undetermined in general. The new papers claim the exact value of that coefficient, for elliptic curves over ℚ and for all abelian varieties over number fields. OpenAI says the main formula has also been formalised in Lean, a language for computer-checked proofs; we have not checked that proof and the repository cites no outside review of it.",
+    "sources": [
+     {
+      "label": "OpenAI: math repository, December 25 update",
+      "url": "https://github.com/openai/math/blob/main/history.md#december-25-2026"
+     },
+     {
+      "label": "OpenAI: manuscript on abelian varieties over number fields",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf"
+     },
+     {
+      "label": "OpenAI: scope of the Lean formalisation",
+      "url": "https://github.com/openai/math/blob/main/lean/docs/387.md"
+     }
+    ]
+   },
+   {
+    "lab": "Google DeepMind",
+    "headline": "Google starts blocking Gemini from helping to break widely used cryptography",
+    "body": "Google DeepMind said on 27 December that it has begun rolling out safeguards on its latest Gemini models, currently Carbon and Neon. They are meant to stop the models being used to break widely used cryptographic schemes or weaken the mathematical assumptions behind them. Google will also update its Generative AI Prohibited Use Policy to make the ban more explicit. The post cites a 2 December advisory from the NSA, CISA and the Office of the National Cyber Director urging faster migration to post-quantum encryption. Google says defensive security work, teaching and mathematical proofs remain supported, and accepts that some legitimate requests may be refused.",
+    "sources": [
+     {
+      "label": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+     }
+    ]
+   }
+  ]
  }
 }
