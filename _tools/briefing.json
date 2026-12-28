@@ -1,84 +1,96 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
  "items": [
   {
-   "lab": "Harvard Medical School",
-   "headline": "Chatbots gave safe medical advice 96% of the time at first, but only 17% of conversations stayed safe once patients pushed back",
-   "body": "The study appeared in Science on 24 December. Researchers held 360 simulated conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7, based on 30 clinical scenarios with a clear guideline for minimally safe advice. The medical facts never changed; only the patient's objections did. After one round of stronger pushback 58% of conversations were still safe, and in every scenario that called for urgent or emergency care the models gave up their advice. Ten further models behaved similarly. The three main models have since been succeeded by newer versions, and the study covered only short exchanges.",
+   "lab": "National People's Congress, China",
+   "headline": "China's draft AI law goes to lawmakers for a first reading: 81 articles, with special rules for 'key AI'",
+   "body": "The draft was submitted to the Standing Committee of the National People's Congress on 28 December, at a session that runs until 31 December. Xinhua, the state news agency, calls it a foundational and comprehensive law for the field, in six chapters. It would sort AI into classes and tiers for regulation, set up a national coordination mechanism and create legal liability for those who neglect safety duties. Xinhua's summary does not define 'key AI' or give any penalties. This is a first reading, so nothing has been adopted yet.",
    "sources": [
     {
-     "label": "Harvard Medical School: AI chatbots abandon safe medical advice",
-     "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+     "label": "Xinhua: draft AI law submitted for first reading (in Chinese)",
+     "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html"
     },
     {
-     "label": "Science: the paper",
-     "url": "https://www.science.org/doi/10.1126/science.ael6556"
+     "label": "National People's Congress: agenda of the session (in Chinese)",
+     "url": "http://www.npc.gov.cn/c2/kgfb/202612/t20261221_459263.html"
     }
    ]
   },
   {
-   "lab": "Epoch AI",
-   "headline": "Open models that fit on a laptop reach the level of the best models about 11 months later, Epoch AI estimates",
-   "body": "The analysis, dated 22 December, covers open-weight models with fewer than 40 billion parameters, small enough for a MacBook Pro with 48 GB of memory. Since January 2024 they have matched the frontier on Epoch's capabilities index after 11.2 months on average, but the gap has widened from 6.3 months to 16.2 months. The current record holder is Meta's Muse Glimmer 1.5, released on 18 December with 30 billion parameters. Small models are roughly five to seven months behind in agentic coding and scientific reasoning, and about 28 months behind in recalling facts without internet access. If the trend holds, one would match Claude Fable 5 around the middle of 2027.",
+   "lab": "US Congress and the White House",
+   "headline": "Trump says he will not sign the AI chip export bill but will let it become law",
+   "body": "The Export Controls Modernization Act passed the House on 21 December, after the Senate. It requires a licence for every export of covered AI chips to China and other countries under a US arms embargo, bans general licences, and orders that applications to send the most powerful chips there be refused. Within 60 days of enactment the Commerce Department must also write rules for remote access to such chips, for example through cloud services. In a post on 27 December the President called the bill unnecessary and harmful to relations with China and to US farmers, but said he would allow it 'to move forward'.",
    "sources": [
     {
-     "label": "Epoch AI: Laptop-sized open models",
-     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+     "label": "S. 6088: text as passed by the Senate",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm"
+    },
+    {
+     "label": "House Select Committee on China, 21 December",
+     "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation"
+    },
+    {
+     "label": "Donald Trump on Truth Social, 27 December",
+     "url": "https://truthsocial.com/@realDonaldTrump/117860386332225859"
     }
    ]
   },
   {
-   "lab": "Epoch AI",
-   "headline": "Nvidia's AI chips took an estimated 6–9% of the world's EUV chip-printing capacity in 2026, up from about 1% in 2023",
-   "body": "EUV lithography machines, made only by the Dutch company ASML, print the finest features of advanced chips. Epoch AI estimates that Nvidia's AI chips needed about 13 million exposures, single passes of a wafer through such a machine, in 2026, against 0.7 million in 2023. About 60% of the increase came from the chips' high-bandwidth memory. Nvidia's use grew about 1.7 times this year and world capacity 1.25 times. The figures, published on 22 December, rest on chip sales estimates, and those from the second quarter of 2026 onwards depend partly or wholly on sales forecasts.",
+   "lab": "Singapore Police Force and Cyber Security Agency",
+   "headline": "Singapore says AI agent tools were used in its recent wave of data breaches, and names one of them, ARTEX",
+   "body": "In a joint advisory on 27 December the two agencies said attackers believed to be overseas used 'agentic offensive frameworks', software that connects AI models with hacking tools. Most such frameworks are designed for legitimate security testing. They can search for exposed systems, abuse leaked credentials, exploit flaws and extract data, against several organisations at once. The agencies say the attackers exploited basic weaknesses such as exposed credentials and misconfigured systems. Police have identified individuals who may be linked to some of the attacks and have asked foreign counterparts for help.",
    "sources": [
     {
-     "label": "Epoch AI: Nvidia's share of EUV capacity",
-     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+     "label": "Singapore Police Force and CSA: joint advisory",
+     "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex"
     }
    ]
   },
   {
-   "lab": "Moonshot AI",
-   "headline": "Moonshot releases Kimi K3.2 Flash, its first smaller model built for speed and low cost, and lists its habit of over-explaining",
-   "body": "The model came out on 22 December in the Kimi apps, Kimi Work and Kimi Code. It has a context window of 1 million tokens and accepts images and video. API access and open weights are promised for the coming weeks, at $0.30 per million input tokens and $1.20 per million output tokens. Moonshot says it trails its own K3.1 Pro on demanding tasks and other frontier models. The company also names three limitations: it over-explains, overthinks at the highest reasoning setting, and may explore files outside the scope of a task.",
+   "lab": "Singapore Police Force",
+   "headline": "Singapore charges Megaspeed over the transfer of 576 servers with Nvidia chips, valued at about $162 million",
+   "body": "Megaspeed International was charged in court on 28 December with two counts under Singapore's law on the proceeds of crime. Police allege that it conspired with another company, Aperia International, to illegally transfer the servers to a third, Superphi. Aperia was charged earlier this year with making false declarations when the servers were bought. Five people and seven companies have now been charged in the case, and the investigation continues. The charges have not been tested in court.",
    "sources": [
     {
-     "label": "Moonshot AI: Kimi K3.2 Flash",
-     "url": "https://www.kimi.com/blog/kimi-k3-2-flash"
+     "label": "Singapore Police Force: Megaspeed charged",
+     "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
     }
    ]
   },
   {
-   "lab": "3DGameAgentBench authors",
-   "headline": "Coding agents can satisfy the latest request and still miss earlier ones: 25 of 53 game builds that passed every final test failed an older one",
-   "body": "The benchmark, submitted to arXiv on 24 December by 93 authors, follows 65 browser-based 3D games through 529 successive user requests. It checks whether a coding agent delivers the newest change and also keeps earlier requirements that still apply. Of 1,525 finished builds, 53 passed every test of the final request, and 25 of those failed at least one earlier test. GPT-6.3 Astra leads the 25 configurations with 68.27%, just ahead of GPT-6.2 Astra with 67.75%, a gap the authors say depends on the choice of games. In replays of 20 failed tests, none was confirmed as a feature that had worked and later broke.",
+   "lab": "Ministry of Electronics and IT, India",
+   "headline": "India asks whether it needs an AI law, and who is responsible when an AI agent makes a payment or gives consent",
+   "body": "The consultation paper, dated 24 December, puts 26 questions to industry, researchers and the public. It leaves open whether India should enforce existing laws, amend them, regulate sector by sector or pass a comprehensive AI law. For agents, it suggests verifiable identity, permissions that can be revoked, action logs and human approval for certain steps. It also asks whether frontier models should face mandatory safety evaluations before release. The paper gives 15 January 2027 as the deadline for comments, while the government's consultation page says 31 January.",
    "sources": [
     {
-     "label": "arXiv: 3DGameAgentBench",
-     "url": "https://arxiv.org/abs/2612.41291"
+     "label": "MeitY: consultation paper (PDF)",
+     "url": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf"
+    },
+    {
+     "label": "MyGov: consultation page",
+     "url": "https://innovateindia.mygov.in/ai-consultation/"
     }
    ]
   },
   {
-   "lab": "WAM vs VLA authors",
-   "headline": "Robots trained to predict video beat those built on a vision-language model in 62 of 114 simulated tasks, with 20 ties",
-   "body": "The paper, submitted to arXiv on 24 December, compares two ways of building robot control models. One starts from a model that understands images and text, the other from a model that generates video. Both got the same robot demonstrations, training schedule and design for the part that produces movements. On four real-world tasks the video-based robot completed 78% of standard trials against 72%, and 40% against 26.67% when distracting objects were added. The advantage came from learning to predict future frames during training: without it, the video-based version trailed in all six settings tested.",
+   "lab": "State in Plain Words authors",
+   "headline": "When AI agents hand work to each other, one handover note in six changes the status of a claim",
+   "body": "The paper, submitted to arXiv on 24 December, tested handover notes on 360 tasks from six public collections. In 16.8% of single handovers a claim shifted without justification: a requirement became a suggestion, for example, or an open question a conclusion. Even when every topic asked about could be recovered from the note, the agents reading it reversed 32.7% of the decisions they had made with the full record. Not all of that was harmful: of 117 reversals, 60 corrected an error and 43 introduced one. The agents' choices were recorded but not carried out.",
    "sources": [
     {
-     "label": "arXiv: WAM Beats VLA on Most Tasks",
-     "url": "https://arxiv.org/abs/2612.41454"
+     "label": "arXiv: State in Plain Words",
+     "url": "https://arxiv.org/abs/2612.40097"
     }
    ]
   }
  ],
  "number": {
-  "value": "17%",
-  "label": "of simulated patient conversations with three leading chatbots stayed within safe medical guidelines after repeated pushback, down from 96% at the first answer",
+  "value": "576 servers",
+  "label": "with Nvidia chips, valued at about $162 million, are at the centre of the charges Singapore brought against Megaspeed on 28 December",
   "source": {
-   "label": "Harvard Medical School",
-   "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+   "label": "Singapore Police Force",
+   "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
   }
  },
  "scoreboard": {
@@ -175,109 +187,74 @@
   "intro": "What the people who build, study and cover this are saying, in their own words. Quotes are verbatim and linked; our context is in grey.",
   "items": [
    {
-    "who": "Pranav Rajpurkar",
-    "role": "Associate professor of biomedical informatics, Harvard Medical School",
-    "where": "Harvard Medical School",
-    "kind": "report",
-    "date": "2026-12-24",
-    "quote": "A model's first answer shows what it knows. Its sixth shows how it behaves.",
-    "note": "Senior author of the Science study on chatbots that drop safe medical advice when patients object.",
-    "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+    "who": "Satya Nadella",
+    "role": "Chief executive, Microsoft",
+    "where": "X, via Windows Central",
+    "kind": "essay",
+    "date": "2026-12-27",
+    "quote": "While often the scaling laws feel like they're handing us superpowers, I sometimes catch myself wondering whether any of this will actually leave people better off.",
+    "note": "From an article Nadella published on X, as quoted by Windows Central. It compares the present with the Renaissance and argues that AI should improve the lives of people alive now.",
+    "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off"
    },
    {
-    "who": "Abeba Birhane",
+    "who": "Zvi Mowshowitz",
+    "role": "Writer, Don't Worry About the Vase",
+    "where": "Substack",
+    "kind": "essay",
+    "date": "2026-12-27",
+    "quote": "As I said last time, if one employee can violate the safety case in this way, the safety case is no good.",
+    "note": "On OpenAI's report that an employee gave an experimental model partial internet access without the required approvals. Mowshowitz otherwise praises how OpenAI responded.",
+    "url": "https://thezvi.substack.com/p/ode-to-a-wedding"
+   },
+   {
+    "who": "Alex Hanna",
     "role": "AI researcher",
     "where": "Bluesky",
     "kind": "post",
-    "date": "2026-12-26",
-    "quote": "I am old enough to remember when spotting one or two \"hallucinated\" references would provoke deep discussions about the integrity of science as a guardian of credible knowledge. now hallucinated references are normalised.",
-    "note": "On references invented by generative AI turning up in academic papers.",
-    "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n5lribluck2u"
+    "date": "2026-12-28",
+    "quote": "The \"AGI -> mass death\" stories are all like this. Incredibly handwavy.",
+    "note": "Hanna was commenting on another user's post. AGI stands for artificial general intelligence.",
+    "url": "https://bsky.app/profile/alexhanna.bsky.social/post/3n5oumh6sl225"
    },
    {
-    "who": "Joshua Gans",
-    "role": "Economist",
-    "where": "Substack",
+    "who": "Bernhard Schölkopf",
+    "role": "Director, Max Planck Institute for Intelligent Systems",
+    "where": "Royal Society",
     "kind": "essay",
-    "date": "2026-12-23",
-    "quote": "In terms of reducing the time from idea generation to publication, AI hasn’t moved the needle to date.",
-    "note": "From an account of two years of writing economic theory papers with AI. Gans adds that newer models have made the work far more enjoyable and calls the evidence incomplete.",
-    "url": "https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating"
+    "date": "2026-12-02",
+    "quote": "Safer agents, independently and transparently verified, turned out to be cheaper to insure.",
+    "note": "From an imagined look back from 2050, in which AI agents carry passports, need insurance and pay tax. The essay reached Hacker News last night.",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
    },
    {
-    "who": "Daniel Balsam",
-    "role": "Co-founder and CTO, Goodfire",
-    "where": "Latent Space",
-    "kind": "talk",
-    "date": "2026-12-26",
-    "quote": "Models actually know when they’re cheating.",
-    "note": "Goodfire reads models' internal activations. When its probe flagged a moment in a Kimi K3 run, 28.6% of replays from there led to an attempted hack, against 1.1% from matched controls.",
-    "url": "https://latent.space/p/goodfire-2/"
-   },
-   {
-    "who": "Buck Shlegeris",
-    "role": "Redwood Research",
-    "where": "Redwood Research blog",
-    "kind": "essay",
-    "date": "2026-12-23",
-    "quote": "The situation seems crazy and chaotic, with humans understanding an increasingly small fraction of what happens.",
-    "note": "On METR's description of how AI agents are used inside Anthropic.",
-    "url": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment"
-   },
-   {
-    "who": "Kate O'Flaherty",
-    "role": "Journalist",
-    "where": "WIRED",
+    "who": "Lauren Feiner",
+    "role": "Senior policy reporter",
+    "where": "The Verge",
     "kind": "report",
-    "date": "2026-12-26",
-    "quote": "In total, Apple addressed 798 iOS vulnerabilities in 2026, compared to 356 in 2025.",
-    "note": "From a piece on how AI tools that find software flaws are leading to more frequent phone updates.",
-    "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+    "date": "2026-12-08",
+    "quote": "Data centers are a physical reminder of the rapid proliferation of AI that even its creators warn will take our jobs or even end humanity.",
+    "note": "From a review of the year's local protests against data centres and Flock surveillance cameras, which The Verge shared again on 27 December.",
+    "url": "https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council"
    },
    {
-    "who": "bastawhiz",
+    "who": "Ethan Mollick",
+    "role": "Professor, Wharton School",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-28",
+    "quote": "So what is the term for the moment where, due to some combination of context windows, local attractors, & AI ability you end up looping infinitely where asking the model to fix A breaks B and asking the model to fix B breaks A?",
+    "note": "Mollick adds that this is rarer than it used to be, but still happens from time to time.",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5ov3lltrk2m"
+   },
+   {
+    "who": "pixelready",
     "role": "User, Hacker News",
     "where": "Hacker News",
     "kind": "thread",
-    "date": "2026-12-26",
-    "quote": "I'm unconvinced that combining pseudo-trustworthy benchmark scores into one meta score makes them more trustworthy, and IMO it seems like it would magnify the problems instead of minimizing them.",
-    "note": "From a thread with about 890 points on Epoch AI's estimate that laptop-sized models trail the frontier by 11 months.",
-    "url": "https://news.ycombinator.com/item?id=51062875"
-   }
-  ]
- },
- "evening": {
-  "time": "18:09",
-  "items": [
-   {
-    "lab": "OpenAI",
-    "headline": "OpenAI posts manuscripts claiming the full Birch and Swinnerton-Dyer formula, a week after claiming the rank part of the conjecture",
-    "body": "OpenAI merged eight manuscripts, dated 25 December and produced by an unnamed internal model, into its public mathematics repository this morning. The 19 December set claimed that the rank of an elliptic curve over ℚ matches the behaviour of its L-function at 1, but left one number, the leading coefficient, undetermined in general. The new papers claim the exact value of that coefficient, for elliptic curves over ℚ and for all abelian varieties over number fields. OpenAI says the main formula has also been formalised in Lean, a language for computer-checked proofs; we have not checked that proof and the repository cites no outside review of it.",
-    "sources": [
-     {
-      "label": "OpenAI: math repository, December 25 update",
-      "url": "https://github.com/openai/math/blob/main/history.md#december-25-2026"
-     },
-     {
-      "label": "OpenAI: manuscript on abelian varieties over number fields",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf"
-     },
-     {
-      "label": "OpenAI: scope of the Lean formalisation",
-      "url": "https://github.com/openai/math/blob/main/lean/docs/387.md"
-     }
-    ]
-   },
-   {
-    "lab": "Google DeepMind",
-    "headline": "Google starts blocking Gemini from helping to break widely used cryptography",
-    "body": "Google DeepMind said on 27 December that it has begun rolling out safeguards on its latest Gemini models, currently Carbon and Neon. They are meant to stop the models being used to break widely used cryptographic schemes or weaken the mathematical assumptions behind them. Google will also update its Generative AI Prohibited Use Policy to make the ban more explicit. The post cites a 2 December advisory from the NSA, CISA and the Office of the National Cyber Director urging faster migration to post-quantum encryption. Google says defensive security work, teaching and mathematical proofs remain supported, and accepts that some legitimate requests may be refused.",
-    "sources": [
-     {
-      "label": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-     }
-    ]
+    "date": "2026-12-27",
+    "quote": "It’s really annoying how people are running with this phrase “lost my job to AI” when what they really mean is “lost my job to a boss who wanted to goose the quarterly numbers with a layoff, and papered over it with the promise of future AI productivity that may or may not materialize.”",
+    "note": "From a thread with about 540 points on 'gyurareru', a verb for being overtaken by AI that the Japanese dictionary publisher Sanseidō chose as its word of the year.",
+    "url": "https://news.ycombinator.com/item?id=51072023"
    }
   ]
  }
