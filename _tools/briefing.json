@@ -257,5 +257,21 @@
     "url": "https://news.ycombinator.com/item?id=51080837"
    }
   ]
+ },
+ "evening": {
+  "time": "18:09",
+  "items": [
+   {
+    "lab": "Google",
+    "headline": "Google says an attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon",
+    "body": "The intrusion took place on 24 and 25 December in a standalone cloud testing environment that hosted Gemini models. Google says the attacker exploited a vulnerability involving an employee credential, and that access to the environment has since been blocked. It reports no signs of model tampering, insider involvement or unauthorised access to customer, user or training data, and no indication that other models, including unreleased ones, were accessed. Google is working with law enforcement to identify the attacker.",
+    "sources": [
+     {
+      "label": "Google: Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+     }
+    ]
+   }
+  ]
  }
 }
