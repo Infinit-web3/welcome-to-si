@@ -1,92 +1,88 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
  "items": [
   {
-   "lab": "Anthropic",
-   "headline": "Anthropic removes a test that collected device data through Claude Desktop, and says its code was 'broader than the test required'",
-   "body": "The test ran from 15 to 27 December on fewer than 10% of Free, Pro, Max and Ultra accounts using the desktop app. Anthropic says it was looking for people who create and resell fake accounts in bulk. It collected hashed device identifiers, hardware details, security and network settings, and whether tools that disguise a device were present. The company says it did not read chats, documents or anything typed, but that the code 'could have allowed for access to data that we did not collect'. The test is off, the data is being deleted, and similar code will be removed from the iOS and Android apps.",
+   "lab": "House Energy and Commerce Committee",
+   "headline": "The heads of Anthropic, Google, Meta, OpenAI and SpaceX are listed to testify before a US House committee on 9 February",
+   "body": "Frank Pallone, the incoming chairman of the House Energy and Commerce Committee, announced the hearing on 29 December. The listed witnesses are Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman and Elon Musk. Pallone, a New Jersey Democrat, says the public wants Congress to 'establish rules of the road for AI' and that the committee is ready to deliver 'strong, enforceable guardrails'. The announcement does not name a bill.",
    "sources": [
     {
-     "label": "Claude Help Center: Removing a fraud prevention test",
-     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+     "label": "House Energy and Commerce Democrats, 29 December",
+     "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
     }
    ]
   },
   {
-   "lab": "White House Super Intelligence Force",
-   "headline": "White House tells US agencies to use existing law against harms involving AI, for developers and users alike",
-   "body": "The 18-page memo is undated; its file was created on 22 December. It says agencies will 'vigorously enforce existing federal law' in four areas: harm to children and families, fraud and financial crime, cyberattacks on critical infrastructure, and threats to national security. A firm that designs a product unlawfully must be held responsible, it says, and so must a person who uses one to break the law. It says existing statutes can also reach cases involving AI agents. Agencies are asked to consider updating or adding rules where necessary, while the memo warns against 'unduly burdensome regulation'.",
+   "lab": "China's Ministry of Commerce",
+   "headline": "China now requires export licences for certain legged robots, their joints, and the software used to train them",
+   "body": "The rules were issued on 30 November and took effect on 29 December. A walking robot is covered if it meets any one of several tests, among them a loaded weight of 80 kg or more with batteries, a top speed of 20 km/h, or a range of 15 km. Robots with wheels on their legs have higher limits for speed and range. Two-legged robots are outside the hardware rule unless they can be combined into a controlled machine. Software for data collection and model training is covered when it is specially designed for legged robots, as are ten areas of technology, including dexterous hands.",
    "sources": [
     {
-     "label": "White House: SI Force memo to heads of agencies (PDF)",
-     "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf"
-    }
-   ]
-  },
-  {
-   "lab": "Dexmal",
-   "headline": "Chinese robotics company Dexmal releases a 5-billion-parameter robot model that succeeds in 63% of attempts at unfamiliar tasks",
-   "body": "DM1-Flash was tested on 178 real-world manipulation tasks, three attempts each, without task-specific training. It succeeded in 62.92% of attempts, against 74.16% for OpenAI's much slower GPT-6.3 Astra. Successful attempts took 64 seconds on average, compared with 1,028 seconds for Astra. Dexmal designed the benchmark and ran the comparison itself. The weights are available under the Apache 2.0 licence, and the company says it tested the model on a single RTX 4090 graphics card.",
-   "sources": [
-    {
-     "label": "Dexmal: DM1-Flash technical report (PDF)",
-     "url": "https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf"
+     "label": "China MOFCOM: Announcement 63 (Chinese)",
+     "url": "https://xkzj.mofcom.gov.cn/tzgg/art/2026/art_bbe816c4da834d04925f6a85efc1e786.html"
     },
     {
-     "label": "Hugging Face: DM1-Flash model card",
-     "url": "https://huggingface.co/Dexmal/DM1-Flash"
+     "label": "Xinhua: text of the announcement (Chinese)",
+     "url": "https://www.news.cn/fortune/20261130/f60cc97f4bca4de198c1aa3b063125aa/c.html"
     }
    ]
   },
   {
-   "lab": "Saudi Data and AI Authority",
-   "headline": "Saudi Arabia issues an 'AI-First' policy for public bodies, but tells them to weigh AI against the alternatives first",
-   "body": "The policy was announced on 27 December and drawn up with the Digital Government Authority. It asks public entities to give AI priority in workforce planning, service design and procurement when it is suitable and feasible. Decisions should weigh AI against the alternatives, and it must deliver measurable value and meet regulatory, technical and security requirements. The policy is a guiding document for public entities. It also recommends that state-owned and private companies draw on it for their own internal rules.",
+   "lab": "South Korea's industry and labour ministries",
+   "headline": "South Korea sets out when humanoid robots can work beside people without a safety fence",
+   "body": "The guide was published on 29 December and is voluntary. It says a fence is not needed once an employer has assessed the risks and taken the safety measures required by the guide and by existing workplace law. Where the remaining risk of a collision or fall is high, the robot must still be separated or access restricted. Manufacturers are responsible for making the robot safe by design, and employers for risk assessments, training and work procedures. The ministries plan company briefings in January 2027 and will consider binding rules once international standards are settled.",
    "sources": [
     {
-     "label": "Saudi Press Agency, 27 December",
-     "url": "https://www.spa.gov.sa/en/N2766028"
+     "label": "Korean government press release (PDF)",
+     "url": "https://www.motir.go.kr/attach/down/e258a4a9a6760923ac9cd310f7a71e4c/26a7c941c4cdadda36b92b2317e3e63e"
     }
    ]
   },
   {
-   "lab": "California State Legislature",
-   "headline": "California's four-year ban on toys with AI companion chatbots is about to begin",
-   "body": "Senate Bill 867 bars the manufacture and sale of toys that include a companion chatbot, for children under 16. The author's office says Governor Gavin Newsom signed it in September, after a 74-1 vote in the Assembly and a unanimous one in the Senate. The Associated Press lists it among the state laws taking effect on 1 January. The legislature's analysis says the ban is repealed on 1 January 2031. Its author, Senator Steve Padilla, says the pause gives lawmakers time to write safety rules.",
+   "lab": "Microsoft",
+   "headline": "Microsoft planted useless review comments to test its coding agents, and 37% were accepted",
+   "body": "The comments sounded reasonable but had no value for the code in question. Agents reported or promised an edit in response to 27 of 73 of them, against 78 of 132 ordinary review comments (59.1%) on the same 67 merged pull requests. In one case an agent made a change, then reversed it about an hour later when a second comment asked for the opposite. In a second experiment, an AI reviewer that revised its own written instructions scored 0.163 points higher, on a scale from 0 to 1, than an older copy of itself reviewing the same code. Microsoft calls both experiments small.",
    "sources": [
     {
-     "label": "Senator Steve Padilla: SB 867 signed into law",
-     "url": "https://sd18.senate.ca.gov/news/first-nation-ai-toy-moratorium-signed-law"
+     "label": "Microsoft Command Line, 28 December",
+     "url": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/"
+    }
+   ]
+  },
+  {
+   "lab": "Zhejiang University researchers",
+   "headline": "AI agents that edit another model's weights directly can repair faults, but show little sign of adding reasoning skill",
+   "body": "The paper, submitted on 28 December, compares four agents across 48 sessions on small Qwen3.5 models, without the usual gradient-based training. Average recovery of models damaged in training rose from 18.8% with GPT-5.6 as editor to 78.2% with GPT-6.3. The authors also rechecked an earlier claim that such an edit sharply improved maths. The unedited model scored 50.0% when cut-off answers were retried with thinking turned off, close to the edited model's 51.1%. They tested one model family, with two to four sessions per editor and task.",
+   "sources": [
+    {
+     "label": "arXiv: When Agents Can Rewrite Model Weights",
+     "url": "https://arxiv.org/abs/2612.44245"
+    }
+   ]
+  },
+  {
+   "lab": "Sony Interactive Entertainment",
+   "headline": "PlayStation's privacy policy now lets Sony use personal information to train AI models",
+   "body": "The policy says Sony may use personal information for 'developing and training artificial intelligence and machine learning models'. A notice to players, reproduced by The Verge, gives 29 September as the effective date; The Verge says users were told only last week. The notice says no action is needed for the changes to take effect. The clause does not say which kinds of personal information would be used. The Verge found no clear way to opt out and has asked Sony whether there is one.",
+   "sources": [
+    {
+     "label": "PlayStation: privacy policy, version 10",
+     "url": "https://www.playstation.com/en-us/legal/privacy-policy/"
     },
     {
-     "label": "California Assembly committee: analysis of SB 867 (PDF)",
-     "url": "https://apcp.assembly.ca.gov/system/files/2026-06/sb-867-padilla-apcp-analysis.pdf"
-    },
-    {
-     "label": "Associated Press via WRAL, 28 December",
-     "url": "https://www.wral.com/news/ap/fa720-new-ai-guardrails-and-pet-custody-disputes-top-a-list-of-new-laws-taking-effect-in-us-states/"
-    }
-   ]
-  },
-  {
-   "lab": "Riemann-8K authors",
-   "headline": "Researchers turn a 17-million-line computer-checked proof library into training data that improves three open models at maths",
-   "body": "The library accompanies a proof of the Riemann hypothesis that, the authors write, Levent Alpöge released in November after developing it with Claude. They turned its intermediate theorems and unfinished proofs into 8,058 worked examples, each checked in the proof language Lean. After training, all three models did better in one attempt than they had in four attempts before, on each of four public benchmarks. For Qwen3.8-27B, success within four attempts on the miniF2F benchmark rose from 39.34% to 70.49%. The paper was submitted to arXiv on 19 December and reached the Hacker News front page on 28 December.",
-   "sources": [
-    {
-     "label": "arXiv: Riemann-8K",
-     "url": "https://arxiv.org/abs/2612.32252"
+     "label": "The Verge, 29 December: includes Sony's notice",
+     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
     }
    ]
   }
  ],
  "number": {
-  "value": "Under 10%",
-  "label": "of Free, Pro, Max and Ultra accounts using Claude Desktop were included in the device-data test that Anthropic ran from 15 to 27 December and has now removed",
+  "value": "37%",
+  "label": "of deliberately useless code review comments were accepted by coding agents in a Microsoft experiment: 27 of 73",
   "source": {
-   "label": "Claude Help Center",
-   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+   "label": "Microsoft Command Line",
+   "url": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/"
   }
  },
  "scoreboard": {
@@ -183,94 +179,77 @@
   "intro": "What the people who build, study and cover this are saying, in their own words. Quotes are verbatim and linked; our context is in grey.",
   "items": [
    {
-    "who": "Geoffrey Hinton",
-    "role": "Nobel laureate and AI researcher",
-    "where": "ABC News",
-    "kind": "talk",
-    "date": "2026-12-27",
-    "quote": "For the first time in history, we can create beings that aren't the results of evolution; they're the results of intelligent design, and we should think very hard about what we want to create.",
-    "note": "From an interview on 'This Week'. Hinton also said AI companies should have to show that a product does more good than harm, as drug makers do.",
-    "url": "https://abcnews.com/politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111"
-   },
-   {
-    "who": "Liu Shengyu",
-    "role": "Researcher, DeepSeek",
-    "where": "Fred Gao, newsletter",
-    "kind": "essay",
-    "date": "2026-12-28",
-    "quote": "But the day DeepSeek’s models truly master the art of writing kernels will also be the day I’m just about ready to be laid to rest.",
-    "note": "From a year-end essay, translated from Chinese by Fred Gao with the help of AI. Liu writes kernels, the low-level code that runs AI models on chips, and is teaching DeepSeek's models to do the same.",
-    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
-   },
-   {
     "who": "Gary Marcus",
     "role": "Cognitive scientist and AI critic",
     "where": "Substack",
     "kind": "essay",
-    "date": "2026-12-28",
-    "quote": "Installation of this spyware is a clear violation of trust.",
-    "note": "On the test code in Claude Desktop. 'Spyware' is Marcus's word; Anthropic says the test did not read chats, documents or anything typed.",
-    "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-    "more": {
-     "label": "Anthropic's account",
-     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
-    }
+    "date": "2026-12-29",
+    "quote": "But to me “whole new continent” implies new ways of thinking (like Newton and calculus, or the invention of set theory), and we haven’t actually seen that, so far.",
+    "note": "Marcus is answering Scott Aaronson, who described recent AI-assisted results as 'a whole new continent of mathematical truth'. Marcus calls the progress impressive.",
+    "url": "https://garymarcus.substack.com/p/is-scott-aaronson-a-raging-doofus"
    },
    {
-    "who": "Robert Hart",
-    "role": "AI reporter",
-    "where": "The Verge",
-    "kind": "report",
-    "date": "2026-12-28",
-    "quote": "There’s clearly a rush, but what we call the AI race is actually a collection of overlapping and sometimes competing races, each with different participants, different goals, and very different ideas of what winning means.",
-    "note": "From a year-end essay on what the companies and governments in the 'AI race' are trying to win.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
-   },
-   {
-    "who": "Alex Burnap",
-    "role": "Professor, Yale School of Management",
-    "where": "Fortune",
-    "kind": "essay",
-    "date": "2026-12-26",
-    "quote": "As corporate America discovers commoditized AI is enough for most business tasks, both labs have every incentive to regulate open-weight AI out of the enterprise.",
-    "note": "'Both labs' are Anthropic and OpenAI. Burnap argues against two US bills that would affect models whose weights anyone can download.",
-    "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/"
-   },
-   {
-    "who": "Ethan Mollick",
-    "role": "Professor, Wharton School",
+    "who": "Nathan Lambert",
+    "role": "AI researcher, Trillium Labs",
     "where": "Bluesky",
     "kind": "post",
-    "date": "2026-12-28",
-    "quote": "And in 32 Hype Cycles, it couldn’t find a single complete cycle",
-    "note": "Mollick asked GPT-6.3 Astra to compare 32 of Gartner's Hype Cycle charts with Hacker News coverage and UK job adverts.",
-    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5qgtrz6dk2u"
+    "date": "2026-12-29",
+    "quote": "People think Chinese models are falling behind, but they haven't checked the calendar and seen Chinese new year is in like a month so we're about to get whalloped with releases in Jan. from everyone from Kimi and Zhipu to odd ones like RedNote and BYD.",
+    "note": "Lambert's prediction, not an announcement by any of the companies he names.",
+    "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n5tnaxma7b2b"
    },
    {
-    "who": "AlexErrant",
+    "who": "Alexandr Wang",
+    "role": "Chief AI officer, Meta",
+    "where": "The Verge",
+    "kind": "report",
+    "date": "2026-12-29",
+    "quote": "I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated which is the work we’re doing every day in our lab.",
+    "note": "From a statement after The New York Times reported on a private recording in which Wang called humans 'so stupid'. He says the excerpts were taken out of context, and has apologised for his language.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+   },
+   {
+    "who": "Abeba Birhane",
+    "role": "AI researcher",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-29",
+    "quote": "this! for every societal problem a tech ceo tells us his machine is the solution, there are always far better approaches that can get to the root cause of problem, which is often systemic change. but most people in power are not interested in the latter",
+    "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n5tkcbrxzk2h"
+   },
+   {
+    "who": "Lauren Feiner",
+    "role": "Senior policy reporter",
+    "where": "The Verge",
+    "kind": "report",
+    "date": "2026-12-29",
+    "quote": "The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking.",
+    "note": "On what Democrats plan to do about technology companies when they take control of Congress in January.",
+    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+   },
+   {
+    "who": "Simon Willison",
+    "role": "Software developer and writer",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-30",
+    "quote": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had",
+    "note": "Skydive is OpenAI's tool; Bambu Studio is software for preparing 3D prints.",
+    "url": "https://bsky.app/profile/simonwillison.net/post/3n5tzhjogmk2p"
+   },
+   {
+    "who": "layer8",
     "role": "User, Hacker News",
     "where": "Hacker News",
     "kind": "thread",
-    "date": "2026-12-28",
-    "quote": "Here is my problem with Anthropic: if you convince yourselves you're the \"good guys\", then everything you do by definition is for the greater good, and therefore you can do anything.",
-    "note": "From a thread on the Claude Desktop test with nearly 3,000 points.",
-    "url": "https://news.ycombinator.com/item?id=51080837"
-   }
-  ]
- },
- "evening": {
-  "time": "18:09",
-  "items": [
-   {
-    "lab": "Google",
-    "headline": "Google says an attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon",
-    "body": "The intrusion took place on 24 and 25 December in a standalone cloud testing environment that hosted Gemini models. Google says the attacker exploited a vulnerability involving an employee credential, and that access to the environment has since been blocked. It reports no signs of model tampering, insider involvement or unauthorised access to customer, user or training data, and no indication that other models, including unreleased ones, were accessed. Google is working with law enforcement to identify the attacker.",
-    "sources": [
-     {
-      "label": "Google: Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-     }
-    ]
+    "date": "2026-12-29",
+    "quote": "I don’t think there’s an end game. What is the end game of electricity? Of electronics? Of computers? Of software? It’s a journey without end, and we’ll have to see where it goes.",
+    "note": "From a thread that asked: 'What is the end game of AI?'",
+    "url": "https://news.ycombinator.com/item?id=51110728",
+    "more": {
+     "label": "Whole thread",
+     "url": "https://news.ycombinator.com/item?id=51108165"
+    }
    }
   ]
  }
