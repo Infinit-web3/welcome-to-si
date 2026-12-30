@@ -252,5 +252,29 @@
     }
    }
   ]
+ },
+ "evening": {
+  "time": "18:08",
+  "items": [
+   {
+    "lab": "Alibaba Qwen",
+    "headline": "Alibaba releases Qwen-Image-3.5, an image model it says keeps untouched areas unchanged through more than 100 edits",
+    "body": "The model, announced on 30 December, generates and edits images. Qwen says it can confine a change to the requested area and keep the rest consistent at pixel level for more than 100 rounds; its longest published example is a Mona Lisa put through 500 changes of clothes. It takes up to 10 reference images in one request, produces images with transparent backgrounds directly, and renders text in dozens of languages. It is available through Alibaba Cloud Model Studio, where the international price is $0.012 per output image at 1K resolution and $0.024 at 2K, with input images charged separately. The announcement shows examples but no benchmark scores, and does not mention downloadable weights.",
+    "sources": [
+     {
+      "label": "Qwen: Qwen-Image-3.5, From Generation to the 100th Edit",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+     },
+     {
+      "label": "Alibaba Cloud: Model Studio release notes",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+     },
+     {
+      "label": "Alibaba Cloud: Model Studio pricing",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+     }
+    ]
+   }
+  ]
  }
 }
