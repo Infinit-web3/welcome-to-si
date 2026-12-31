@@ -1,93 +1,97 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
  "items": [
   {
-   "lab": "House Energy and Commerce Committee",
-   "headline": "The heads of Anthropic, Google, Meta, OpenAI and SpaceX are listed to testify before a US House committee on 9 February",
-   "body": "Frank Pallone, the incoming chairman of the House Energy and Commerce Committee, announced the hearing on 29 December. The listed witnesses are Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman and Elon Musk. Pallone, a New Jersey Democrat, says the public wants Congress to 'establish rules of the road for AI' and that the committee is ready to deliver 'strong, enforceable guardrails'. The announcement does not name a bill.",
+   "lab": "US security agencies and NIST",
+   "headline": "US names the encryption most exposed to recent AI-lab discoveries, and NIST sets an end date for P-256 and Ed25519",
+   "body": "Five US bodies, including the NSA, CISA and NIST, published the list on 30 December, four weeks after a first warning. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography are 'the most vulnerable and should be mitigated immediately'. Elliptic curves such as P-256 and Ed25519 should be replaced quickly. NIST now lists curves smaller than 384 bits as deprecated and will disallow them after 31 December 2027, with exceptions for verifying signatures and handling information that is already protected. RSA and larger curves are deprecated after 2028. The agencies say their assessment has not changed since 2 December, and NIST says it remains confident in its post-quantum standards.",
    "sources": [
     {
-     "label": "House Energy and Commerce Democrats, 29 December",
-     "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
-    }
-   ]
-  },
-  {
-   "lab": "China's Ministry of Commerce",
-   "headline": "China now requires export licences for certain legged robots, their joints, and the software used to train them",
-   "body": "The rules were issued on 30 November and took effect on 29 December. A walking robot is covered if it meets any one of several tests, among them a loaded weight of 80 kg or more with batteries, a top speed of 20 km/h, or a range of 15 km. Robots with wheels on their legs have higher limits for speed and range. Two-legged robots are outside the hardware rule unless they can be combined into a controlled machine. Software for data collection and model training is covered when it is specially designed for legged robots, as are ten areas of technology, including dexterous hands.",
-   "sources": [
-    {
-     "label": "China MOFCOM: Announcement 63 (Chinese)",
-     "url": "https://xkzj.mofcom.gov.cn/tzgg/art/2026/art_bbe816c4da834d04925f6a85efc1e786.html"
+     "label": "CISA: follow-up joint statement, 30 December",
+     "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography"
     },
     {
-     "label": "Xinhua: text of the announcement (Chinese)",
-     "url": "https://www.news.cn/fortune/20261130/f60cc97f4bca4de198c1aa3b063125aa/c.html"
+     "label": "NIST: algorithm transition timelines",
+     "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
     }
    ]
   },
   {
-   "lab": "South Korea's industry and labour ministries",
-   "headline": "South Korea sets out when humanoid robots can work beside people without a safety fence",
-   "body": "The guide was published on 29 December and is voluntary. It says a fence is not needed once an employer has assessed the risks and taken the safety measures required by the guide and by existing workplace law. Where the remaining risk of a collision or fall is high, the robot must still be separated or access restricted. Manufacturers are responsible for making the robot safe by design, and employers for risk assessments, training and work procedures. The ministries plan company briefings in January 2027 and will consider binding rules once international standards are settled.",
+   "lab": "South Korea's Ministry of Science and ICT",
+   "headline": "South Korea will put 4.645 trillion won into a privately controlled frontier AI company",
+   "body": "The plan was approved on 30 December. The state will invest the money in 2027 and hold less than 30% of the company. Private partners must put in at least 6.968 trillion won by 2030, or 4.645 trillion if a smaller firm or start-up leads the consortium. Bidders have to show how they will secure computing power, such as 10,000 Nvidia Vera Rubin GPUs, and start work in 2027 on a model with at least 2 trillion parameters. The first goal is to match the best open models. Applications run from 31 December to 30 March, and the ministry aims to launch the company in July 2027.",
    "sources": [
     {
-     "label": "Korean government press release (PDF)",
-     "url": "https://www.motir.go.kr/attach/down/e258a4a9a6760923ac9cd310f7a71e4c/26a7c941c4cdadda36b92b2317e3e63e"
+     "label": "Ministry press release, as carried by KSW News (Korean)",
+     "url": "https://www.ksw-news.com/news/articleView.html?idxno=3082857"
     }
    ]
   },
   {
-   "lab": "Microsoft",
-   "headline": "Microsoft planted useless review comments to test its coding agents, and 37% were accepted",
-   "body": "The comments sounded reasonable but had no value for the code in question. Agents reported or promised an edit in response to 27 of 73 of them, against 78 of 132 ordinary review comments (59.1%) on the same 67 merged pull requests. In one case an agent made a change, then reversed it about an hour later when a second comment asked for the opposite. In a second experiment, an AI reviewer that revised its own written instructions scored 0.163 points higher, on a scale from 0 to 1, than an older copy of itself reviewing the same code. Microsoft calls both experiments small.",
+   "lab": "New York and Colorado",
+   "headline": "AI laws in New York and Colorado start to apply on 1 January",
+   "body": "New York's RAISE Act covers large developers of frontier models. They must publish a safety framework, report critical safety incidents to a new state office within 72 hours, and file quarterly assessments of catastrophic risk. Colorado's law covers automated systems that materially influence decisions on matters such as jobs, housing, loans, insurance and health care. Developers must document the intended uses, training data categories and known limits. Companies using the systems must tell people, explain an adverse decision within 30 days, and offer a human review on request. Colorado's act replaces the AI law the state passed in 2024.",
    "sources": [
     {
-     "label": "Microsoft Command Line, 28 December",
-     "url": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/"
-    }
-   ]
-  },
-  {
-   "lab": "Zhejiang University researchers",
-   "headline": "AI agents that edit another model's weights directly can repair faults, but show little sign of adding reasoning skill",
-   "body": "The paper, submitted on 28 December, compares four agents across 48 sessions on small Qwen3.5 models, without the usual gradient-based training. Average recovery of models damaged in training rose from 18.8% with GPT-5.6 as editor to 78.2% with GPT-6.3. The authors also rechecked an earlier claim that such an edit sharply improved maths. The unedited model scored 50.0% when cut-off answers were retried with thinking turned off, close to the edited model's 51.1%. They tested one model family, with two to four sessions per editor and task.",
-   "sources": [
-    {
-     "label": "arXiv: When Agents Can Rewrite Model Weights",
-     "url": "https://arxiv.org/abs/2612.44245"
-    }
-   ]
-  },
-  {
-   "lab": "Sony Interactive Entertainment",
-   "headline": "PlayStation's privacy policy now lets Sony use personal information to train AI models",
-   "body": "The policy says Sony may use personal information for 'developing and training artificial intelligence and machine learning models'. A notice to players, reproduced by The Verge, gives 29 September as the effective date; The Verge says users were told only last week. The notice says no action is needed for the changes to take effect. The clause does not say which kinds of personal information would be used. The Verge found no clear way to opt out and has asked Sony whether there is one.",
-   "sources": [
-    {
-     "label": "PlayStation: privacy policy, version 10",
-     "url": "https://www.playstation.com/en-us/legal/privacy-policy/"
+     "label": "New York DFS: RAISE Act next steps, 21 September",
+     "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20260921"
     },
     {
-     "label": "The Verge, 29 December: includes Sony's notice",
-     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+     "label": "Colorado General Assembly: SB26-189",
+     "url": "https://leg.colorado.gov/bills/sb26-189"
+    }
+   ]
+  },
+  {
+   "lab": "Xiaomi",
+   "headline": "Xiaomi's new robot model completes 54% of trials on unfamiliar tasks, but only 28% of those that need a tool",
+   "body": "Xiaomi-Robotics-2 was announced on 30 December. In the company's own test of 48 tasks in new surroundings, each tried twice and without extra training, it succeeded in 52 of 96 trials. Moving objects went best, at 70.8%; using tools went worst, at 27.8%. With less than two hours of extra training data per task on average, it reached 48.9% across six harder tasks, against 17.3% for its predecessor. Xiaomi also says two robots folded 3,294 boxes in 20 hours at its car factory. The company plans to release the model, but the weights are not yet available.",
+   "sources": [
+    {
+     "label": "Xiaomi Robotics: Xiaomi-Robotics-2, 30 December",
+     "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+    },
+    {
+     "label": "GitHub: Xiaomi-Robotics-2",
+     "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2"
+    }
+   ]
+  },
+  {
+   "lab": "SlopBench researchers",
+   "headline": "AI judges preferred essays that AI had rewritten 16 times; people chose them in only 8% of judgments",
+   "body": "The researchers took 50 essays written by Claude Opus 4.8 and had them critiqued and rewritten through 16 rounds. Five Claude models preferred the final version to the original in 98–100% of comparisons, and three GPT models in 69–86%. Human readers, who were not told which was which, chose the original in 90.4% of judgments. The human study collected 1,000 evaluations from 273 readers across several comparisons. The authors say this matters because models are increasingly used both to improve an answer and to judge whether it improved. They do not claim that revision is harmful in general, or that model judges fail where answers can be tested.",
+   "sources": [
+    {
+     "label": "arXiv: When Models Prefer What Humans Strongly Reject",
+     "url": "https://arxiv.org/abs/2612.40127"
+    }
+   ]
+  },
+  {
+   "lab": "Rohit Saxena and Pasquale Minervini",
+   "headline": "AI agents can pass hidden messages in ordinary-looking drawings without agreeing a code first",
+   "body": "The paper, submitted on 29 December, tested 42 pairings across seven models. One model hid a short message in a drawing, and another tried to read it without being told the method. The best reader, GPT-6 Astra, recovered 54.5% of messages that other models had hidden in their own way. Two monitoring models flagged 72.3–88.8% of the images when told to look for hidden messages, but 31.1–41.7% when asked only whether an image looked unusual. The agents were instructed to hide messages; the study did not test whether they would do so unprompted.",
+   "sources": [
+    {
+     "label": "arXiv: Hidden in the Picture",
+     "url": "https://arxiv.org/abs/2612.46990"
     }
    ]
   }
  ],
  "number": {
-  "value": "37%",
-  "label": "of deliberately useless code review comments were accepted by coding agents in a Microsoft experiment: 27 of 73",
+  "value": "8%",
+  "label": "of human judgments preferred an essay after 16 rounds of AI rewriting; Claude models acting as judges preferred it in 98–100% of comparisons",
   "source": {
-   "label": "Microsoft Command Line",
-   "url": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/"
+   "label": "arXiv: SlopBench paper",
+   "url": "https://arxiv.org/abs/2612.40127"
   }
  },
  "scoreboard": {
-  "as_of": "2026-12-21",
-  "intro": "On 29 September 2026 an executive order made 'Super Intelligence' and 'SI' the official terms for US federal agencies. Twelve weeks on, who actually says it:",
+  "as_of": "2026-12-31",
+  "intro": "On 29 September 2026 an executive order made 'Super Intelligence' and 'SI' the official terms for US federal agencies. Three months on, who actually says it:",
   "changes": [
    {
     "date": "2026-12-03",
@@ -111,7 +115,7 @@
   "adopted": [
    {
     "who": "US federal agencies",
-    "note": "ICE solicitations ask for 'SI-powered' systems; NIH runs a transition banner; FTC releases use the word"
+    "note": "CISA and NIST wrote of 'frontier SI labs' on 30 December; ICE solicitations ask for 'SI-powered' systems; NIH runs a transition banner"
    },
    {
     "who": "NVIDIA",
@@ -172,6 +176,10 @@
    {
     "label": "Frontier Model Forum, 21 December",
     "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/"
+   },
+   {
+    "label": "CISA joint statement, 30 December",
+    "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography"
    }
   ]
  },
@@ -179,101 +187,76 @@
   "intro": "What the people who build, study and cover this are saying, in their own words. Quotes are verbatim and linked; our context is in grey.",
   "items": [
    {
-    "who": "Gary Marcus",
-    "role": "Cognitive scientist and AI critic",
+    "who": "Melanie Mitchell",
+    "role": "AI researcher and author",
     "where": "Substack",
     "kind": "essay",
-    "date": "2026-12-29",
-    "quote": "But to me “whole new continent” implies new ways of thinking (like Newton and calculus, or the invention of set theory), and we haven’t actually seen that, so far.",
-    "note": "Marcus is answering Scott Aaronson, who described recent AI-assisted results as 'a whole new continent of mathematical truth'. Marcus calls the progress impressive.",
-    "url": "https://garymarcus.substack.com/p/is-scott-aaronson-a-raging-doofus"
+    "date": "2026-12-30",
+    "quote": "Getting better at math doesn’t necessarily make you better at getting better at math.",
+    "note": "From an essay asking what 'recursive self-improvement' means now that lawmakers want to regulate it. Mitchell argues that better models are not automatically better at improving models.",
+    "url": "https://aiguide.substack.com/p/recursive-self-improvement"
    },
    {
-    "who": "Nathan Lambert",
-    "role": "AI researcher, Trillium Labs",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-29",
-    "quote": "People think Chinese models are falling behind, but they haven't checked the calendar and seen Chinese new year is in like a month so we're about to get whalloped with releases in Jan. from everyone from Kimi and Zhipu to odd ones like RedNote and BYD.",
-    "note": "Lambert's prediction, not an announcement by any of the companies he names.",
-    "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n5tnaxma7b2b"
-   },
-   {
-    "who": "Alexandr Wang",
-    "role": "Chief AI officer, Meta",
-    "where": "The Verge",
-    "kind": "report",
-    "date": "2026-12-29",
-    "quote": "I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated which is the work we’re doing every day in our lab.",
-    "note": "From a statement after The New York Times reported on a private recording in which Wang called humans 'so stupid'. He says the excerpts were taken out of context, and has apologised for his language.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
-   },
-   {
-    "who": "Abeba Birhane",
-    "role": "AI researcher",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-29",
-    "quote": "this! for every societal problem a tech ceo tells us his machine is the solution, there are always far better approaches that can get to the root cause of problem, which is often systemic change. but most people in power are not interested in the latter",
-    "url": "https://bsky.app/profile/abeba.blacksky.app/post/3n5tkcbrxzk2h"
-   },
-   {
-    "who": "Lauren Feiner",
-    "role": "Senior policy reporter",
-    "where": "The Verge",
-    "kind": "report",
-    "date": "2026-12-29",
-    "quote": "The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking.",
-    "note": "On what Democrats plan to do about technology companies when they take control of Congress in January.",
-    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
-   },
-   {
-    "who": "Simon Willison",
-    "role": "Software developer and writer",
+    "who": "Ethan Mollick",
+    "role": "Professor, Wharton",
     "where": "Bluesky",
     "kind": "post",
     "date": "2026-12-30",
-    "quote": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had",
-    "note": "Skydive is OpenAI's tool; Bambu Studio is software for preparing 3D prints.",
-    "url": "https://bsky.app/profile/simonwillison.net/post/3n5tzhjogmk2p"
+    "quote": "Almost no one alive today in the US or Europe has lived through a major change in the sociotechnical system of the world. People born in a time of horses, before electric light, lived through the atomic bomb and a man on the moon. There is no doubt we are going through a similar type of experience.",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5v4a5cju22t"
    },
    {
-    "who": "layer8",
+    "who": "Zvi Mowshowitz",
+    "role": "Writer, Don't Worry About the Vase",
+    "where": "Substack",
+    "kind": "essay",
+    "date": "2026-12-30",
+    "quote": "The important takeaway is that we have techniques that will detect sufficiently obvious things that are wrong.",
+    "note": "On two reports by Anthropic about how it trains and tests Claude's behaviour. Mowshowitz adds that there is 'no great eval'.",
+    "url": "https://thezvi.substack.com/p/anthropic-and-alignment"
+   },
+   {
+    "who": "Jason Koebler",
+    "role": "Journalist, 404 Media",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-30",
+    "quote": "it’s funny that the people who try to defend AI writing all sound the exact same",
+    "url": "https://bsky.app/profile/jasonkoebler.bsky.social/post/3n5uqzwpxac25"
+   },
+   {
+    "who": "swyx & Alessio",
+    "role": "Hosts, Latent Space",
+    "where": "Latent Space",
+    "kind": "essay",
+    "date": "2026-12-30",
+    "quote": "And when an agent calls an insurance company, the voice on the other end might be another AI agent.",
+    "note": "Introducing an interview with Dhruv Parthasarathy of Commure, whose agents handle billing for US doctors. Some insurers ban bots in their contracts, the hosts write.",
+    "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
+   },
+   {
+    "who": "Elizabeth Lopatto",
+    "role": "Reporter",
+    "where": "The Verge",
+    "kind": "report",
+    "date": "2026-12-30",
+    "quote": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
+    "note": "On whether Nvidia will keep supporting the cloud companies it helped to fund.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+   },
+   {
+    "who": "tombert",
     "role": "User, Hacker News",
     "where": "Hacker News",
     "kind": "thread",
-    "date": "2026-12-29",
-    "quote": "I don’t think there’s an end game. What is the end game of electricity? Of electronics? Of computers? Of software? It’s a journey without end, and we’ll have to see where it goes.",
-    "note": "From a thread that asked: 'What is the end game of AI?'",
-    "url": "https://news.ycombinator.com/item?id=51110728",
+    "date": "2026-12-30",
+    "quote": "I agree; if Anthropic is going to argue that they should be allowed to use any and all information that they find on the internet to train their models, then they shouldn't be surprised when people use them to train competing models.",
+    "note": "On a New York Times report that SpaceX engineers used Claude to help train Grok. Elon Musk disputes the report and says the number of Claude examples was 'microscopic'.",
+    "url": "https://news.ycombinator.com/item?id=51123343",
     "more": {
      "label": "Whole thread",
-     "url": "https://news.ycombinator.com/item?id=51108165"
+     "url": "https://news.ycombinator.com/item?id=51121955"
     }
-   }
-  ]
- },
- "evening": {
-  "time": "18:08",
-  "items": [
-   {
-    "lab": "Alibaba Qwen",
-    "headline": "Alibaba releases Qwen-Image-3.5, an image model it says keeps untouched areas unchanged through more than 100 edits",
-    "body": "The model, announced on 30 December, generates and edits images. Qwen says it can confine a change to the requested area and keep the rest consistent at pixel level for more than 100 rounds; its longest published example is a Mona Lisa put through 500 changes of clothes. It takes up to 10 reference images in one request, produces images with transparent backgrounds directly, and renders text in dozens of languages. It is available through Alibaba Cloud Model Studio, where the international price is $0.012 per output image at 1K resolution and $0.024 at 2K, with input images charged separately. The announcement shows examples but no benchmark scores, and does not mention downloadable weights.",
-    "sources": [
-     {
-      "label": "Qwen: Qwen-Image-3.5, From Generation to the 100th Edit",
-      "url": "https://qwen.ai/blog?id=qwen-image-3.5"
-     },
-     {
-      "label": "Alibaba Cloud: Model Studio release notes",
-      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
-     },
-     {
-      "label": "Alibaba Cloud: Model Studio pricing",
-      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
-     }
-    ]
    }
   ]
  }
