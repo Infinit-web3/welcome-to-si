@@ -259,5 +259,21 @@
     }
    }
   ]
+ },
+ "evening": {
+  "time": "18:08",
+  "items": [
+   {
+    "lab": "China Telecom",
+    "headline": "China Telecom releases an open 285-billion-parameter model trained on 8,192 Huawei Ascend chips",
+    "body": "Xing4.1-Flash is built for coding and long agent tasks, activates 17 billion parameters per token and accepts up to 1 million tokens of context. The weights were uploaded to Hugging Face on 30 December under the Apache 2.0 licence, and the model card was updated today. On Terminal-Bench 4.1, which the card cites from the Artificial Analysis leaderboard, it scores 50, against 40.9 for GLM-5.3 and 32.3 for DeepSeek-V4.1-Flash-1017. DeepSeek's model leads on some other tests, including AutomationBench, at 73.5 to 70. Most of the other results on the card are China Telecom's own evaluations.",
+    "sources": [
+     {
+      "label": "Hugging Face: Xing4.1-Flash model card",
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash"
+     }
+    ]
+   }
+  ]
  }
 }
