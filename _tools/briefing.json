@@ -1,96 +1,96 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
  "items": [
   {
-   "lab": "US security agencies and NIST",
-   "headline": "US names the encryption most exposed to recent AI-lab discoveries, and NIST sets an end date for P-256 and Ed25519",
-   "body": "Five US bodies, including the NSA, CISA and NIST, published the list on 30 December, four weeks after a first warning. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography are 'the most vulnerable and should be mitigated immediately'. Elliptic curves such as P-256 and Ed25519 should be replaced quickly. NIST now lists curves smaller than 384 bits as deprecated and will disallow them after 31 December 2027, with exceptions for verifying signatures and handling information that is already protected. RSA and larger curves are deprecated after 2028. The agencies say their assessment has not changed since 2 December, and NIST says it remains confident in its post-quantum standards.",
+   "lab": "SpaceX Super Intelligence",
+   "headline": "SpaceX releases Grok 5 in beta: 1.8 trillion parameters, trained on 220,000 Nvidia GPUs in 11 days",
+   "body": "The model was announced on 31 December and was trained on 100 trillion tokens. In SpaceX's own comparison it leads GPT-6.3 Astra and Claude Opus 5.6 on the company's TeslaBench and on AA-Briefcase, a test of professional knowledge work, but trails both on the reasoning test HLE-Diamond. Artificial Analysis, an independent tester, gives it 60 on its Intelligence Index; SpaceX's table lists Opus 5.6 at 65 and Grok 4.7 at 34. The list price is $2 per million input tokens and $6 per million output tokens, halved during the beta. Access to the beta is by application, and a model card with more safety results is still to come.",
    "sources": [
     {
-     "label": "CISA: follow-up joint statement, 30 December",
-     "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography"
+     "label": "SpaceX Super Intelligence: Introducing Grok 5, 31 December",
+     "url": "https://spacexsi.com/news/grok-5"
     },
     {
-     "label": "NIST: algorithm transition timelines",
-     "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+     "label": "Artificial Analysis: Grok 5",
+     "url": "https://artificialanalysis.ai/models/grok-5"
     }
    ]
   },
   {
-   "lab": "South Korea's Ministry of Science and ICT",
-   "headline": "South Korea will put 4.645 trillion won into a privately controlled frontier AI company",
-   "body": "The plan was approved on 30 December. The state will invest the money in 2027 and hold less than 30% of the company. Private partners must put in at least 6.968 trillion won by 2030, or 4.645 trillion if a smaller firm or start-up leads the consortium. Bidders have to show how they will secure computing power, such as 10,000 Nvidia Vera Rubin GPUs, and start work in 2027 on a model with at least 2 trillion parameters. The first goal is to match the best open models. Applications run from 31 December to 30 March, and the ministry aims to launch the company in July 2027.",
+   "lab": "Anthropic",
+   "headline": "Anthropic says it sent Claude chat titles to an outside fraud-prevention company for two and a half years by mistake",
+   "body": "Titles of chats, projects and artifacts went to Sift, a vendor that Anthropic uses to detect fake accounts. Claude on the web and Claude Desktop were affected on all plans, from June 2024 to December 2026. Titles are usually short summaries, but Anthropic says they can quote prompts word for word. Full conversations were not shared, and API requests and responses were not affected. Sift may also have collected the location of some mobile users who had given the app access, in versions released between September 2025 and July 2026. Anthropic says Sift is deleting the data and that it is auditing what it shares with its other vendors.",
    "sources": [
     {
-     "label": "Ministry press release, as carried by KSW News (Korean)",
-     "url": "https://www.ksw-news.com/news/articleView.html?idxno=3082857"
+     "label": "Claude Help Center: notice on data shared with Sift",
+     "url": "https://support.claude.com/en/articles/19350237"
     }
    ]
   },
   {
-   "lab": "New York and Colorado",
-   "headline": "AI laws in New York and Colorado start to apply on 1 January",
-   "body": "New York's RAISE Act covers large developers of frontier models. They must publish a safety framework, report critical safety incidents to a new state office within 72 hours, and file quarterly assessments of catastrophic risk. Colorado's law covers automated systems that materially influence decisions on matters such as jobs, housing, loans, insurance and health care. Developers must document the intended uses, training data categories and known limits. Companies using the systems must tell people, explain an adverse decision within 30 days, and offer a human review on request. Colorado's act replaces the AI law the state passed in 2024.",
+   "lab": "River AI",
+   "headline": "A four-person team releases the weights of a 2.66-trillion-parameter model and puts the training run at about $7.5 million",
+   "body": "River-1-Base was published on 31 December. It activates 52.8 billion parameters per token and accepts up to 1 million tokens of context. River says the project took about 60 days and the training run used 1.38 million GPU-hours on Nvidia GB300 chips; the cost assumes a market rate of $5.45 an hour. In River's tests it beats DeepSeek-V4-Pro-Base on coding, maths and science, but trails it on trivia, and it trails Kimi K3.1 Pro on a test covering 100 languages. It is a base model, so it has not yet been trained to follow instructions. Commercial use is allowed if derived models keep 'River' in their name.",
    "sources": [
     {
-     "label": "New York DFS: RAISE Act next steps, 21 September",
-     "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20260921"
+     "label": "River: Introducing River-1-Base, 31 December",
+     "url": "https://river.ai/river-1-base"
     },
     {
-     "label": "Colorado General Assembly: SB26-189",
-     "url": "https://leg.colorado.gov/bills/sb26-189"
+     "label": "Hugging Face: River-1-Base",
+     "url": "https://huggingface.co/riverai-org/River-1-Base"
     }
    ]
   },
   {
-   "lab": "Xiaomi",
-   "headline": "Xiaomi's new robot model completes 54% of trials on unfamiliar tasks, but only 28% of those that need a tool",
-   "body": "Xiaomi-Robotics-2 was announced on 30 December. In the company's own test of 48 tasks in new surroundings, each tried twice and without extra training, it succeeded in 52 of 96 trials. Moving objects went best, at 70.8%; using tools went worst, at 27.8%. With less than two hours of extra training data per task on average, it reached 48.9% across six harder tasks, against 17.3% for its predecessor. Xiaomi also says two robots folded 3,294 boxes in 20 hours at its car factory. The company plans to release the model, but the weights are not yet available.",
+   "lab": "Washington State and California",
+   "headline": "From today, companion chatbots in Washington must say they are not human, and Californians can opt out of some automated decisions",
+   "body": "Washington's law requires the notice at the start of a conversation and at least every three hours, or every hour if the user is known to be a minor or the chatbot is aimed at minors. Operators also need a procedure for responding to signs of suicidal thoughts or self-harm, and must publish how many crisis referrals they made in the previous year. In California, businesses that use automated technology for significant decisions, such as those on jobs, housing, loans or health care, must now tell people and answer requests about how it affected them. They must also offer an opt-out where the rules require one.",
    "sources": [
     {
-     "label": "Xiaomi Robotics: Xiaomi-Robotics-2, 30 December",
-     "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+     "label": "Washington Legislature: final bill report, ESHB 2225 (PDF)",
+     "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill%20Reports/House/2225-S.E%20HBR%20FBR%2026.pdf"
     },
     {
-     "label": "GitHub: Xiaomi-Robotics-2",
-     "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2"
+     "label": "California Privacy Protection Agency: FAQ",
+     "url": "https://cppa.ca.gov/faq.html"
     }
    ]
   },
   {
-   "lab": "SlopBench researchers",
-   "headline": "AI judges preferred essays that AI had rewritten 16 times; people chose them in only 8% of judgments",
-   "body": "The researchers took 50 essays written by Claude Opus 4.8 and had them critiqued and rewritten through 16 rounds. Five Claude models preferred the final version to the original in 98–100% of comparisons, and three GPT models in 69–86%. Human readers, who were not told which was which, chose the original in 90.4% of judgments. The human study collected 1,000 evaluations from 273 readers across several comparisons. The authors say this matters because models are increasingly used both to improve an answer and to judge whether it improved. They do not claim that revision is harmful in general, or that model judges fail where answers can be tested.",
+   "lab": "OmniALE researchers",
+   "headline": "The best AI agent scores 62 out of 100 on professional audio and video work, and eight of 17 set-ups score below 30",
+   "body": "The benchmark has 88 tasks in eight fields, including sound engineering, 3D animation and film post-production. Each agent had up to five hours per task, professional software and 24 specialist models to call on. Claude Opus 5.6 came first with 62.34, ahead of GPT-6.3 Astra with 59.30. The average across all 17 set-ups was 37.68. Of the 292 runs that scored zero, 70.5% had missing or invalid files or failed a basic check. Part of the grading was done by another AI model, Gemini Helium.",
    "sources": [
     {
-     "label": "arXiv: When Models Prefer What Humans Strongly Reject",
-     "url": "https://arxiv.org/abs/2612.40127"
+     "label": "arXiv: Omni Agents' Last Exam",
+     "url": "https://arxiv.org/abs/2612.48994"
     }
    ]
   },
   {
-   "lab": "Rohit Saxena and Pasquale Minervini",
-   "headline": "AI agents can pass hidden messages in ordinary-looking drawings without agreeing a code first",
-   "body": "The paper, submitted on 29 December, tested 42 pairings across seven models. One model hid a short message in a drawing, and another tried to read it without being told the method. The best reader, GPT-6 Astra, recovered 54.5% of messages that other models had hidden in their own way. Two monitoring models flagged 72.3–88.8% of the images when told to look for hidden messages, but 31.1–41.7% when asked only whether an image looked unusual. The agents were instructed to hide messages; the study did not test whether they would do so unprompted.",
+   "lab": "WoRV-0 researchers",
+   "headline": "A small open robot model trained only on simulated demonstrations matches GPT-6 Astra on a memory test",
+   "body": "WoRV-0 has 9 billion parameters and learned from 26,000 simulated demonstrations, using 401 GPU-hours for the robot training. It solved 93.1% of episodes in RoboMME, which tests whether a robot remembers what it has seen. GPT-6 Astra reaches 92.1% without any training on the test, while three other open models managed 2.6–18.5%. WoRV-0 had seen demonstrations from the same simulated environments. It scored 17.7 out of 100 on tasks that combine reasoning with precise movement, and all the tests were run in simulation. The weights, code and data are public.",
    "sources": [
     {
-     "label": "arXiv: Hidden in the Picture",
-     "url": "https://arxiv.org/abs/2612.46990"
+     "label": "arXiv: WoRV-0",
+     "url": "https://arxiv.org/abs/2612.47164"
     }
    ]
   }
  ],
  "number": {
-  "value": "8%",
-  "label": "of human judgments preferred an essay after 16 rounds of AI rewriting; Claude models acting as judges preferred it in 98–100% of comparisons",
+  "value": "$7.5M",
+  "label": "River AI's estimate of what it cost to train its 2.66-trillion-parameter open model, based on 1.38 million GPU-hours at $5.45 an hour",
   "source": {
-   "label": "arXiv: SlopBench paper",
-   "url": "https://arxiv.org/abs/2612.40127"
+   "label": "River: Introducing River-1-Base",
+   "url": "https://river.ai/river-1-base"
   }
  },
  "scoreboard": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "intro": "On 29 September 2026 an executive order made 'Super Intelligence' and 'SI' the official terms for US federal agencies. Three months on, who actually says it:",
   "changes": [
    {
@@ -127,7 +127,7 @@
    },
    {
     "who": "Elon Musk / xAI",
-    "note": "joined the Frontier Model Forum on 21 December under the name SpaceXSI; Musk has mixed SI and AI in his own posts"
+    "note": "publishes as SpaceX Super Intelligence, the name on its Grok 5 announcement of 31 December; Musk has mixed SI and AI in his own posts"
    },
    {
     "who": "Microsoft",
@@ -180,6 +180,22 @@
    {
     "label": "CISA joint statement, 30 December",
     "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography"
+   },
+   {
+    "label": "SpaceX Super Intelligence: Grok 5, 31 December",
+    "url": "https://spacexsi.com/news/grok-5"
+   },
+   {
+    "label": "SpaceX Super Intelligence: Grok 5, 31 December",
+    "url": "https://spacexsi.com/news/grok-5"
+   },
+   {
+    "label": "SpaceX Super Intelligence: Grok 5, 31 December",
+    "url": "https://spacexsi.com/news/grok-5"
+   },
+   {
+    "label": "SpaceX Super Intelligence: Grok 5, 31 December",
+    "url": "https://spacexsi.com/news/grok-5"
    }
   ]
  },
@@ -187,92 +203,74 @@
   "intro": "What the people who build, study and cover this are saying, in their own words. Quotes are verbatim and linked; our context is in grey.",
   "items": [
    {
-    "who": "Melanie Mitchell",
+    "who": "Dean W. Ball",
+    "role": "Writer, Hyperdimensional; works at OpenAI",
+    "where": "Substack",
+    "kind": "essay",
+    "date": "2026-12-31",
+    "quote": "If you haven’t thought through all the details of your policy, all you have is a half-baked statute, and a half-baked statute is worse than chaotic executive-branch actions.",
+    "note": "From an essay on the year ahead. Ball expects frontier AI development to be slowed in 2027, but by the US executive branch and by companies rather than by new laws.",
+    "url": "https://www.hyperdimensional.co/p/the-time-you-didnt-hear"
+   },
+   {
+    "who": "Carole Cadwalladr",
+    "role": "Investigative journalist, co-founder of The Nerve",
+    "where": "Substack",
+    "kind": "essay",
+    "date": "2026-12-31",
+    "quote": "We’ve failed to realise that if we can’t hold these executives accountable for what is happening in the here and now, we have almost no chance at all in the future.",
+    "note": "The essay argues that talk of future AI risks has drawn attention away from the harm social media is already doing.",
+    "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are"
+   },
+   {
+    "who": "Nathan Lambert",
+    "role": "AI researcher, writes Interconnects",
+    "where": "Bluesky",
+    "kind": "post",
+    "date": "2026-12-31",
+    "quote": "New top 10 open model on Artificial Analysis Intelligence Index is only 286B parameters, trained on Ascend chips, and from an org none of us have been following -- China Telecom, XingChen-AGI. Always expect to be surprised in the LLM space!",
+    "note": "On Xing4.1-Flash, which was in yesterday's evening update.",
+    "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n5xzdocmah23"
+   },
+   {
+    "who": "Igor Babuschkin",
+    "role": "CEO of River AI, co-founder of xAI",
+    "where": "Hacker News",
+    "kind": "thread",
+    "date": "2026-12-31",
+    "quote": "Our current revenue run rate for the River API is in the hundreds of millions and we're aiming to pass $1B in the next few months. Compared to that a ~$8M training run is not that bad.",
+    "note": "Answering a reader who asked how so many labs can afford to give their models away.",
+    "url": "https://news.ycombinator.com/item?id=51136885"
+   },
+   {
+    "who": "Sebastian Raschka",
     "role": "AI researcher and author",
     "where": "Substack",
     "kind": "essay",
-    "date": "2026-12-30",
-    "quote": "Getting better at math doesn’t necessarily make you better at getting better at math.",
-    "note": "From an essay asking what 'recursive self-improvement' means now that lawmakers want to regulate it. Mitchell argues that better models are not automatically better at improving models.",
-    "url": "https://aiguide.substack.com/p/recursive-self-improvement"
+    "date": "2026-12-31",
+    "quote": "I expect the best open-weight LLMs to stay roughly 3 to 6 months behind the best publicly available proprietary LLMs on the Artificial Analysis Progress Index.",
+    "note": "One of five predictions for 2027. Raschka counted 98 major open-weight releases in 2026, with December the busiest month.",
+    "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"
    },
    {
-    "who": "Ethan Mollick",
-    "role": "Professor, Wharton",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-30",
-    "quote": "Almost no one alive today in the US or Europe has lived through a major change in the sociotechnical system of the world. People born in a time of horses, before electric light, lived through the atomic bomb and a man on the moon. There is no doubt we are going through a similar type of experience.",
-    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5v4a5cju22t"
-   },
-   {
-    "who": "Zvi Mowshowitz",
-    "role": "Writer, Don't Worry About the Vase",
-    "where": "Substack",
+    "who": "Simon Willison",
+    "role": "Developer and writer",
+    "where": "Simon Willison's Weblog",
     "kind": "essay",
-    "date": "2026-12-30",
-    "quote": "The important takeaway is that we have techniques that will detect sufficiently obvious things that are wrong.",
-    "note": "On two reports by Anthropic about how it trains and tests Claude's behaviour. Mowshowitz adds that there is 'no great eval'.",
-    "url": "https://thezvi.substack.com/p/anthropic-and-alignment"
+    "date": "2026-12-31",
+    "quote": "It’s refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.",
+    "note": "On Grok 5 and River-1-Base, which were released on the same day.",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
    },
    {
-    "who": "Jason Koebler",
-    "role": "Journalist, 404 Media",
-    "where": "Bluesky",
-    "kind": "post",
-    "date": "2026-12-30",
-    "quote": "it’s funny that the people who try to defend AI writing all sound the exact same",
-    "url": "https://bsky.app/profile/jasonkoebler.bsky.social/post/3n5uqzwpxac25"
-   },
-   {
-    "who": "swyx & Alessio",
-    "role": "Hosts, Latent Space",
-    "where": "Latent Space",
-    "kind": "essay",
-    "date": "2026-12-30",
-    "quote": "And when an agent calls an insurance company, the voice on the other end might be another AI agent.",
-    "note": "Introducing an interview with Dhruv Parthasarathy of Commure, whose agents handle billing for US doctors. Some insurers ban bots in their contracts, the hosts write.",
-    "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
-   },
-   {
-    "who": "Elizabeth Lopatto",
-    "role": "Reporter",
+    "who": "Justine Calma",
+    "role": "Senior science reporter",
     "where": "The Verge",
     "kind": "report",
-    "date": "2026-12-30",
-    "quote": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
-    "note": "On whether Nvidia will keep supporting the cloud companies it helped to fund.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
-   },
-   {
-    "who": "tombert",
-    "role": "User, Hacker News",
-    "where": "Hacker News",
-    "kind": "thread",
-    "date": "2026-12-30",
-    "quote": "I agree; if Anthropic is going to argue that they should be allowed to use any and all information that they find on the internet to train their models, then they shouldn't be surprised when people use them to train competing models.",
-    "note": "On a New York Times report that SpaceX engineers used Claude to help train Grok. Elon Musk disputes the report and says the number of Claude examples was 'microscopic'.",
-    "url": "https://news.ycombinator.com/item?id=51123343",
-    "more": {
-     "label": "Whole thread",
-     "url": "https://news.ycombinator.com/item?id=51121955"
-    }
-   }
-  ]
- },
- "evening": {
-  "time": "18:08",
-  "items": [
-   {
-    "lab": "China Telecom",
-    "headline": "China Telecom releases an open 285-billion-parameter model trained on 8,192 Huawei Ascend chips",
-    "body": "Xing4.1-Flash is built for coding and long agent tasks, activates 17 billion parameters per token and accepts up to 1 million tokens of context. The weights were uploaded to Hugging Face on 30 December under the Apache 2.0 licence, and the model card was updated today. On Terminal-Bench 4.1, which the card cites from the Artificial Analysis leaderboard, it scores 50, against 40.9 for GLM-5.3 and 32.3 for DeepSeek-V4.1-Flash-1017. DeepSeek's model leads on some other tests, including AutomationBench, at 73.5 to 70. Most of the other results on the card are China Telecom's own evaluations.",
-    "sources": [
-     {
-      "label": "Hugging Face: Xing4.1-Flash model card",
-      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash"
-     }
-    ]
+    "date": "2026-12-31",
+    "quote": "Tech companies have become power brokers, inciting the build-out of new energy infrastructure that might even outlast the data centers they’re supposed to serve.",
+    "note": "From a review of how AI data centres changed the US power system in 2026.",
+    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
    }
   ]
  }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:07:03Z",
+ "generated": "2027-01-01T05:06:53Z",
  "labs": [
   {
    "id": "anthropic",
@@ -353,6 +353,14 @@
     {
      "source": "huggingface",
      "source_name": "Hugging Face",
+     "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+     "url": "https://huggingface.co/blog/agentic-resource-discovery",
+     "date": "2026-12-30",
+     "summary": ""
+    },
+    {
+     "source": "huggingface",
+     "source_name": "Hugging Face",
      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
      "date": "2026-12-21",
@@ -379,14 +387,6 @@
      "source_name": "Hugging Face",
      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-     "date": "2026-12-17",
-     "summary": ""
-    },
-    {
-     "source": "huggingface",
-     "source_name": "Hugging Face",
-     "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-     "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
      "date": "2026-12-17",
      "summary": ""
     }

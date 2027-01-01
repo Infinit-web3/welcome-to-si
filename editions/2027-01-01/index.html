@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Welcome to SI – 1 January 2027</title>
+<meta name="description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Friday, 1 January 2027: SpaceX releases Grok 5 in beta: 1.8 trillion parameters, trained on 220,000 Nvidia GPUs in 11 days; Anthropic says it sent Claude chat titles to an outside fraud-prevention company for two and a half years by mistake.">
+<link rel="canonical" href="https://welcome-to.si/editions/2027-01-01/">
+<link rel="alternate" type="application/rss+xml" title="Welcome to SI" href="https://welcome-to.si/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Welcome to SI">
+<meta property="og:title" content="Welcome to SI – 1 January 2027">
+<meta property="og:description" content="Daily briefing on superintelligence (SI), read straight from the labs. Edition of Friday, 1 January 2027: SpaceX releases Grok 5 in beta: 1.8 trillion parameters, trained on 220,000 Nvidia GPUs in 11 days; Anthropic says it sent Claude chat titles to an outside fraud-prevention company for two and a half years by mistake.">
+<meta property="og:url" content="https://welcome-to.si/editions/2027-01-01/">
+<meta property="og:image" content="https://welcome-to.si/social/2027-01-01/wide.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1420'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='30' fill='%23ffd400'%3ESI%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0e1420">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<style>
+:root {
+  --paper: #ffffff; --paper-2: #f1f3f6; --ink: #0e1420; --ink-2: #596170; --line: #d9dde4;
+  --si: #ffd400; --si-ink: #0e1420; --ok: #1f8f4e;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif; --body: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #0f131a; --paper-2: #181d26; --ink: #f2f4f7; --ink-2: #a7afbc; --line: #2b323e; color-scheme: dark; } }
+:root[data-theme="dark"] { --paper: #0f131a; --paper-2: #181d26; --ink: #f2f4f7; --ink-2: #a7afbc; --line: #2b323e; color-scheme: dark; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--display); margin: 0; line-height: 1.1; text-wrap: balance; }
+h1 { font-stretch: 125%; font-weight: 800; font-size: clamp(2.4rem, 7vw, 4.6rem); line-height: 0.95; letter-spacing: -0.01em; }
+h1 a { text-decoration: none; }
+h2 { font-stretch: 125%; font-weight: 800; font-size: clamp(1.6rem, 3.6vw, 2.3rem); }
+h3 { font-stretch: 100%; font-weight: 700; font-size: 1.3rem; line-height: 1.25; }
+p { margin: 0; }
+.muted { color: var(--ink-2); }
+:focus-visible { outline: 3px solid var(--si); outline-offset: 2px; }
+
+.mast { display: grid; gap: 18px; padding-block: 26px 26px; border-bottom: 3px solid var(--ink); }
+.mast-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+.mast nav { display: flex; gap: 20px; flex-wrap: wrap; font-weight: 500; font-size: 0.95rem; }
+.mast nav a { text-decoration: none; }
+.mast nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.dateline { display: flex; gap: 10px 28px; flex-wrap: wrap; align-items: center; color: var(--ink-2); font-size: 0.95rem; }
+.dateline strong { color: var(--ink); font-weight: 600; }
+.stamp { display: inline-block; background: var(--si); color: var(--si-ink); font-weight: 700; padding: 3px 10px; border-radius: 6px; font-size: 0.9rem; }
+.standfirst { max-width: 58ch; font-size: 1.15rem; line-height: 1.45; text-wrap: pretty; }
+.follow { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.follow span { color: var(--ink-2); font-size: 0.9rem; margin-right: 4px; }
+.pill { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--line); font-weight: 600; font-size: 0.9rem; text-decoration: none; }
+.pill:hover { border-color: var(--ink); }
+.pill.primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.pill.primary:hover { background: var(--si); color: var(--si-ink); border-color: var(--si); }
+
+.edition-banner { background: var(--paper-2); border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.edition-banner .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-block: 10px; }
+.edition-banner a { font-weight: 600; }
+
+.hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px; padding-block: 34px; border-bottom: 1px solid var(--line); }
+.num { display: grid; gap: 8px; align-content: start; }
+.num .kicker { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
+.num .value { font-family: var(--display); font-stretch: 125%; font-weight: 800; font-size: clamp(3rem, 9vw, 5.6rem); line-height: 0.95; letter-spacing: -0.02em; }
+.num .label { max-width: 40ch; font-size: 1.05rem; text-wrap: pretty; }
+.num .src { font-size: 0.9rem; }
+.meter { display: grid; gap: 12px; align-content: start; padding: 22px; border-radius: 16px; background: var(--paper-2); }
+.meter .kicker { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
+.meter .big { font-family: var(--display); font-stretch: 125%; font-weight: 800; font-size: clamp(1.6rem, 4vw, 2.4rem); line-height: 1.05; }
+.meter .big b { color: var(--ok); }
+.bar { display: flex; height: 14px; border-radius: 7px; overflow: hidden; background: var(--line); }
+.bar i { display: block; height: 100%; background: var(--si); }
+.meter .legend { display: flex; justify-content: space-between; gap: 12px; font-size: 0.9rem; color: var(--ink-2); flex-wrap: wrap; }
+.meter .last { font-size: 0.95rem; }
+.meter .last strong { font-weight: 700; }
+.meter a.more { font-weight: 600; font-size: 0.9rem; }
+
+section { padding-block: 48px; border-bottom: 1px solid var(--line); }
+.sec-head { display: grid; gap: 10px; margin-bottom: 28px; }
+.sec-head p { max-width: 62ch; text-wrap: pretty; }
+
+.briefing { display: grid; gap: 34px; max-width: 72ch; }
+.item { display: grid; gap: 10px; }
+.item p { text-wrap: pretty; }
+.chip { justify-self: start; display: inline-flex; align-items: center; height: 24px; padding: 0 9px; border-radius: 6px; background: var(--paper-2); font-size: 0.82rem; font-weight: 600; color: var(--ink-2); }
+.src { font-size: 0.9rem; color: var(--ink-2); display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.src a { color: var(--ink); text-underline-offset: 3px; }
+
+.evening { margin-top: 40px; padding-top: 28px; border-top: 2px dashed var(--line); display: grid; gap: 24px; max-width: 72ch; }
+.evening-head { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.evening-head .stamp { background: var(--ink); color: var(--paper); }
+.evening-head span.t { color: var(--ink-2); font-size: 0.95rem; }
+
+.voices { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 36px; }
+.voice { margin: 0; display: grid; gap: 10px; align-content: start; padding-left: 18px; border-left: 4px solid var(--si); }
+.voice blockquote { margin: 0; }
+.voice blockquote p { font-size: 1.12rem; font-weight: 600; line-height: 1.4; text-wrap: pretty; }
+.voice figcaption { display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; font-size: 0.92rem; color: var(--ink-2); }
+.voice figcaption strong { color: var(--ink); font-weight: 700; }
+.voice figcaption a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.voice figcaption a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.voice .note { font-size: 0.95rem; color: var(--ink-2); text-wrap: pretty; }
+.voice .kind { display: inline-block; padding: 0 7px; border-radius: 4px; background: var(--paper-2); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase; }
+#voices .src { margin-top: 28px; }
+
+.share { display: grid; grid-template-columns: 220px 1fr; gap: 24px; align-items: center; }
+.share img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); display: block; }
+.share .btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.share p { max-width: 56ch; }
+
+.board { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.col { border-top: 3px solid var(--ink); padding-top: 14px; }
+.col.yes { border-top-color: var(--si); }
+.col h3 { font-size: 1.05rem; margin-bottom: 10px; }
+.col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.col li { display: grid; gap: 2px; font-size: 0.95rem; }
+.col li span { color: var(--ink-2); }
+.timeline { margin-top: 28px; border-top: 1px solid var(--line); padding-top: 18px; }
+.timeline h3 { font-size: 1.05rem; margin-bottom: 10px; }
+.timeline ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.timeline li { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 10px; font-size: 0.95rem; }
+.timeline time { color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.timeline .to { display: inline-block; padding: 0 6px; border-radius: 4px; background: var(--si); color: var(--si-ink); font-weight: 700; font-size: 0.8rem; margin-right: 6px; }
+#scoreboard .src { margin-top: 18px; }
+
+.labs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 32px; }
+.lab { min-width: 0; display: grid; gap: 10px; align-content: start; }
+.lab h3 { font-size: 1.05rem; padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
+.lab h3 a { text-decoration: none; }
+.lab h3 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.lab ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.lab li { display: grid; grid-template-columns: 3.4em minmax(0, 1fr); gap: 8px; font-size: 0.95rem; line-height: 1.4; }
+.lab time { color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lab a { text-decoration: none; }
+.lab a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.subscribe { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; align-items: center; }
+.subscribe form { display: flex; gap: 8px; flex-wrap: wrap; }
+.subscribe input[type=email] { flex: 1 1 220px; min-height: 44px; padding: 0 14px; border-radius: 8px; border: 1.5px solid var(--line); background: var(--paper); color: var(--ink); font: inherit; }
+.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 8px; border: 2px solid var(--ink); font-weight: 600; text-decoration: none; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.btn:hover { background: var(--ink); color: var(--paper); }
+.btn.si { background: var(--si); border-color: var(--si); color: var(--si-ink); }
+.btn.si:hover { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+
+.promo { display: flex; gap: 20px 32px; align-items: center; flex-wrap: wrap; }
+.promo img { height: 32px; width: auto; }
+.promo p { max-width: 56ch; }
+
+.archive { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; max-width: 72ch; }
+.archive li { display: grid; gap: 4px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.archive a { font-weight: 700; text-decoration: none; font-size: 1.1rem; }
+.archive a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.archive p { color: var(--ink-2); font-size: 0.95rem; }
+
+.prose { max-width: 68ch; display: grid; gap: 16px; }
+.prose h2 { font-size: 1.5rem; margin-top: 18px; }
+.prose ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+
+footer { padding-block: 32px 48px; display: grid; gap: 12px; color: var(--ink-2); font-size: 0.95rem; }
+footer .addr { color: var(--ink); font-weight: 600; user-select: all; }
+footer p { max-width: 70ch; text-wrap: pretty; }
+footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
+
+@media (max-width: 860px) { .labs { grid-template-columns: 1fr 1fr; } .hero, .subscribe { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .voices { gap: 24px; } }
+@media (max-width: 560px) { .labs, .board, .share, .voices { grid-template-columns: 1fr; } section { padding-block: 36px; } .share { gap: 16px; } .share img { max-width: 260px; } }
+</style>
+</head>
+<body>
+<div class="edition-banner"><div class="wrap"><span>Edition of Friday, 1 January 2027 (archived)</span><a href="/">Read today's edition →</a></div></div>
+<header class="wrap mast">
+  <div class="mast-top">
+    <h1><a href="/">Welcome to SI</a></h1>
+    <nav aria-label="Sections">
+      <a href="/#today">Today</a>
+      <a href="/#voices">Voices</a>
+      <a href="/#scoreboard">Who says SI</a>
+      <a href="/#labs">From the labs</a>
+      <a href="/editions/">Archive</a>
+      <a href="/about.html">How it's made</a>
+      <a href="https://made-with.si/" rel="noopener">The badge</a>
+    </nav>
+  </div>
+  <p class="standfirst">What the labs said today, read straight from the labs. One page, updated daily, every line linked to the organisation that said it.</p>
+  <div class="follow"><span>Follow</span>
+      <a class="pill primary" href="#subscribe">Email</a>
+      <a class="pill" href="/feed.xml">RSS</a>
+      <a class="pill" href="https://www.instagram.com/welcome.to.si/" rel="noopener">Instagram</a>
+      <a class="pill" href="https://www.facebook.com/profile.php?id=61596821747337" rel="noopener">Facebook</a>
+    </div>
+</header>
+<div class="wrap hero"><div class="num">
+      <span class="kicker">Number of the day</span>
+      <div class="value">$7.5M</div>
+      <p class="label">River AI&#x27;s estimate of what it cost to train its 2.66-trillion-parameter open model, based on 1.38 million GPU-hours at $5.45 an hour</p>
+      <p class="src muted">Source: <a href="https://river.ai/river-1-base" rel="noopener">River: Introducing River-1-Base</a></p>
+    </div>
+<div class="meter">
+      <span class="kicker">SI-o-meter · who says "SI"</span>
+      <div class="big"><b>6</b> switched · 4 still say AI</div>
+      <div class="bar" role="img" aria-label="60% of tracked organisations now say SI"><i style="width:60%"></i></div>
+      <div class="legend"><span>60% of the organisations we track</span><span>as of 1 Jan</span></div>
+      <p class="last">Latest switch: <strong>NVIDIA</strong>, 3 December 2026</p>
+      <a class="more" href="#scoreboard">Full scoreboard and timeline →</a>
+    </div></div>
+<main class="wrap">
+  <section id="today">
+    <div class="sec-head">
+      <div class="dateline">
+        <span class="stamp">Friday, 1 January 2027</span>
+        <span>Updated <strong>1 Jan 2027, 06:06 CET</strong></span>
+        <span>Sources: 9 labs, 41 posts, 7 voices</span>
+        <a href="https://welcome-to.si/editions/2027-01-01/">Permanent link</a>
+      </div>
+      <h2>Today in SI</h2>
+      <p class="muted">Written from the primary sources linked below. Nothing here is a rewrite of someone else&#x27;s rewrite.</p>
+    </div>
+    <div class="briefing">
+      <article class="item">
+        <span class="chip">SpaceX Super Intelligence</span>
+        <h3>SpaceX releases Grok 5 in beta: 1.8 trillion parameters, trained on 220,000 Nvidia GPUs in 11 days</h3>
+        <p>The model was announced on 31 December and was trained on 100 trillion tokens. In SpaceX&#x27;s own comparison it leads GPT-6.3 Astra and Claude Opus 5.6 on the company&#x27;s TeslaBench and on AA-Briefcase, a test of professional knowledge work, but trails both on the reasoning test HLE-Diamond. Artificial Analysis, an independent tester, gives it 60 on its Intelligence Index; SpaceX&#x27;s table lists Opus 5.6 at 65 and Grok 4.7 at 34. The list price is $2 per million input tokens and $6 per million output tokens, halved during the beta. Access to the beta is by application, and a model card with more safety results is still to come.</p>
+        <p class="src"><a href="https://spacexsi.com/news/grok-5" rel="noopener">SpaceX Super Intelligence: Introducing Grok 5, 31 December</a> <a href="https://artificialanalysis.ai/models/grok-5" rel="noopener">Artificial Analysis: Grok 5</a></p>
+      </article>
+
+      <article class="item">
+        <span class="chip">Anthropic</span>
+        <h3>Anthropic says it sent Claude chat titles to an outside fraud-prevention company for two and a half years by mistake</h3>
+        <p>Titles of chats, projects and artifacts went to Sift, a vendor that Anthropic uses to detect fake accounts. Claude on the web and Claude Desktop were affected on all plans, from June 2024 to December 2026. Titles are usually short summaries, but Anthropic says they can quote prompts word for word. Full conversations were not shared, and API requests and responses were not affected. Sift may also have collected the location of some mobile users who had given the app access, in versions released between September 2025 and July 2026. Anthropic says Sift is deleting the data and that it is auditing what it shares with its other vendors.</p>
+        <p class="src"><a href="https://support.claude.com/en/articles/19350237" rel="noopener">Claude Help Center: notice on data shared with Sift</a></p>
+      </article>
+
+      <article class="item">
+        <span class="chip">River AI</span>
+        <h3>A four-person team releases the weights of a 2.66-trillion-parameter model and puts the training run at about $7.5 million</h3>
+        <p>River-1-Base was published on 31 December. It activates 52.8 billion parameters per token and accepts up to 1 million tokens of context. River says the project took about 60 days and the training run used 1.38 million GPU-hours on Nvidia GB300 chips; the cost assumes a market rate of $5.45 an hour. In River&#x27;s tests it beats DeepSeek-V4-Pro-Base on coding, maths and science, but trails it on trivia, and it trails Kimi K3.1 Pro on a test covering 100 languages. It is a base model, so it has not yet been trained to follow instructions. Commercial use is allowed if derived models keep &#x27;River&#x27; in their name.</p>
+        <p class="src"><a href="https://river.ai/river-1-base" rel="noopener">River: Introducing River-1-Base, 31 December</a> <a href="https://huggingface.co/riverai-org/River-1-Base" rel="noopener">Hugging Face: River-1-Base</a></p>
+      </article>
+
+      <article class="item">
+        <span class="chip">Washington State and California</span>
+        <h3>From today, companion chatbots in Washington must say they are not human, and Californians can opt out of some automated decisions</h3>
+        <p>Washington&#x27;s law requires the notice at the start of a conversation and at least every three hours, or every hour if the user is known to be a minor or the chatbot is aimed at minors. Operators also need a procedure for responding to signs of suicidal thoughts or self-harm, and must publish how many crisis referrals they made in the previous year. In California, businesses that use automated technology for significant decisions, such as those on jobs, housing, loans or health care, must now tell people and answer requests about how it affected them. They must also offer an opt-out where the rules require one.</p>
+        <p class="src"><a href="https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill%20Reports/House/2225-S.E%20HBR%20FBR%2026.pdf" rel="noopener">Washington Legislature: final bill report, ESHB 2225 (PDF)</a> <a href="https://cppa.ca.gov/faq.html" rel="noopener">California Privacy Protection Agency: FAQ</a></p>
+      </article>
+
+      <article class="item">
+        <span class="chip">OmniALE researchers</span>
+        <h3>The best AI agent scores 62 out of 100 on professional audio and video work, and eight of 17 set-ups score below 30</h3>
+        <p>The benchmark has 88 tasks in eight fields, including sound engineering, 3D animation and film post-production. Each agent had up to five hours per task, professional software and 24 specialist models to call on. Claude Opus 5.6 came first with 62.34, ahead of GPT-6.3 Astra with 59.30. The average across all 17 set-ups was 37.68. Of the 292 runs that scored zero, 70.5% had missing or invalid files or failed a basic check. Part of the grading was done by another AI model, Gemini Helium.</p>
+        <p class="src"><a href="https://arxiv.org/abs/2612.48994" rel="noopener">arXiv: Omni Agents&#x27; Last Exam</a></p>
+      </article>
+
+      <article class="item">
+        <span class="chip">WoRV-0 researchers</span>
+        <h3>A small open robot model trained only on simulated demonstrations matches GPT-6 Astra on a memory test</h3>
+        <p>WoRV-0 has 9 billion parameters and learned from 26,000 simulated demonstrations, using 401 GPU-hours for the robot training. It solved 93.1% of episodes in RoboMME, which tests whether a robot remembers what it has seen. GPT-6 Astra reaches 92.1% without any training on the test, while three other open models managed 2.6–18.5%. WoRV-0 had seen demonstrations from the same simulated environments. It scored 17.7 out of 100 on tasks that combine reasoning with precise movement, and all the tests were run in simulation. The weights, code and data are public.</p>
+        <p class="src"><a href="https://arxiv.org/abs/2612.47164" rel="noopener">arXiv: WoRV-0</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="sec-head">
+      <h2>Voices</h2>
+      <p class="muted">What the people who build, study and cover this are saying, in their own words. Quotes are verbatim and linked; our context is in grey.</p>
+    </div>
+    <div class="voices">
+      <figure class="voice">
+        <blockquote cite="https://www.hyperdimensional.co/p/the-time-you-didnt-hear"><p>“If you haven’t thought through all the details of your policy, all you have is a half-baked statute, and a half-baked statute is worse than chaotic executive-branch actions.”</p></blockquote>
+        <figcaption><strong>Dean W. Ball</strong><span>Writer, Hyperdimensional; works at OpenAI</span><span class="kind">essay</span><a href="https://www.hyperdimensional.co/p/the-time-you-didnt-hear" rel="noopener">Substack · 31 Dec →</a></figcaption>
+        <p class="note">From an essay on the year ahead. Ball expects frontier AI development to be slowed in 2027, but by the US executive branch and by companies rather than by new laws.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are"><p>“We’ve failed to realise that if we can’t hold these executives accountable for what is happening in the here and now, we have almost no chance at all in the future.”</p></blockquote>
+        <figcaption><strong>Carole Cadwalladr</strong><span>Investigative journalist, co-founder of The Nerve</span><span class="kind">essay</span><a href="https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are" rel="noopener">Substack · 31 Dec →</a></figcaption>
+        <p class="note">The essay argues that talk of future AI risks has drawn attention away from the harm social media is already doing.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://bsky.app/profile/natolambert.bsky.social/post/3n5xzdocmah23"><p>“New top 10 open model on Artificial Analysis Intelligence Index is only 286B parameters, trained on Ascend chips, and from an org none of us have been following -- China Telecom, XingChen-AGI. Always expect to be surprised in the LLM space!”</p></blockquote>
+        <figcaption><strong>Nathan Lambert</strong><span>AI researcher, writes Interconnects</span><span class="kind">post</span><a href="https://bsky.app/profile/natolambert.bsky.social/post/3n5xzdocmah23" rel="noopener">Bluesky · 31 Dec →</a></figcaption>
+        <p class="note">On Xing4.1-Flash, which was in yesterday&#x27;s evening update.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://news.ycombinator.com/item?id=51136885"><p>“Our current revenue run rate for the River API is in the hundreds of millions and we&#x27;re aiming to pass $1B in the next few months. Compared to that a ~$8M training run is not that bad.”</p></blockquote>
+        <figcaption><strong>Igor Babuschkin</strong><span>CEO of River AI, co-founder of xAI</span><span class="kind">discussion</span><a href="https://news.ycombinator.com/item?id=51136885" rel="noopener">Hacker News · 31 Dec →</a></figcaption>
+        <p class="note">Answering a reader who asked how so many labs can afford to give their models away.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"><p>“I expect the best open-weight LLMs to stay roughly 3 to 6 months behind the best publicly available proprietary LLMs on the Artificial Analysis Progress Index.”</p></blockquote>
+        <figcaption><strong>Sebastian Raschka</strong><span>AI researcher and author</span><span class="kind">essay</span><a href="https://magazine.sebastianraschka.com/p/the-state-of-llms-2026" rel="noopener">Substack · 31 Dec →</a></figcaption>
+        <p class="note">One of five predictions for 2027. Raschka counted 98 major open-weight releases in 2026, with December the busiest month.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://simonwillison.net/2026/Dec/31/grok-5-river-1/"><p>“It’s refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.”</p></blockquote>
+        <figcaption><strong>Simon Willison</strong><span>Developer and writer</span><span class="kind">essay</span><a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" rel="noopener">Simon Willison&#x27;s Weblog · 31 Dec →</a></figcaption>
+        <p class="note">On Grok 5 and River-1-Base, which were released on the same day.</p>
+      </figure>
+      <figure class="voice">
+        <blockquote cite="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"><p>“Tech companies have become power brokers, inciting the build-out of new energy infrastructure that might even outlast the data centers they’re supposed to serve.”</p></blockquote>
+        <figcaption><strong>Justine Calma</strong><span>Senior science reporter</span><span class="kind">report</span><a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids" rel="noopener">The Verge · 31 Dec →</a></figcaption>
+        <p class="note">From a review of how AI data centres changed the US power system in 2026.</p>
+      </figure>
+    </div>
+    <p class="src">Read every day: about 115 researchers, founders and reporters on Bluesky, 26 newsletters and blogs, the Hacker News front page and Hugging Face's daily papers. <a href="/about.html#voices">How the picks are made</a></p>
+  </section>
+
+  <section id="share">
+    <div class="share">
+      <a href="/social/2027-01-01/feed.png"><img src="/social/2027-01-01/feed.png" alt="Today in SI card, 1 January 2027" width="1080" height="1350" loading="lazy"></a>
+      <div>
+        <h2>Share today's briefing</h2>
+        <p class="muted">Each edition has its own link and card. Pass it on; the card is free to reuse with a link back.</p>
+        <div class="btns">
+          <a class="btn si" href="https://twitter.com/intent/tweet?text=Today%20in%20SI%2C%201%20January%202027%3A%20SpaceX%20releases%20Grok%205%20in%20beta%3A%201.8%20trillion%20parameters%2C%20trained%20on%20220%2C000%20Nvidia%20GPUs%20in%2011%20days%3B%20Anthropic%20says%20it%20sent%20Claude%20chat%20titles%20to%20an%20outside%20fraud-prevention%20company%20for%20two%20and%20a%20half%20years%20by%20mistake%20%E2%80%94%20every%20line%20sourced.&amp;url=https%3A//welcome-to.si/editions/2027-01-01/" rel="noopener">Post on X</a>
+          <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//welcome-to.si/editions/2027-01-01/" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://wa.me/?text=Today%20in%20SI%2C%201%20January%202027%3A%20SpaceX%20releases%20Grok%205%20in%20beta%3A%201.8%20trillion%20parameters%2C%20trained%20on%20220%2C000%20Nvidia%20GPUs%20in%2011%20days%3B%20Anthropic%20says%20it%20sent%20Claude%20chat%20titles%20to%20an%20outside%20fraud-prevention%20company%20for%20two%20and%20a%20half%20years%20by%20mistake%20%E2%80%94%20every%20line%20sourced.%20https%3A//welcome-to.si/editions/2027-01-01/" rel="noopener">WhatsApp</a>
+          <button class="btn" type="button" data-copy="Today in SI, 1 January 2027: SpaceX releases Grok 5 in beta: 1.8 trillion parameters, trained on 220,000 Nvidia GPUs in 11 days; Anthropic says it sent Claude chat titles to an outside fraud-prevention company for two and a half years by mistake — every line sourced. https://welcome-to.si/editions/2027-01-01/">Copy text</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scoreboard">
+    <div class="sec-head">
+      <h2>Who is saying SI</h2>
+      <p class="muted">On 29 September 2026 an executive order made &#x27;Super Intelligence&#x27; and &#x27;SI&#x27; the official terms for US federal agencies. Three months on, who actually says it:</p>
+    </div>
+    <div class="board">
+      <div class="col yes"><h3>Switched</h3><ul><li><strong>US federal agencies</strong><span>CISA and NIST wrote of &#x27;frontier SI labs&#x27; on 30 December; ICE solicitations ask for &#x27;SI-powered&#x27; systems; NIH runs a transition banner</span></li>
+<li><strong>NVIDIA</strong><span>blog posts from GTC Washington, 3 December, write &#x27;super intelligence (SI)&#x27; throughout; Jensen Huang still says AI in person</span></li>
+<li><strong>Meta</strong><span>Zuckerberg used it consistently on the Q3 earnings call; Meta used &#x27;superintelligence&#x27; before the order</span></li>
+<li><strong>Elon Musk / xAI</strong><span>publishes as SpaceX Super Intelligence, the name on its Grok 5 announcement of 31 December; Musk has mixed SI and AI in his own posts</span></li>
+<li><strong>Microsoft</strong><span>shareholder letter talks of a &#x27;Super Intelligence era&#x27;; executives said AI on the earnings call</span></li>
+<li><strong>Salesforce</strong><span>Benioff proposed SIForce in place of AIForce</span></li></ul></div>
+      <div class="col no"><h3>Still AI</h3><ul><li><strong>Amazon, Alphabet</strong><span>executives said AI throughout Q3 earnings calls</span></li>
+<li><strong>Anthropic, OpenAI, Google</strong><span>signed the White House Accord on Super Intelligence, publish under &#x27;AI&#x27;</span></li>
+<li><strong>Pentagon, HHS</strong><span>Project Meridian and the Chief Digital and Artificial Intelligence Office keep the old name</span></li>
+<li><strong>Wall Street Journal, Newsmax</strong><span>still write AI; the President complained about the Journal on 27 October</span></li></ul></div>
+    </div>
+    <div class="timeline"><h3>Timeline of switches</h3><ol><li><time datetime="2026-12-03">3 Dec 2026</time><span><span class="to">→ SI</span><strong>NVIDIA</strong> · GTC Washington blog posts write &#x27;super intelligence (SI)&#x27; throughout</span></li>
+<li><time datetime="2026-11-02">2 Nov 2026</time><span><span class="to">→ SI</span><strong>Meta</strong> · MIT Technology Review reports Zuckerberg said SI throughout the Q3 earnings call</span></li>
+<li><time datetime="2026-09-29">29 Sep 2026</time><span><span class="to">→ SI</span><strong>US federal agencies</strong> · Executive order makes &#x27;Super Intelligence (SI)&#x27; the official term</span></li></ol></div>
+    <p class="src">As of 1 Jan. <a href="https://www.technologyreview.com/2026/11/02/1147932/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test/" rel="noopener">MIT Technology Review, 2 November</a> <a href="https://www.tomsguide.com/ai/a-few-tech-leaders-are-rebranding-ai-as-superintelligence-calling-it-that-doesnt-make-it-accurate" rel="noopener">Tom&#x27;s Guide, 1 November</a> <a href="https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/" rel="noopener">NVIDIA blog, 3 December</a> <a href="https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/" rel="noopener">White House: Inaugurating the era of Super Intelligence</a> <a href="https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/" rel="noopener">Frontier Model Forum, 21 December</a> <a href="https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography" rel="noopener">CISA joint statement, 30 December</a> <a href="https://spacexsi.com/news/grok-5" rel="noopener">SpaceX Super Intelligence: Grok 5, 31 December</a> <a href="https://spacexsi.com/news/grok-5" rel="noopener">SpaceX Super Intelligence: Grok 5, 31 December</a> <a href="https://spacexsi.com/news/grok-5" rel="noopener">SpaceX Super Intelligence: Grok 5, 31 December</a> <a href="https://spacexsi.com/news/grok-5" rel="noopener">SpaceX Super Intelligence: Grok 5, 31 December</a></p>
+  </section>
+  <section id="labs">
+    <div class="sec-head">
+      <h2>From the labs</h2>
+      <p class="muted">The latest posts from each lab's own newsroom or blog, newest first. Pulled automatically; titles are theirs.</p>
+    </div>
+    <div class="labs"><div class="lab"><h3><a href="https://www.anthropic.com/news" rel="noopener">Anthropic</a></h3><ul><li><time datetime="2026-12-21">21 Dec</time><a href="https://www.anthropic.com/news/piloting-a-speed-limit" rel="noopener">Piloting a speed limit on AI self-improvement</a></li>
+<li><time datetime="2026-12-21">21 Dec</time><a href="https://www.anthropic.com/news/updating-claudes-constitution" rel="noopener">Updating Claude’s constitution</a></li>
+<li><time datetime="2026-12-21">21 Dec</time><a href="https://www.anthropic.com/news/announcements" rel="noopener">Introducing Claude Opus 5.6 and Claude Sonnet 5.6</a></li>
+<li><time datetime="2026-12-18">18 Dec</time><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" rel="noopener">Expanding our safeguards on AI research</a></li>
+<li><time datetime="2026-12-16">16 Dec</time><a href="https://www.anthropic.com/news/model-hardware-standard-arm" rel="noopener">Advancing the Model Hardware Standard with Arm</a></li></ul></div>
+<div class="lab"><h3><a href="https://openai.com/news" rel="noopener">OpenAI</a></h3><ul><li><time datetime="2026-12-23">23 Dec</time><a href="https://openai.com/index/animating-worlds" rel="noopener">Animating worlds</a></li>
+<li><time datetime="2026-12-23">23 Dec</time><a href="https://openai.com/index/surprising-agent-behavior-in-eim1" rel="noopener">A Sonnet for Another Machine</a></li>
+<li><time datetime="2026-12-22">22 Dec</time><a href="https://openai.com/index/chatgpt-financial-services-updates" rel="noopener">The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</a></li>
+<li><time datetime="2026-12-22">22 Dec</time><a href="https://openai.com/index/openai-safety-cases-update" rel="noopener">An update on OpenAI’s approach to safety cases</a></li>
+<li><time datetime="2026-12-22">22 Dec</time><a href="https://openai.com/index/opening-an-openai-office-in-canada" rel="noopener">Opening an OpenAI Office in Canada</a></li></ul></div>
+<div class="lab"><h3><a href="https://deepmind.google/blog" rel="noopener">Google DeepMind</a></h3><ul><li><time datetime="2026-12-27">27 Dec</time><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" rel="noopener">Dedicated cryptanalysis safeguards for Gemini</a></li>
+<li><time datetime="2026-12-22">22 Dec</time><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" rel="noopener">Bringing real-time security oversight to AI agents</a></li>
+<li><time datetime="2026-12-16">16 Dec</time><a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/" rel="noopener">Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</a></li>
+<li><time datetime="2026-12-16">16 Dec</time><a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/" rel="noopener">Advancing frontier cyber defense with Gemini Titanium</a></li>
+<li><time datetime="2026-12-15">15 Dec</time><a href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/" rel="noopener">Lyria 4: Evolving music generation into co-production</a></li></ul></div>
+<div class="lab"><h3><a href="https://blog.google/technology/ai/" rel="noopener">Google</a></h3><ul><li><time datetime="2026-12-29">29 Dec</time><a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/" rel="noopener">60 of our biggest announcements in 2026</a></li>
+<li><time datetime="2026-12-29">29 Dec</time><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/" rel="noopener">The latest AI news we announced in December 2026</a></li>
+<li><time datetime="2026-12-28">28 Dec</time><a href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/" rel="noopener">6 ways to stick to your 2027 resolutions with Search</a></li>
+<li><time datetime="2026-12-21">21 Dec</time><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/" rel="noopener">70 of our most helpful tips and prompts of 2026</a></li>
+<li><time datetime="2026-12-18">18 Dec</time><a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" rel="noopener">Google’s 2026 year in review: Research breakthroughs for the agentic era</a></li></ul></div>
+<div class="lab"><h3><a href="https://about.fb.com/news/" rel="noopener">Meta</a></h3><ul><li><time datetime="2026-12-18">18 Dec</time><a href="https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/" rel="noopener">Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future</a></li>
+<li><time datetime="2026-12-16">16 Dec</time><a href="https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/" rel="noopener">Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone</a></li></ul></div>
+<div class="lab"><h3><a href="https://news.microsoft.com/source/" rel="noopener">Microsoft</a></h3><ul><li><time datetime="2026-12-28">28 Dec</time><a href="https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/" rel="noopener">Microsoft researchers test whether AI coding agents can reject unnecessary advice</a></li>
+<li><time datetime="2026-12-21">21 Dec</time><a href="https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/" rel="noopener">Meet GPT-Ada, an AI model designed to keep working on tough problems</a></li>
+<li><time datetime="2026-12-17">17 Dec</time><a href="https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/" rel="noopener">When propaganda becomes entertainment: How AI is changing foreign influence operations</a></li>
+<li><time datetime="2026-12-17">17 Dec</time><a href="https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work" rel="noopener">Five concerns about AI and work, and what the evidence shows so far</a></li></ul></div>
+<div class="lab"><h3><a href="https://blogs.nvidia.com/" rel="noopener">NVIDIA</a></h3><ul><li><time datetime="2026-12-17">17 Dec</time><a href="https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/" rel="noopener">Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</a></li>
+<li><time datetime="2026-12-14">14 Dec</time><a href="https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/" rel="noopener">What Should Companies Invest in When AI Models Keep Getting Better?</a></li>
+<li><time datetime="2026-12-08">8 Dec</time><a href="https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/" rel="noopener">Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA</a></li>
+<li><time datetime="2026-12-07">7 Dec</time><a href="https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/" rel="noopener">American Manufacturing Needs You, NVIDIA’s Suppliers Say</a></li>
+<li><time datetime="2026-12-07">7 Dec</time><a href="https://blogs.nvidia.com/blog/neurips-open-models-research/" rel="noopener">NVIDIA Open Models Invite Researchers to Break Ground Across Fields</a></li></ul></div>
+<div class="lab"><h3><a href="https://mistral.ai/news" rel="noopener">Mistral AI</a></h3><ul><li><time datetime="2026-12-22">22 Dec</time><a href="https://mistral.ai/news/mistral-discovery/" rel="noopener">Mistral Discovery: Frontier AI in the hands of scientists</a></li>
+<li><time datetime="2026-12-17">17 Dec</time><a href="https://mistral.ai/news/mistral-5/" rel="noopener">Mistral 5. Nano and Flash</a></li>
+<li><time datetime="2026-12-03">3 Dec</time><a href="https://mistral.ai/news/mistral-crash-dynamics/" rel="noopener">Introducing Mistral Crash Dynamics.</a></li>
+<li><time datetime="2026-12-02">2 Dec</time><a href="https://mistral.ai/news/keyrings-textorca-watermark/" rel="noopener">Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</a></li>
+<li><time datetime="2026-12-02">2 Dec</time><a href="https://mistral.ai/news/content-authenticity/" rel="noopener">Content authenticity and detection tools for generative AI transparency</a></li></ul></div>
+<div class="lab"><h3><a href="https://huggingface.co/blog" rel="noopener">Hugging Face</a></h3><ul><li><time datetime="2026-12-30">30 Dec</time><a href="https://huggingface.co/blog/agentic-resource-discovery" rel="noopener">Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&#x27;s Open Data</a></li>
+<li><time datetime="2026-12-21">21 Dec</time><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2" rel="noopener">Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</a></li>
+<li><time datetime="2026-12-21">21 Dec</time><a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck" rel="noopener">From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</a></li>
+<li><time datetime="2026-12-18">18 Dec</time><a href="https://huggingface.co/blog/qwen4-harness-adapters" rel="noopener">The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</a></li>
+<li><time datetime="2026-12-17">17 Dec</time><a href="https://huggingface.co/blog/allenai/molmo3-vllm" rel="noopener">Adding segmentation and text-free pointing to vLLM for Molmo 3</a></li></ul></div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="subscribe">
+      <div>
+        <h2>Get it every morning</h2>
+        <p class="muted" style="margin-top:8px;max-width:50ch">Six items, every line linked to the lab that said it, in your inbox or feed reader before 7:00 CET.</p>
+      </div>
+      <div><div class="btns" style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn si" href="mailto:hello@made-with.si?subject=Subscribe%20to%20Welcome%20to%20SI&body=Please%20add%20me%20to%20the%20daily%20email.">Email me the briefing</a>
+          <a class="btn" href="/feed.xml">RSS feed</a>
+        </div>
+        <p class="muted" style="font-size:.9rem;margin-top:8px">One email a morning once the newsletter starts; until then the RSS feed and Instagram carry every edition.</p></div>
+    </div>
+  </section>
+
+  <section id="badge">
+    <div class="promo">
+      <a href="https://made-with.si/" rel="noopener"><img src="https://made-with.si/badges/made-with-si-black.svg" alt="Made with SI" width="143" height="32"></a>
+      <p>Building with SI? There is a free badge for that, and a directory of everything that wears it.</p>
+      <a class="btn" href="https://made-with.si/" rel="noopener">Get the badge</a>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <nav><a href="/">Latest</a><a href="/editions/">Archive</a><a href="/about.html">How it's made</a><a href="/feed.xml">RSS</a><a href="https://www.instagram.com/welcome.to.si/" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61596821747337" rel="noopener">Facebook</a><a href="https://x.com/welcometosi" rel="noopener">X</a></nav>
+  <p>Welcome to SI is assembled each morning from primary sources only. Questions, corrections, sponsorship: <span class="addr">hello@made-with.si</span>.</p>
+  <p>Part of the SI family: made-with.si, generated-by.si, designed-by.si, driven-by.si, expert-in.si. Infinit d.o.o., Ljubljana, Slovenia. © 2026.</p>
+</footer>
+<script>
+document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;
+navigator.clipboard&&navigator.clipboard.writeText(b.getAttribute('data-copy')).then(function(){var t=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=t;},1500);});});
+</script>
+</body>
+</html>
