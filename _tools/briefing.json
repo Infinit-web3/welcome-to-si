@@ -273,5 +273,21 @@
     "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
    }
   ]
+ },
+ "evening": {
+  "time": "18:08",
+  "items": [
+   {
+    "lab": "Apodex",
+    "headline": "Apodex releases a 200-billion-parameter model for scientific research, but its published scores predate reinforcement learning",
+    "body": "Apodex Flash 1.0 is available through the company's API from today. It activates about 7 billion parameters per token and was trained with what Apodex describes as millions of executable research environments in life sciences, physics, Earth science and mathematics. Citing preliminary results from Artificial Analysis, Apodex reports 4.00% on FrontierPhysics, the highest of the six configurations it compared, but an Intelligence Index score of 31, the lowest of the six. The scores are for a version tested before reinforcement learning; full results and a technical report are planned for January. The price is $0.15 per million uncached input tokens and $0.60 per million output tokens.",
+    "sources": [
+     {
+      "label": "Apodex: Apodex Flash 1.0",
+      "url": "https://www.apodex.com/flash"
+     }
+    ]
+   }
+  ]
  }
 }
