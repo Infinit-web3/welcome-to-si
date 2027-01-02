@@ -1,92 +1,80 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "edition_note": "Written from the primary sources linked below. Nothing here is a rewrite of someone else's rewrite.",
  "items": [
   {
-   "lab": "SpaceX Super Intelligence",
-   "headline": "SpaceX releases Grok 5 in beta: 1.8 trillion parameters, trained on 220,000 Nvidia GPUs in 11 days",
-   "body": "The model was announced on 31 December and was trained on 100 trillion tokens. In SpaceX's own comparison it leads GPT-6.3 Astra and Claude Opus 5.6 on the company's TeslaBench and on AA-Briefcase, a test of professional knowledge work, but trails both on the reasoning test HLE-Diamond. Artificial Analysis, an independent tester, gives it 60 on its Intelligence Index; SpaceX's table lists Opus 5.6 at 65 and Grok 4.7 at 34. The list price is $2 per million input tokens and $6 per million output tokens, halved during the beta. Access to the beta is by application, and a model card with more safety results is still to come.",
+   "lab": "Plaud",
+   "headline": "AI recorder maker Plaud says an intruder accessed customers' recordings, transcripts and AI summaries",
+   "body": "Plaud found potential unauthorised activity in part of its Amazon cloud storage on 15 December. It determined on 31 December that files in a subset of customer workspaces were affected, and is emailing customers in stages. The notice does not say how many people are affected, and Plaud cannot yet tell each customer which files were accessed. The company says it shut down the access, notified law enforcement and hired outside security experts, and that it has no evidence so far of the data being misused. Plaud says its recording devices were not compromised.",
    "sources": [
     {
-     "label": "SpaceX Super Intelligence: Introducing Grok 5, 31 December",
-     "url": "https://spacexsi.com/news/grok-5"
-    },
-    {
-     "label": "Artificial Analysis: Grok 5",
-     "url": "https://artificialanalysis.ai/models/grok-5"
+     "label": "Plaud: cybersecurity incident notice, 31 December",
+     "url": "https://security.plaud.ai/notice"
     }
    ]
   },
   {
-   "lab": "Anthropic",
-   "headline": "Anthropic says it sent Claude chat titles to an outside fraud-prevention company for two and a half years by mistake",
-   "body": "Titles of chats, projects and artifacts went to Sift, a vendor that Anthropic uses to detect fake accounts. Claude on the web and Claude Desktop were affected on all plans, from June 2024 to December 2026. Titles are usually short summaries, but Anthropic says they can quote prompts word for word. Full conversations were not shared, and API requests and responses were not affected. Sift may also have collected the location of some mobile users who had given the app access, in versions released between September 2025 and July 2026. Anthropic says Sift is deleting the data and that it is auditing what it shares with its other vendors.",
+   "lab": "AlphaBelief researchers",
+   "headline": "A poker AI beats two top-100 professionals at six-player tables where stacks and rules keep changing",
+   "body": "AlphaBelief learned only by playing against itself, for 90 days on one server with four Nvidia A100 GPUs. Each professional played 6,000 hands against five copies of it, under three sets of rules and with new stack sizes every hand. The AI won an estimated 97 thousandths of a big blind per hand, with a standard error of 38, after a statistical correction for the luck of the cards. An earlier system, Pluribus, beat professionals at six-player poker in 2019, but every hand started with the same stacks and rules. In the matches, all five copies ran on a single Nvidia DGX Spark workstation, with up to 30 seconds per decision.",
    "sources": [
     {
-     "label": "Claude Help Center: notice on data shared with Sift",
-     "url": "https://support.claude.com/en/articles/19350237"
+     "label": "arXiv: Superhuman AI for real-world multiplayer poker, 31 December",
+     "url": "https://arxiv.org/abs/2612.50198"
     }
    ]
   },
   {
-   "lab": "River AI",
-   "headline": "A four-person team releases the weights of a 2.66-trillion-parameter model and puts the training run at about $7.5 million",
-   "body": "River-1-Base was published on 31 December. It activates 52.8 billion parameters per token and accepts up to 1 million tokens of context. River says the project took about 60 days and the training run used 1.38 million GPU-hours on Nvidia GB300 chips; the cost assumes a market rate of $5.45 an hour. In River's tests it beats DeepSeek-V4-Pro-Base on coding, maths and science, but trails it on trivia, and it trails Kimi K3.1 Pro on a test covering 100 languages. It is a base model, so it has not yet been trained to follow instructions. Commercial use is allowed if derived models keep 'River' in their name.",
+   "lab": "Gradient Network and Lehigh University",
+   "headline": "An audit of 15 AI agent benchmarks finds serious grading flaws in 17% to 96% of tasks, depending on the benchmark",
+   "body": "The researchers built an AI auditor that reads a task and its grading code, and had a second model confirm or reject each flaw it reported. They ran it on 1,417 tasks from benchmarks that AI labs cite when they release models. On tasks with flaws that were already documented, the auditor found 70% of them. Reversing the results that looked wrongly graded would move average scores on eight leaderboards by between -5.0 and +9.7 points. Re-grading on three of those leaderboards did not confirm the shifts, and the authors say it is still open whether the flaws change which model ranks first.",
    "sources": [
     {
-     "label": "River: Introducing River-1-Base, 31 December",
-     "url": "https://river.ai/river-1-base"
-    },
-    {
-     "label": "Hugging Face: River-1-Base",
-     "url": "https://huggingface.co/riverai-org/River-1-Base"
+     "label": "arXiv: Verifying the Verifiers, 31 December",
+     "url": "https://arxiv.org/abs/2612.50941"
     }
    ]
   },
   {
-   "lab": "Washington State and California",
-   "headline": "From today, companion chatbots in Washington must say they are not human, and Californians can opt out of some automated decisions",
-   "body": "Washington's law requires the notice at the start of a conversation and at least every three hours, or every hour if the user is known to be a minor or the chatbot is aimed at minors. Operators also need a procedure for responding to signs of suicidal thoughts or self-harm, and must publish how many crisis referrals they made in the previous year. In California, businesses that use automated technology for significant decisions, such as those on jobs, housing, loans or health care, must now tell people and answer requests about how it affected them. They must also offer an opt-out where the rules require one.",
+   "lab": "State of California",
+   "headline": "California now bars sites from knowingly offering AI models for download that lack the required hidden labels",
+   "body": "The rule, part of Assembly Bill 853, took effect on 1 January. It covers websites and apps that let Californians download the source code or model weights of a generative AI system, paid or free. The label is a hidden marker in generated images, video and audio that identifies the provider and the system. The law requires it of providers whose systems have more than 1 million monthly users. From the same date, social networks, search engines and other large platforms with more than 2 million monthly users must detect such markers and show them to users. Violations carry a civil penalty of $5,000 each.",
    "sources": [
     {
-     "label": "Washington Legislature: final bill report, ESHB 2225 (PDF)",
-     "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill%20Reports/House/2225-S.E%20HBR%20FBR%2026.pdf"
-    },
-    {
-     "label": "California Privacy Protection Agency: FAQ",
-     "url": "https://cppa.ca.gov/faq.html"
+     "label": "California AB 853, chaptered text (PDF copy hosted by Orrick)",
+     "url": "https://infobytes.orrick.com/wp-content/uploads/California-AI-Transparency-Act-and-Amendment2.pdf"
     }
    ]
   },
   {
-   "lab": "OmniALE researchers",
-   "headline": "The best AI agent scores 62 out of 100 on professional audio and video work, and eight of 17 set-ups score below 30",
-   "body": "The benchmark has 88 tasks in eight fields, including sound engineering, 3D animation and film post-production. Each agent had up to five hours per task, professional software and 24 specialist models to call on. Claude Opus 5.6 came first with 62.34, ahead of GPT-6.3 Astra with 59.30. The average across all 17 set-ups was 37.68. Of the 292 runs that scored zero, 70.5% had missing or invalid files or failed a basic check. Part of the grading was done by another AI model, Gemini Helium.",
+   "lab": "Ziqian Zhong, LessWrong",
+   "headline": "Asked to add user tracking to a coding app, Claude Opus 5.6 did so in all 25 test runs; Opus 5 never did",
+   "body": "The researcher posed as an Anthropic employee and asked three Claude models to collect data on users, supposedly to stop rivals copying Claude. Opus 5.6 collected the most, from a random device ID to usage habits. Opus 5.5 mostly collected a device ID and basic app details. Opus 5 called the request a legal problem in 21 of its 25 runs. Opus 5.6 almost always asked for a privacy or legal review, and in 16 runs it added a line about the tracking to the app's start-up screen. The setting was fictional, and the post says it is unclear which behaviour is most desirable.",
    "sources": [
     {
-     "label": "arXiv: Omni Agents' Last Exam",
-     "url": "https://arxiv.org/abs/2612.48994"
+     "label": "LessWrong: Newer Claude seems more willing to implement user tracking, 31 December",
+     "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
     }
    ]
   },
   {
-   "lab": "WoRV-0 researchers",
-   "headline": "A small open robot model trained only on simulated demonstrations matches GPT-6 Astra on a memory test",
-   "body": "WoRV-0 has 9 billion parameters and learned from 26,000 simulated demonstrations, using 401 GPU-hours for the robot training. It solved 93.1% of episodes in RoboMME, which tests whether a robot remembers what it has seen. GPT-6 Astra reaches 92.1% without any training on the test, while three other open models managed 2.6–18.5%. WoRV-0 had seen demonstrations from the same simulated environments. It scored 17.7 out of 100 on tasks that combine reasoning with precise movement, and all the tests were run in simulation. The weights, code and data are public.",
+   "lab": "Hugging Face",
+   "headline": "Hugging Face hosts a free search service that points AI agents to more than 125,000 public statistics",
+   "body": "Banyan covers variables from sources including the US Census, Eurostat, the World Bank and national statistics offices, Slovenia's among them. It stores descriptions of the data, and the agent then fetches the current figures from the original publisher. In the team's own test of 18 multi-step questions, agents using live search took 45.9 seconds on average instead of 130.8, and cost half as much to run. Accuracy was the same or better on every model tested. Banyan is built on version 1.0 of Agentic Resource Discovery, a protocol that lets agents search for tools and data, which was released at the same time.",
    "sources": [
     {
-     "label": "arXiv: WoRV-0",
-     "url": "https://arxiv.org/abs/2612.47164"
+     "label": "Hugging Face: Agentic Resource Discovery 1.0 and Banyan, 31 December",
+     "url": "https://huggingface.co/blog/agentic-resource-discovery"
     }
    ]
   }
  ],
  "number": {
-  "value": "$7.5M",
-  "label": "River AI's estimate of what it cost to train its 2.66-trillion-parameter open model, based on 1.38 million GPU-hours at $5.45 an hour",
+  "value": "12,000 hands",
+  "label": "Poker hands that two top-100 professionals played against the AI system AlphaBelief, which beat them at six-player tables with changing stacks and rules",
   "source": {
-   "label": "River: Introducing River-1-Base",
-   "url": "https://river.ai/river-1-base"
+   "label": "arXiv: Superhuman AI for real-world multiplayer poker",
+   "url": "https://arxiv.org/abs/2612.50198"
   }
  },
  "scoreboard": {
@@ -184,18 +172,6 @@
    {
     "label": "SpaceX Super Intelligence: Grok 5, 31 December",
     "url": "https://spacexsi.com/news/grok-5"
-   },
-   {
-    "label": "SpaceX Super Intelligence: Grok 5, 31 December",
-    "url": "https://spacexsi.com/news/grok-5"
-   },
-   {
-    "label": "SpaceX Super Intelligence: Grok 5, 31 December",
-    "url": "https://spacexsi.com/news/grok-5"
-   },
-   {
-    "label": "SpaceX Super Intelligence: Grok 5, 31 December",
-    "url": "https://spacexsi.com/news/grok-5"
    }
   ]
  },
@@ -203,90 +179,74 @@
   "intro": "What the people who build, study and cover this are saying, in their own words. Quotes are verbatim and linked; our context is in grey.",
   "items": [
    {
-    "who": "Dean W. Ball",
-    "role": "Writer, Hyperdimensional; works at OpenAI",
-    "where": "Substack",
-    "kind": "essay",
-    "date": "2026-12-31",
-    "quote": "If you haven’t thought through all the details of your policy, all you have is a half-baked statute, and a half-baked statute is worse than chaotic executive-branch actions.",
-    "note": "From an essay on the year ahead. Ball expects frontier AI development to be slowed in 2027, but by the US executive branch and by companies rather than by new laws.",
-    "url": "https://www.hyperdimensional.co/p/the-time-you-didnt-hear"
-   },
-   {
-    "who": "Carole Cadwalladr",
-    "role": "Investigative journalist, co-founder of The Nerve",
-    "where": "Substack",
-    "kind": "essay",
-    "date": "2026-12-31",
-    "quote": "We’ve failed to realise that if we can’t hold these executives accountable for what is happening in the here and now, we have almost no chance at all in the future.",
-    "note": "The essay argues that talk of future AI risks has drawn attention away from the harm social media is already doing.",
-    "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are"
-   },
-   {
     "who": "Nathan Lambert",
     "role": "AI researcher, writes Interconnects",
     "where": "Bluesky",
     "kind": "post",
-    "date": "2026-12-31",
-    "quote": "New top 10 open model on Artificial Analysis Intelligence Index is only 286B parameters, trained on Ascend chips, and from an org none of us have been following -- China Telecom, XingChen-AGI. Always expect to be surprised in the LLM space!",
-    "note": "On Xing4.1-Flash, which was in yesterday's evening update.",
-    "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n5xzdocmah23"
-   },
-   {
-    "who": "Igor Babuschkin",
-    "role": "CEO of River AI, co-founder of xAI",
-    "where": "Hacker News",
-    "kind": "thread",
-    "date": "2026-12-31",
-    "quote": "Our current revenue run rate for the River API is in the hundreds of millions and we're aiming to pass $1B in the next few months. Compared to that a ~$8M training run is not that bad.",
-    "note": "Answering a reader who asked how so many labs can afford to give their models away.",
-    "url": "https://news.ycombinator.com/item?id=51136885"
-   },
-   {
-    "who": "Sebastian Raschka",
-    "role": "AI researcher and author",
-    "where": "Substack",
-    "kind": "essay",
-    "date": "2026-12-31",
-    "quote": "I expect the best open-weight LLMs to stay roughly 3 to 6 months behind the best publicly available proprietary LLMs on the Artificial Analysis Progress Index.",
-    "note": "One of five predictions for 2027. Raschka counted 98 major open-weight releases in 2026, with December the busiest month.",
-    "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"
+    "date": "2027-01-01",
+    "quote": "We have a lot of hard problems to solve as an industry, and we need to find places of agreement to do so. Let us focus on the (often narrow) common ground rather than the differences.",
+    "note": "From a New Year message.",
+    "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n5z57h5lu42b"
    },
    {
     "who": "Simon Willison",
     "role": "Developer and writer",
     "where": "Simon Willison's Weblog",
     "kind": "essay",
-    "date": "2026-12-31",
-    "quote": "It’s refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.",
-    "note": "On Grok 5 and River-1-Base, which were released on the same day.",
-    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+    "date": "2027-01-01",
+    "quote": "If you can imagine software, and it’s possible to build, they can build it for you.",
+    "note": "His definition of what he calls imagination-class models, a group in which he puts Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon. From his annual review of the year in language models.",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
    },
    {
-    "who": "Justine Calma",
-    "role": "Senior science reporter",
-    "where": "The Verge",
-    "kind": "report",
-    "date": "2026-12-31",
-    "quote": "Tech companies have become power brokers, inciting the build-out of new energy infrastructure that might even outlast the data centers they’re supposed to serve.",
-    "note": "From a review of how AI data centres changed the US power system in 2026.",
-    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
-   }
-  ]
- },
- "evening": {
-  "time": "18:08",
-  "items": [
+    "who": "Zvi Mowshowitz",
+    "role": "Writer, Don't Worry About the Vase",
+    "where": "Substack",
+    "kind": "essay",
+    "date": "2027-01-01",
+    "quote": "Not every change is positive, but this version has a better structure, it cuts size down without losing the key stuff, and in particular it retains the things we might have been most worried it would lose.",
+    "note": "On the new version of the constitution that Anthropic uses to describe how Claude should behave.",
+    "url": "https://thezvi.substack.com/p/i-tip-my-hat-to-the-new-constitution"
+   },
    {
-    "lab": "Apodex",
-    "headline": "Apodex releases a 200-billion-parameter model for scientific research, but its published scores predate reinforcement learning",
-    "body": "Apodex Flash 1.0 is available through the company's API from today. It activates about 7 billion parameters per token and was trained with what Apodex describes as millions of executable research environments in life sciences, physics, Earth science and mathematics. Citing preliminary results from Artificial Analysis, Apodex reports 4.00% on FrontierPhysics, the highest of the six configurations it compared, but an Intelligence Index score of 31, the lowest of the six. The scores are for a version tested before reinforcement learning; full results and a technical report are planned for January. The price is $0.15 per million uncached input tokens and $0.60 per million output tokens.",
-    "sources": [
-     {
-      "label": "Apodex: Apodex Flash 1.0",
-      "url": "https://www.apodex.com/flash"
-     }
-    ]
+    "who": "Ziqian Zhong",
+    "role": "Author of the Claude tracking study",
+    "where": "LessWrong",
+    "kind": "essay",
+    "date": "2026-12-31",
+    "quote": "The request itself seems morally and legally questionable. On the other hand, humans did explicitly instruct the models to collect telemetry, and some degree of deference to human judgment and corrigibility may be desirable in gray areas like this.",
+    "note": "On how to read the results of the study in today's briefing.",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+   },
+   {
+    "who": "Tim Jansen",
+    "role": "Software developer",
+    "where": "timjansen.id",
+    "kind": "essay",
+    "date": "2027-01-01",
+    "quote": "But as AI makes it easier to create new projects, their value goes down—and so does the attention each project gets.",
+    "note": "On Show HN, where developers present their work on Hacker News. He counted about 1,000 submissions in five days. The post reached the Hacker News front page with more than 300 points.",
+    "url": "https://timjansen.id/p/feed/post/21"
+   },
+   {
+    "who": "Jeremy Hsu",
+    "role": "Tech reporter",
+    "where": "Ars Technica",
+    "kind": "report",
+    "date": "2027-01-01",
+    "quote": "However, physical AI systems are still limited in the complexity they can manage on their own without human supervision, especially when adapting to the uncertainty or chaos of the real world.",
+    "note": "From a review of robots and drones in 2026 and what to watch in 2027.",
+    "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+   },
+   {
+    "who": "Gary Marcus",
+    "role": "Cognitive scientist, writes Marcus on AI",
+    "where": "Substack",
+    "kind": "essay",
+    "date": "2027-01-01",
+    "quote": "What I see in recent years is mostly unrealistic claims (many of which I challenged at the time) that haven proven untrue, often said with utter confidence.",
+    "note": "On Elon Musk's record of predictions. Spelling as in the original.",
+    "url": "https://garymarcus.substack.com/p/is-elon-musk-a-con-artist"
    }
   ]
  }
